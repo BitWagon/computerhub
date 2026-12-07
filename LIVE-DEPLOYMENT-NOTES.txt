@@ -1,0 +1,51 @@
+ComputerHub - Live Deployment Notes
+===================================
+
+This ZIP contains the original project plus a small set of launch-focused fixes.
+It is not yet certified as production-ready because the dependency installation
+and production build could not be completed in the audit environment.
+
+Changes included
+----------------
+1. Removed the real-looking MongoDB connection credentials and personal admin
+   email from .env.example. Replace every example value with your own secrets.
+2. Fixed the categories API to await the authentication lookup before checking
+   administrator permissions.
+3. Protected products?includeInactive=true: administrators can see all products;
+   sellers can see only their own products; public visitors cannot use this mode.
+4. Added phone-number persistence to contact-form submissions.
+5. Expanded sitemap.xml generation to include active products and supported
+   active category pages from MongoDB.
+6. Rebuilt the PWA icons at their declared square dimensions and replaced the
+   empty logo image files with the existing ComputerHub logo artwork.
+
+Required before production deployment
+-------------------------------------
+1. IMPORTANT: Rotate the MongoDB database user's password. The uploaded ZIP
+   contained a credential-like MongoDB URI in .env.example. Removing it from
+   this copy does not invalidate the old password or erase any Git history.
+2. Upgrade Next.js. This project currently uses Next.js 14.2.29, which is an
+   unsupported release line. Do not expose this version to production traffic.
+   Plan a tested upgrade to a currently supported release (Next.js 16.x), then
+   regenerate package-lock.json with npm install.
+3. Configure real production values in the hosting provider's environment
+   settings: MONGODB_URI, JWT_SECRET, ADMIN_EMAIL, ADMIN_PASSWORD,
+   NEXT_PUBLIC_APP_URL, and Cloudinary credentials if image uploads are used.
+4. Set NEXT_PUBLIC_APP_URL to the final HTTPS website URL, not localhost.
+5. Run npm install and npm run build after the Next.js upgrade. Fix any errors
+   before deployment. The dependency install timed out in the audit environment,
+   so a successful build has NOT been verified here.
+6. Test admin login, seller login, customer registration/login, product pages,
+   product/category APIs, contact submission, cart, checkout, and order creation
+   on the deployed site.
+7. Set up Google Search Console and submit https://YOUR-DOMAIN/sitemap.xml after
+   the site is live. Google indexing and rankings cannot be guaranteed.
+
+Not included because required credentials or business choices were not supplied
+-------------------------------------------------------------------------------
+- SMTP email delivery (needs verified SMTP host, mailbox username and mailbox
+  password, plus a defined recipient for enquiry notifications).
+- Payment gateway integration (requires the payment provider and merchant setup).
+- Real support email/phone replacement (must be supplied by the site owner).
+
+Do not upload .env.local or real credentials to GitHub.

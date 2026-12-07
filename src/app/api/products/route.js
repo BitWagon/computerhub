@@ -12,9 +12,22 @@ export async function GET(request) {
     const includeInactive =
       searchParams.get("includeInactive") === "true";
 
+    const user = includeInactive
+      ? await getCurrentUserToken()
+      : null;
+
+    if (includeInactive && !["admin", "seller"].includes(user?.role)) {
+      return NextResponse.json(
+        { success: false, message: "Forbidden." },
+        { status: user ? 403 : 401 }
+      );
+    }
+
     const query = {};
 
-    if (!includeInactive) {
+    if (includeInactive && user?.role === "seller") {
+      query.sellerId = user.id || user.userId;
+    } else if (!includeInactive) {
       query.isActive = true;
     }
 

@@ -45,8 +45,8 @@ async function createUniqueSlug(name, excludeId = null) {
   }
 }
 
-function getUser() {
-  return getCurrentUserToken();
+async function getUser() {
+  return await getCurrentUserToken();
 }
 
 function isAdmin(user) {
@@ -84,7 +84,7 @@ export async function GET(request) {
   try {
     await connectDB();
 
-    const user = getUser();
+    const user = await getUser();
     const { searchParams } = new URL(request.url);
 
     const includeInactive =
@@ -160,7 +160,7 @@ export async function POST(request) {
   try {
     await connectDB();
 
-    const user = getUser();
+    const user = await getUser();
 
     if (!user) {
       return NextResponse.json(
@@ -345,7 +345,7 @@ export async function PATCH(request) {
   try {
     await connectDB();
 
-    const user = getUser();
+    const user = await getUser();
 
     if (!user) {
       return NextResponse.json(
@@ -611,7 +611,7 @@ export async function DELETE(request) {
   try {
     await connectDB();
 
-    const user = getUser();
+    const user = await getUser();
 
     if (!user) {
       return NextResponse.json(

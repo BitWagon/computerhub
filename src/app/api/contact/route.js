@@ -15,6 +15,12 @@ const ContactSchema = new mongoose.Schema(
       lowercase: true,
       trim: true,
     },
+    phone: {
+      type: String,
+      trim: true,
+      default: "",
+      maxlength: 40,
+    },
     subject: {
       type: String,
       required: true,
@@ -50,7 +56,7 @@ export async function POST(request) {
 
     const body = await request.json();
 
-    const { name, email, subject, message } = body;
+    const { name, email, phone, subject, message } = body;
 
     if (!name?.trim()) {
       return NextResponse.json(
@@ -95,6 +101,7 @@ export async function POST(request) {
     const contact = await Contact.create({
       name: name.trim(),
       email: email.trim().toLowerCase(),
+      phone: String(phone || "").trim().slice(0, 40),
       subject: subject.trim(),
       message: message.trim(),
     });
