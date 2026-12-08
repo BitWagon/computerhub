@@ -14,7 +14,7 @@ const nextConfig = {
   },
   {
     protocol: "https",
-    hostname: "images.openai.com",
+    hostname: "images.unsplash.com",
   },
   {
     protocol: "https",
