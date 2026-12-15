@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -5,8 +6,7 @@ import { ArrowRight, ShieldCheck, Truck } from "lucide-react";
 import { useCart } from "@/context/CartContext";
 
 export default function CartSummary() {
-  const { cartItems, itemCount, subtotal } =
-    useCart();
+  const { cartItems, itemCount, subtotal } = useCart();
 
   const delivery =
     subtotal >= 500 || cartItems.length === 0
@@ -14,6 +14,12 @@ export default function CartSummary() {
       : 15;
 
   const total = subtotal + delivery;
+
+  const formatMoney = (amount) =>
+    Number(amount || 0).toLocaleString("en-US", {
+      minimumFractionDigits: 0,
+      maximumFractionDigits: 2,
+    });
 
   return (
     <aside className="lg:sticky lg:top-24">
@@ -30,7 +36,7 @@ export default function CartSummary() {
             </span>
 
             <span className="font-medium text-gray-900">
-              Rs. {subtotal.toLocaleString()}
+              ${formatMoney(subtotal)}
             </span>
           </div>
 
@@ -48,7 +54,7 @@ export default function CartSummary() {
             >
               {delivery === 0
                 ? "FREE"
-               : `Rs. ${delivery.toLocaleString()}`}
+                : `$${formatMoney(delivery)}`}
             </span>
           </div>
         </div>
@@ -60,7 +66,7 @@ export default function CartSummary() {
           </span>
 
           <span className="text-2xl font-bold text-gray-900">
-            Rs. {total.toLocaleString()}
+            ${formatMoney(total)}
           </span>
         </div>
 
@@ -73,6 +79,7 @@ export default function CartSummary() {
               : "pointer-events-none bg-gray-200 text-gray-400"
           }`}
           aria-disabled={cartItems.length === 0}
+          tabIndex={cartItems.length === 0 ? -1 : 0}
         >
           Proceed to Checkout
           <ArrowRight size={17} />

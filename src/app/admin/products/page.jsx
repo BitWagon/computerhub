@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
@@ -88,8 +89,7 @@ export default function AdminProductsPage() {
 
       if (!response.ok) {
         throw new Error(
-          data?.message ||
-            "Unable to update product status."
+          data?.message || "Unable to update product status."
         );
       }
 
@@ -101,10 +101,7 @@ export default function AdminProductsPage() {
 
       await loadProducts();
     } catch (err) {
-      console.error(
-        "Product status update error:",
-        err
-      );
+      console.error("Product status update error:", err);
 
       setError(
         err instanceof Error
@@ -172,7 +169,10 @@ export default function AdminProductsPage() {
   );
 
   function formatPrice(value) {
-    return `PKR ${Number(value || 0).toLocaleString()}`;
+    return `$${Number(value || 0).toLocaleString("en-US", {
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2,
+    })}`;
   }
 
   function getCategoryName(product) {
@@ -226,11 +226,8 @@ export default function AdminProductsPage() {
             >
               <RefreshCw
                 size={17}
-                className={
-                  loading ? "animate-spin" : ""
-                }
+                className={loading ? "animate-spin" : ""}
               />
-
               Refresh
             </button>
 
@@ -265,11 +262,7 @@ export default function AdminProductsPage() {
               <span className="text-sm font-medium text-slate-500">
                 Total Products
               </span>
-
-              <Package
-                size={19}
-                className="text-slate-400"
-              />
+              <Package size={19} className="text-slate-400" />
             </div>
 
             <p className="text-3xl font-bold text-slate-950">
@@ -282,17 +275,11 @@ export default function AdminProductsPage() {
               <span className="text-sm font-medium text-slate-500">
                 Active
               </span>
-
-              <CheckCircle2
-                size={19}
-                className="text-emerald-500"
-              />
+              <CheckCircle2 size={19} className="text-emerald-500" />
             </div>
 
             <p className="text-3xl font-bold text-slate-950">
-              {products.filter(
-                (product) => product.isActive
-              ).length}
+              {products.filter((product) => product.isActive).length}
             </p>
           </div>
 
@@ -301,11 +288,7 @@ export default function AdminProductsPage() {
               <span className="text-sm font-medium text-slate-500">
                 Low Stock
               </span>
-
-              <AlertTriangle
-                size={19}
-                className="text-amber-500"
-              />
+              <AlertTriangle size={19} className="text-amber-500" />
             </div>
 
             <p className="text-3xl font-bold text-slate-950">
@@ -318,11 +301,7 @@ export default function AdminProductsPage() {
               <span className="text-sm font-medium text-slate-500">
                 Out of Stock
               </span>
-
-              <XCircle
-                size={19}
-                className="text-red-500"
-              />
+              <XCircle size={19} className="text-red-500" />
             </div>
 
             <p className="text-3xl font-bold text-slate-950">
@@ -342,9 +321,7 @@ export default function AdminProductsPage() {
             <input
               type="text"
               value={search}
-              onChange={(event) =>
-                setSearch(event.target.value)
-              }
+              onChange={(event) => setSearch(event.target.value)}
               placeholder="Search products, SKU, category or seller..."
               className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 pl-11 pr-4 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-slate-400 focus:bg-white"
             />
@@ -396,23 +373,18 @@ export default function AdminProductsPage() {
                   <th className="px-5 py-4 text-left text-xs font-bold uppercase tracking-wider text-slate-500">
                     Product
                   </th>
-
                   <th className="px-5 py-4 text-left text-xs font-bold uppercase tracking-wider text-slate-500">
                     Category
                   </th>
-
                   <th className="px-5 py-4 text-left text-xs font-bold uppercase tracking-wider text-slate-500">
                     Price
                   </th>
-
                   <th className="px-5 py-4 text-left text-xs font-bold uppercase tracking-wider text-slate-500">
                     Stock
                   </th>
-
                   <th className="px-5 py-4 text-left text-xs font-bold uppercase tracking-wider text-slate-500">
                     Status
                   </th>
-
                   <th className="px-5 py-4 text-right text-xs font-bold uppercase tracking-wider text-slate-500">
                     Actions
                   </th>
@@ -422,15 +394,11 @@ export default function AdminProductsPage() {
               <tbody className="divide-y divide-slate-100">
                 {loading ? (
                   <tr>
-                    <td
-                      colSpan={6}
-                      className="px-5 py-14 text-center"
-                    >
+                    <td colSpan={6} className="px-5 py-14 text-center">
                       <RefreshCw
                         size={24}
                         className="mx-auto animate-spin text-slate-400"
                       />
-
                       <p className="mt-3 text-sm text-slate-500">
                         Loading products...
                       </p>
@@ -487,23 +455,18 @@ export default function AdminProductsPage() {
                     <th className="px-5 py-4 text-left text-xs font-bold uppercase tracking-wider text-slate-500">
                       Product
                     </th>
-
                     <th className="px-5 py-4 text-left text-xs font-bold uppercase tracking-wider text-slate-500">
                       Category
                     </th>
-
                     <th className="px-5 py-4 text-left text-xs font-bold uppercase tracking-wider text-slate-500">
                       Price
                     </th>
-
                     <th className="px-5 py-4 text-left text-xs font-bold uppercase tracking-wider text-slate-500">
                       Stock
                     </th>
-
                     <th className="px-5 py-4 text-left text-xs font-bold uppercase tracking-wider text-slate-500">
                       Status
                     </th>
-
                     <th className="px-5 py-4 text-right text-xs font-bold uppercase tracking-wider text-slate-500">
                       Actions
                     </th>
@@ -569,10 +532,7 @@ function ProductRow({
               />
             ) : (
               <div className="flex h-full w-full items-center justify-center">
-                <Package
-                  size={20}
-                  className="text-slate-400"
-                />
+                <Package size={20} className="text-slate-400" />
               </div>
             )}
           </div>
@@ -650,9 +610,7 @@ function ProductRow({
                 : "border border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100"
             }`}
           >
-            {product?.isActive
-              ? "Deactivate"
-              : "Activate"}
+            {product?.isActive ? "Deactivate" : "Activate"}
           </button>
         </div>
       </td>

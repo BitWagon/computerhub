@@ -1,3 +1,4 @@
+
 "use client";
 
 import {
@@ -8,9 +9,7 @@ import {
   Activity,
 } from "lucide-react";
 
-export default function SellerStats({
-  stats = {},
-}) {
+export default function SellerStats({ stats = {} }) {
   const cards = [
     {
       title: "Total Products",
@@ -26,9 +25,7 @@ export default function SellerStats({
     },
     {
       title: "Seller Sales",
-      value: `Rs. ${Number(
-        stats.sales ?? 0
-      ).toLocaleString("en-PK")}`,
+      value: `$${Number(stats.sales ?? 0).toLocaleString("en-US")}`,
       icon: DollarSign,
       description: "Your order sales",
     },

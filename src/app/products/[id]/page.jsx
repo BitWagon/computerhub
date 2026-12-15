@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useState } from "react";
@@ -20,7 +21,6 @@ import RelatedProducts from "@/components/products/RelatedProducts";
 
 export default function ProductDetailsPage() {
   const params = useParams();
-
   const productId = params?.id?.toString();
 
   const [product, setProduct] = useState(null);
@@ -119,15 +119,11 @@ export default function ProductDetailsPage() {
             apiProduct.categoryId || null,
 
           seller: productSeller,
-
           sellerName: productSeller,
 
           price: productPrice,
-
           oldPrice: productOldPrice,
-
           originalPrice: productOldPrice,
-
           discount: productDiscount,
 
           stock: Number(
@@ -167,9 +163,7 @@ export default function ProductDetailsPage() {
     loadProduct();
   }, [productId]);
 
-  /* ============================================================
-     LOADING
-  ============================================================ */
+  /* LOADING */
 
   if (loading) {
     return (
@@ -183,11 +177,8 @@ export default function ProductDetailsPage() {
 
               <div className="rounded-2xl border border-slate-200 bg-white p-7">
                 <div className="h-4 w-32 rounded bg-slate-200" />
-
                 <div className="mt-5 h-9 w-4/5 rounded bg-slate-200" />
-
                 <div className="mt-3 h-9 w-3/5 rounded bg-slate-200" />
-
                 <div className="mt-7 h-12 w-1/2 rounded bg-slate-200" />
 
                 <div className="mt-7 space-y-3">
@@ -205,9 +196,7 @@ export default function ProductDetailsPage() {
     );
   }
 
-  /* ============================================================
-     ERROR
-  ============================================================ */
+  /* ERROR */
 
   if (error || !product) {
     return (
@@ -248,9 +237,7 @@ export default function ProductDetailsPage() {
 
   return (
     <main className="min-h-screen bg-slate-50">
-      {/* ========================================================
-          BREADCRUMBS
-      ======================================================== */}
+      {/* BREADCRUMBS */}
 
       <div className="border-b border-slate-200 bg-white">
         <div className="container-main flex min-w-0 items-center gap-2 overflow-hidden py-4 text-sm">
@@ -297,28 +284,20 @@ export default function ProductDetailsPage() {
         </div>
       </div>
 
-      {/* ========================================================
-          PRODUCT
-      ======================================================== */}
+      {/* PRODUCT */}
 
       <div className="container-main py-8 sm:py-10">
         <div className="grid grid-cols-1 gap-8 xl:grid-cols-[minmax(0,1.05fr)_minmax(420px,0.95fr)]">
-          {/* IMAGE AREA */}
-
           <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-3 shadow-sm sm:p-5">
             <ProductImages product={product} />
           </div>
-
-          {/* INFO AREA */}
 
           <div className="min-w-0">
             <ProductInfo product={product} />
           </div>
         </div>
 
-        {/* ======================================================
-            TRUST BAR
-        ====================================================== */}
+        {/* TRUST BAR */}
 
         <section className="mt-8 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
           <div className="grid grid-cols-1 divide-y divide-slate-100 sm:grid-cols-2 sm:divide-x sm:divide-y-0 lg:grid-cols-4">
@@ -388,9 +367,7 @@ export default function ProductDetailsPage() {
           </div>
         </section>
 
-        {/* ======================================================
-            DESCRIPTION
-        ====================================================== */}
+        {/* DESCRIPTION */}
 
         <section className="mt-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
           <div className="flex flex-col gap-2 border-b border-slate-100 pb-5 sm:flex-row sm:items-end sm:justify-between">
@@ -417,9 +394,7 @@ export default function ProductDetailsPage() {
           </div>
         </section>
 
-        {/* ======================================================
-            SPECIFICATIONS
-        ====================================================== */}
+        {/* SPECIFICATIONS */}
 
         {product.specifications &&
           Object.keys(
@@ -463,17 +438,13 @@ export default function ProductDetailsPage() {
             </section>
           )}
 
-        {/* ======================================================
-            REVIEWS
-        ====================================================== */}
+        {/* REVIEWS */}
 
         <section className="mt-8">
           <ProductReviews product={product} />
         </section>
 
-        {/* ======================================================
-            RELATED PRODUCTS
-        ====================================================== */}
+        {/* RELATED PRODUCTS */}
 
         <section className="mt-10">
           <RelatedProducts
@@ -482,9 +453,7 @@ export default function ProductDetailsPage() {
           />
         </section>
 
-        {/* ======================================================
-            JSON-LD
-        ====================================================== */}
+        {/* PRODUCT STRUCTURED DATA */}
 
         <script
           type="application/ld+json"
@@ -507,7 +476,7 @@ export default function ProductDetailsPage() {
               },
               offers: {
                 "@type": "Offer",
-                priceCurrency: "PKR",
+                priceCurrency: "USD",
                 price: product.price,
                 availability:
                   isInStock
@@ -529,8 +498,7 @@ export default function ProductDetailsPage() {
                       ratingValue:
                         product.rating,
                       reviewCount:
-                        product.reviews ||
-                        0,
+                        product.reviews || 0,
                     }
                   : undefined,
             }),

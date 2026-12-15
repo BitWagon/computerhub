@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -23,7 +24,6 @@ export default function SellerProductTable({
         <div className="flex min-h-[240px] items-center justify-center">
           <div className="flex items-center gap-3 text-sm text-gray-500">
             <div className="h-5 w-5 animate-spin rounded-full border-2 border-gray-200 border-t-blue-600" />
-
             Loading products...
           </div>
         </div>
@@ -43,8 +43,7 @@ export default function SellerProductTable({
         </h3>
 
         <p className="mt-1 text-sm text-gray-500">
-          Add your first product to start
-          selling on ComputerHub.
+          Add your first product to start selling on ComputerHub.
         </p>
 
         <Link
@@ -91,19 +90,10 @@ export default function SellerProductTable({
 
           <tbody className="divide-y divide-gray-100">
             {products.map((product) => {
-              const productId =
-                product._id ||
-                product.id;
-
-              const image =
-                product.images?.[0] || "";
-
-              const isActive =
-                product.isActive !== false;
-
-              const isActionLoading =
-                actionLoading ===
-                productId;
+              const productId = product._id || product.id;
+              const image = product.images?.[0] || "";
+              const isActive = product.isActive !== false;
+              const isActionLoading = actionLoading === productId;
 
               return (
                 <tr
@@ -116,10 +106,7 @@ export default function SellerProductTable({
                         {image ? (
                           <Image
                             src={image}
-                            alt={
-                              product.name ||
-                              "Product"
-                            }
+                            alt={product.name || "Product"}
                             fill
                             sizes="56px"
                             className="object-cover"
@@ -136,8 +123,7 @@ export default function SellerProductTable({
 
                       <div className="min-w-0">
                         <p className="line-clamp-2 font-semibold text-gray-900">
-                          {product.name ||
-                            "Unnamed Product"}
+                          {product.name || "Unnamed Product"}
                         </p>
 
                         {product.brand && (
@@ -156,36 +142,20 @@ export default function SellerProductTable({
                   </td>
 
                   <td className="px-5 py-4 text-sm text-gray-600">
-                    {product.category ||
-                      "—"}
+                    {product.category || "—"}
                   </td>
 
                   <td className="px-5 py-4">
                     <p className="font-semibold text-gray-900">
-                      Rs.{" "}
-                      {Number(
-                        product.price ||
-                          0
-                      ).toLocaleString(
-                        "en-PK"
-                      )}
+                      ${" "}
+                      {Number(product.price || 0).toLocaleString("en-US")}
                     </p>
 
-                    {Number(
-                      product.oldPrice ||
-                        0
-                    ) >
-                      Number(
-                        product.price ||
-                          0
-                      ) && (
+                    {Number(product.oldPrice || 0) >
+                      Number(product.price || 0) && (
                       <p className="text-xs text-gray-400 line-through">
-                        Rs.{" "}
-                        {Number(
-                          product.oldPrice
-                        ).toLocaleString(
-                          "en-PK"
-                        )}
+                        ${" "}
+                        {Number(product.oldPrice).toLocaleString("en-US")}
                       </p>
                     )}
                   </td>
@@ -193,22 +163,14 @@ export default function SellerProductTable({
                   <td className="px-5 py-4">
                     <span
                       className={
-                        Number(
-                          product.stock ||
-                            0
-                        ) <= 0
+                        Number(product.stock || 0) <= 0
                           ? "font-semibold text-red-600"
-                          : Number(
-                              product.stock
-                            ) <= 5
+                          : Number(product.stock) <= 5
                           ? "font-semibold text-orange-600"
                           : "font-semibold text-green-600"
                       }
                     >
-                      {Number(
-                        product.stock ||
-                          0
-                      )}
+                      {Number(product.stock || 0)}
                     </span>
                   </td>
 
@@ -220,9 +182,7 @@ export default function SellerProductTable({
                           : "bg-gray-100 text-gray-600"
                       }`}
                     >
-                      {isActive
-                        ? "Active"
-                        : "Inactive"}
+                      {isActive ? "Active" : "Inactive"}
                     </span>
                   </td>
 
@@ -247,46 +207,24 @@ export default function SellerProductTable({
                       {onToggle && (
                         <button
                           type="button"
-                          onClick={() =>
-                            onToggle(
-                              productId,
-                              isActive
-                            )
-                          }
-                          disabled={
-                            isActionLoading
-                          }
+                          onClick={() => onToggle(productId, isActive)}
+                          disabled={isActionLoading}
                           className="rounded-lg p-2 text-orange-600 transition hover:bg-orange-50 disabled:cursor-not-allowed disabled:opacity-50"
-                          title={
-                            isActive
-                              ? "Deactivate"
-                              : "Activate"
-                          }
+                          title={isActive ? "Deactivate" : "Activate"}
                         >
-                          <Power
-                            size={17}
-                          />
+                          <Power size={17} />
                         </button>
                       )}
 
                       {onDelete && (
                         <button
                           type="button"
-                          onClick={() =>
-                            onDelete(
-                              productId,
-                              product.name
-                            )
-                          }
-                          disabled={
-                            isActionLoading
-                          }
+                          onClick={() => onDelete(productId, product.name)}
+                          disabled={isActionLoading}
                           className="rounded-lg p-2 text-red-600 transition hover:bg-red-50 disabled:cursor-not-allowed disabled:opacity-50"
                           title="Delete product"
                         >
-                          <Trash2
-                            size={17}
-                          />
+                          <Trash2 size={17} />
                         </button>
                       )}
                     </div>

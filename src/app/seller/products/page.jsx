@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
@@ -352,7 +353,7 @@ export default function SellerProductsPage() {
               </p>
 
               <p className="mt-1 font-black text-slate-950">
-                PKR{" "}
+                ${" "}
                 {Number(
                   product.price || 0
                 ).toLocaleString()}

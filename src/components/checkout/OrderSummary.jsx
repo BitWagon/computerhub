@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -16,6 +17,12 @@ export default function OrderSummary({
   onPlaceOrder,
   isPlacingOrder,
 }) {
+  const formatMoney = (amount) =>
+    Number(amount || 0).toLocaleString("en-US", {
+      minimumFractionDigits: 0,
+      maximumFractionDigits: 2,
+    });
+
   return (
     <div className="sticky top-24 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
       <div className="mb-5 flex items-center justify-between">
@@ -30,25 +37,29 @@ export default function OrderSummary({
           </p>
         </div>
 
-        <Package
-          className="text-blue-600"
-          size={24}
-        />
+        <Package className="text-blue-600" size={24} />
       </div>
 
       <div className="max-h-[380px] space-y-4 overflow-y-auto pr-1">
         {cartItems.map((item) => {
+          const productId = item.id || item._id?.toString();
+
           const image =
+            item.image ||
             item.images?.[0] ||
-            "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=300&q=80";
+            "/images/product-placeholder.svg";
+
+          const quantity = Number(item.quantity || 0);
+          const itemPrice = Number(item.price || 0);
+          const itemTotal = itemPrice * quantity;
 
           return (
             <div
-              key={item.id}
+              key={productId}
               className="flex gap-3 border-b border-gray-100 pb-4"
             >
               <Link
-                href={`/products/${item.id}`}
+                href={`/products/${productId}`}
                 className="relative h-20 w-20 shrink-0 overflow-hidden rounded-xl bg-gray-100"
               >
                 <Image
@@ -56,28 +67,24 @@ export default function OrderSummary({
                   alt={item.name || "Product"}
                   fill
                   sizes="80px"
-                  className="object-cover"
+                  className="object-contain"
                 />
               </Link>
 
               <div className="min-w-0 flex-1">
                 <Link
-                  href={`/products/${item.id}`}
+                  href={`/products/${productId}`}
                   className="line-clamp-2 text-sm font-semibold text-gray-900 hover:text-blue-600"
                 >
-                  {item.name}
+                  {item.name || "Product"}
                 </Link>
 
                 <p className="mt-1 text-xs text-gray-500">
-                  Quantity: {item.quantity}
+                  Quantity: {quantity}
                 </p>
 
                 <p className="mt-2 font-bold text-gray-900">
-                  Rs.{" "}
-                  {(
-                    Number(item.price || 0) *
-                    Number(item.quantity || 0)
-                  ).toLocaleString()}
+                  ${formatMoney(itemTotal)}
                 </p>
               </div>
             </div>
@@ -92,7 +99,7 @@ export default function OrderSummary({
           </span>
 
           <span className="font-semibold text-gray-900">
-            Rs. {subtotal.toLocaleString()}
+            ${formatMoney(subtotal)}
           </span>
         </div>
 
@@ -104,8 +111,8 @@ export default function OrderSummary({
 
           <span className="font-semibold text-gray-900">
             {delivery === 0
-            ? "FREE"
-            : `Rs. ${delivery.toLocaleString()}`}
+              ? "FREE"
+              : `$${formatMoney(delivery)}`}
           </span>
         </div>
 
@@ -115,7 +122,7 @@ export default function OrderSummary({
           </span>
 
           <span className="text-2xl font-bold text-blue-600">
-            Rs. {total.toLocaleString()}
+            ${formatMoney(total)}
           </span>
         </div>
       </div>
@@ -126,9 +133,7 @@ export default function OrderSummary({
         disabled={isPlacingOrder}
         className="mt-6 flex w-full items-center justify-center rounded-xl bg-blue-600 px-5 py-3.5 font-semibold text-white transition hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-60"
       >
-        {isPlacingOrder
-          ? "Processing..."
-          : "Place Order"}
+        {isPlacingOrder ? "Processing..." : "Place Order"}
       </button>
 
       <Link

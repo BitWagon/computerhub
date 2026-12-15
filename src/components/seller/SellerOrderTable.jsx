@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -15,9 +16,7 @@ export default function SellerOrderTable({
     if (!date) return "—";
 
     try {
-      return new Date(
-        date
-      ).toLocaleDateString("en-US", {
+      return new Date(date).toLocaleDateString("en-US", {
         month: "short",
         day: "numeric",
         year: "numeric",
@@ -28,9 +27,7 @@ export default function SellerOrderTable({
   }
 
   function formatMoney(value) {
-    return Number(
-      value || 0
-    ).toLocaleString("en-PK", {
+    return Number(value || 0).toLocaleString("en-US", {
       minimumFractionDigits: 0,
       maximumFractionDigits: 0,
     });
@@ -38,31 +35,16 @@ export default function SellerOrderTable({
 
   function getStatusClass(status) {
     const classes = {
-      pending:
-        "border-amber-200 bg-amber-50 text-amber-700",
-
-      confirmed:
-        "border-cyan-200 bg-cyan-50 text-cyan-700",
-
-      processing:
-        "border-purple-200 bg-purple-50 text-purple-700",
-
-      shipped:
-        "border-blue-200 bg-blue-50 text-blue-700",
-
-      delivered:
-        "border-emerald-200 bg-emerald-50 text-emerald-700",
-
-      cancelled:
-        "border-red-200 bg-red-50 text-red-700",
+      pending: "border-amber-200 bg-amber-50 text-amber-700",
+      confirmed: "border-cyan-200 bg-cyan-50 text-cyan-700",
+      processing: "border-purple-200 bg-purple-50 text-purple-700",
+      shipped: "border-blue-200 bg-blue-50 text-blue-700",
+      delivered: "border-emerald-200 bg-emerald-50 text-emerald-700",
+      cancelled: "border-red-200 bg-red-50 text-red-700",
     };
 
     return (
-      classes[
-        String(
-          status || ""
-        ).toLowerCase()
-      ] ||
+      classes[String(status || "").toLowerCase()] ||
       "border-slate-200 bg-slate-50 text-slate-600"
     );
   }
@@ -89,10 +71,7 @@ export default function SellerOrderTable({
     return (
       <div className="rounded-3xl border border-dashed border-slate-300 bg-white px-6 py-16 text-center shadow-sm">
         <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-50">
-          <Package
-            size={27}
-            className="text-blue-600"
-          />
+          <Package size={27} className="text-blue-600" />
         </div>
 
         <h3 className="mt-5 text-lg font-black text-slate-950">
@@ -100,8 +79,7 @@ export default function SellerOrderTable({
         </h3>
 
         <p className="mx-auto mt-2 max-w-md text-sm leading-6 text-slate-500">
-          Customer orders containing your
-          products will appear here.
+          Customer orders containing your products will appear here.
         </p>
       </div>
     );
@@ -109,7 +87,6 @@ export default function SellerOrderTable({
 
   return (
     <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
-
       {/* Desktop table */}
       <div className="hidden overflow-x-auto md:block">
         <table className="w-full min-w-[850px] text-left">
@@ -147,34 +124,22 @@ export default function SellerOrderTable({
 
           <tbody className="divide-y divide-slate-100">
             {orders.map((order) => {
-              const customerName =
-                [
-                  order.customer?.firstName,
-                  order.customer?.lastName,
-                ]
-                  .filter(Boolean)
-                  .join(" ") ||
-                "Customer";
+              const customerName = [
+                order.customer?.firstName,
+                order.customer?.lastName,
+              ]
+                .filter(Boolean)
+                .join(" ") || "Customer";
 
-              const itemCount =
-                Array.isArray(order.items)
-                  ? order.items.reduce(
-                      (
-                        total,
-                        item
-                      ) =>
-                        total +
-                        Number(
-                          item?.quantity ||
-                            1
-                        ),
-                      0
-                    )
-                  : 0;
+              const itemCount = Array.isArray(order.items)
+                ? order.items.reduce(
+                    (total, item) =>
+                      total + Number(item?.quantity || 1),
+                    0
+                  )
+                : 0;
 
-              const orderId =
-                order._id ||
-                order.id;
+              const orderId = order._id || order.id;
 
               return (
                 <tr
@@ -183,15 +148,11 @@ export default function SellerOrderTable({
                 >
                   <td className="px-5 py-4">
                     <p className="font-black text-slate-950">
-                      {order.orderNumber ||
-                        "Order"}
+                      {order.orderNumber || "Order"}
                     </p>
 
                     <p className="mt-1 text-xs text-slate-400">
-                      #
-                      {String(
-                        orderId || ""
-                      ).slice(-8)}
+                      #{String(orderId || "").slice(-8)}
                     </p>
                   </td>
 
@@ -200,42 +161,29 @@ export default function SellerOrderTable({
                       {customerName}
                     </p>
 
-                    {order.customer
-                      ?.email && (
+                    {order.customer?.email && (
                       <p className="mt-1 max-w-[180px] truncate text-xs text-slate-400">
-                        {
-                          order.customer
-                            .email
-                        }
+                        {order.customer.email}
                       </p>
                     )}
                   </td>
 
                   <td className="px-5 py-4">
                     <span className="inline-flex items-center gap-1.5 whitespace-nowrap text-sm font-medium text-slate-500">
-                      <CalendarDays
-                        size={14}
-                      />
-
-                      {formatDate(
-                        order.createdAt
-                      )}
+                      <CalendarDays size={14} />
+                      {formatDate(order.createdAt)}
                     </span>
                   </td>
 
                   <td className="px-5 py-4 text-sm font-semibold text-slate-600">
-                    {itemCount}{" "}
-                    {itemCount === 1
-                      ? "item"
-                      : "items"}
+                    {itemCount} {itemCount === 1 ? "item" : "items"}
                   </td>
 
                   <td className="px-5 py-4">
                     <p className="font-black text-slate-950">
-                      Rs.{" "}
+                      ${" "}
                       {formatMoney(
-                        order.sellerSubtotal ??
-                          order.total
+                        order.sellerSubtotal ?? order.total
                       )}
                     </p>
                   </td>
@@ -246,8 +194,7 @@ export default function SellerOrderTable({
                         order.orderStatus
                       )}`}
                     >
-                      {order.orderStatus ||
-                        "pending"}
+                      {order.orderStatus || "pending"}
                     </span>
                   </td>
 
@@ -257,9 +204,7 @@ export default function SellerOrderTable({
                       className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 px-3 py-2 text-xs font-bold text-slate-700 transition hover:border-blue-200 hover:bg-blue-50 hover:text-blue-700"
                     >
                       View
-                      <ArrowRight
-                        size={14}
-                      />
+                      <ArrowRight size={14} />
                     </Link>
                   </td>
                 </tr>
@@ -272,51 +217,33 @@ export default function SellerOrderTable({
       {/* Mobile cards */}
       <div className="divide-y divide-slate-100 md:hidden">
         {orders.map((order) => {
-          const customerName =
-            [
-              order.customer?.firstName,
-              order.customer?.lastName,
-            ]
-              .filter(Boolean)
-              .join(" ") ||
-            "Customer";
+          const customerName = [
+            order.customer?.firstName,
+            order.customer?.lastName,
+          ]
+            .filter(Boolean)
+            .join(" ") || "Customer";
 
-          const itemCount =
-            Array.isArray(order.items)
-              ? order.items.reduce(
-                  (
-                    total,
-                    item
-                  ) =>
-                    total +
-                    Number(
-                      item?.quantity ||
-                        1
-                    ),
-                  0
-                )
-              : 0;
+          const itemCount = Array.isArray(order.items)
+            ? order.items.reduce(
+                (total, item) =>
+                  total + Number(item?.quantity || 1),
+                0
+              )
+            : 0;
 
-          const orderId =
-            order._id ||
-            order.id;
+          const orderId = order._id || order.id;
 
           return (
-            <div
-              key={orderId}
-              className="p-5"
-            >
+            <div key={orderId} className="p-5">
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <p className="font-black text-slate-950">
-                    {order.orderNumber ||
-                      "Order"}
+                    {order.orderNumber || "Order"}
                   </p>
 
                   <p className="mt-1 text-xs text-slate-400">
-                    {formatDate(
-                      order.createdAt
-                    )}
+                    {formatDate(order.createdAt)}
                   </p>
                 </div>
 
@@ -325,8 +252,7 @@ export default function SellerOrderTable({
                     order.orderStatus
                   )}`}
                 >
-                  {order.orderStatus ||
-                    "pending"}
+                  {order.orderStatus || "pending"}
                 </span>
               </div>
 
@@ -357,10 +283,9 @@ export default function SellerOrderTable({
                   </p>
 
                   <p className="mt-1 text-sm font-black text-blue-600">
-                    Rs.{" "}
+                    ${" "}
                     {formatMoney(
-                      order.sellerSubtotal ??
-                        order.total
+                      order.sellerSubtotal ?? order.total
                     )}
                   </p>
                 </div>
@@ -371,9 +296,7 @@ export default function SellerOrderTable({
                     className="inline-flex items-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2.5 text-xs font-bold text-white hover:bg-blue-700"
                   >
                     View
-                    <ArrowRight
-                      size={14}
-                    />
+                    <ArrowRight size={14} />
                   </Link>
                 </div>
               </div>

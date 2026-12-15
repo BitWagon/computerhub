@@ -1,3 +1,4 @@
+
 import { NextResponse } from "next/server";
 
 import { connectDB } from "@/lib/mongodb";
@@ -9,36 +10,26 @@ import {
 
 const DEFAULT_SETTINGS = {
   storeName: "ComputerHub",
-
   storeEmail: "",
-
   supportEmail: "",
-
-  currency: "PKR",
-
+  currency: "USD",
   country: "Pakistan",
-
   maintenanceMode: false,
-
   allowSellerRegistration: true,
-
   allowCustomerRegistration: true,
-
   requireReviewApproval: true,
 };
 
 async function getSettings() {
-  let settings =
-    await AdminSetting.findOne({
-      key: "store",
-    });
+  let settings = await AdminSetting.findOne({
+    key: "store",
+  });
 
   if (!settings) {
-    settings =
-      await AdminSetting.create({
-        key: "store",
-        ...DEFAULT_SETTINGS,
-      });
+    settings = await AdminSetting.create({
+      key: "store",
+      ...DEFAULT_SETTINGS,
+    });
   }
 
   return settings;
@@ -48,15 +39,13 @@ export async function GET() {
   try {
     await connectDB();
 
-    const auth =
-      await requireAdmin();
+    const auth = await requireAdmin();
 
     if (!auth.authorized) {
       return NextResponse.json(
         {
           success: false,
-          message:
-            "Admin authorization required.",
+          message: "Admin authorization required.",
         },
         {
           status: 403,
@@ -64,38 +53,23 @@ export async function GET() {
       );
     }
 
-    const settings =
-      await getSettings();
+    const settings = await getSettings();
 
     return NextResponse.json(
       {
         success: true,
 
         settings: {
-          storeName:
-            settings.storeName,
-
-          storeEmail:
-            settings.storeEmail,
-
-          supportEmail:
-            settings.supportEmail,
-
-          currency:
-            settings.currency,
-
-          country:
-            settings.country,
-
-          maintenanceMode:
-            settings.maintenanceMode,
-
+          storeName: settings.storeName,
+          storeEmail: settings.storeEmail,
+          supportEmail: settings.supportEmail,
+          currency: settings.currency,
+          country: settings.country,
+          maintenanceMode: settings.maintenanceMode,
           allowSellerRegistration:
             settings.allowSellerRegistration,
-
           allowCustomerRegistration:
             settings.allowCustomerRegistration,
-
           requireReviewApproval:
             settings.requireReviewApproval,
         },
@@ -113,8 +87,7 @@ export async function GET() {
     return NextResponse.json(
       {
         success: false,
-        message:
-          "Unable to load settings.",
+        message: "Unable to load settings.",
       },
       {
         status: 500,
@@ -123,21 +96,17 @@ export async function GET() {
   }
 }
 
-export async function PATCH(
-  request
-) {
+export async function PATCH(request) {
   try {
     await connectDB();
 
-    const auth =
-      await requireAdmin();
+    const auth = await requireAdmin();
 
     if (!auth.authorized) {
       return NextResponse.json(
         {
           success: false,
-          message:
-            "Admin authorization required.",
+          message: "Admin authorization required.",
         },
         {
           status: 403,
@@ -145,27 +114,18 @@ export async function PATCH(
       );
     }
 
-    const body =
-      await request.json();
+    const body = await request.json();
 
-    const settings =
-      await getSettings();
+    const settings = await getSettings();
 
-    if (
-      body.storeName !==
-      undefined
-    ) {
-      const value =
-        String(
-          body.storeName
-        ).trim();
+    if (body.storeName !== undefined) {
+      const value = String(body.storeName).trim();
 
       if (!value) {
         return NextResponse.json(
           {
             success: false,
-            message:
-              "Store name cannot be empty.",
+            message: "Store name cannot be empty.",
           },
           {
             status: 400,
@@ -173,54 +133,29 @@ export async function PATCH(
         );
       }
 
-      settings.storeName =
-        value;
+      settings.storeName = value;
     }
 
-    if (
-      body.storeEmail !==
-      undefined
-    ) {
-      settings.storeEmail =
-        String(
-          body.storeEmail
-        )
-          .trim()
-          .toLowerCase();
+    if (body.storeEmail !== undefined) {
+      settings.storeEmail = String(body.storeEmail)
+        .trim()
+        .toLowerCase();
     }
 
-    if (
-      body.supportEmail !==
-      undefined
-    ) {
-      settings.supportEmail =
-        String(
-          body.supportEmail
-        )
-          .trim()
-          .toLowerCase();
+    if (body.supportEmail !== undefined) {
+      settings.supportEmail = String(body.supportEmail)
+        .trim()
+        .toLowerCase();
     }
 
-    if (
-      body.currency !==
-      undefined
-    ) {
-      settings.currency =
-        String(
-          body.currency
-        )
-          .trim()
-          .toUpperCase();
+    if (body.currency !== undefined) {
+      settings.currency = String(body.currency)
+        .trim()
+        .toUpperCase();
     }
 
-    if (
-      body.country !==
-      undefined
-    ) {
-      settings.country =
-        String(
-          body.country
-        ).trim();
+    if (body.country !== undefined) {
+      settings.country = String(body.country).trim();
     }
 
     const booleanFields = [
@@ -230,22 +165,13 @@ export async function PATCH(
       "requireReviewApproval",
     ];
 
-    for (
-      const field of booleanFields
-    ) {
-      if (
-        body[field] !==
-        undefined
-      ) {
-        if (
-          typeof body[field] !==
-          "boolean"
-        ) {
+    for (const field of booleanFields) {
+      if (body[field] !== undefined) {
+        if (typeof body[field] !== "boolean") {
           return NextResponse.json(
             {
               success: false,
-              message:
-                `${field} must be true or false.`,
+              message: `${field} must be true or false.`,
             },
             {
               status: 400,
@@ -253,8 +179,7 @@ export async function PATCH(
           );
         }
 
-        settings[field] =
-          body[field];
+        settings[field] = body[field];
       }
     }
 
@@ -264,34 +189,19 @@ export async function PATCH(
       {
         success: true,
 
-        message:
-          "Settings saved successfully.",
+        message: "Settings saved successfully.",
 
         settings: {
-          storeName:
-            settings.storeName,
-
-          storeEmail:
-            settings.storeEmail,
-
-          supportEmail:
-            settings.supportEmail,
-
-          currency:
-            settings.currency,
-
-          country:
-            settings.country,
-
-          maintenanceMode:
-            settings.maintenanceMode,
-
+          storeName: settings.storeName,
+          storeEmail: settings.storeEmail,
+          supportEmail: settings.supportEmail,
+          currency: settings.currency,
+          country: settings.country,
+          maintenanceMode: settings.maintenanceMode,
           allowSellerRegistration:
             settings.allowSellerRegistration,
-
           allowCustomerRegistration:
             settings.allowCustomerRegistration,
-
           requireReviewApproval:
             settings.requireReviewApproval,
         },
@@ -309,8 +219,7 @@ export async function PATCH(
     return NextResponse.json(
       {
         success: false,
-        message:
-          "Unable to save settings.",
+        message: "Unable to save settings.",
       },
       {
         status: 500,

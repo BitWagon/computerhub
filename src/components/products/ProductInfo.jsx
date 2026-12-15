@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -36,13 +37,18 @@ export default function ProductInfo({ product }) {
       ? Number(product.discount)
       : calculatedDiscount;
 
-  const fallbackImage =
-    "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1000&q=80";
+  const fallbackImage = "/images/product-placeholder.svg";
 
   const productImage =
     product?.image ||
     product?.images?.[0] ||
     fallbackImage;
+
+  const formatMoney = (amount) =>
+    Number(amount || 0).toLocaleString("en-US", {
+      minimumFractionDigits: 0,
+      maximumFractionDigits: 2,
+    });
 
   const increaseQuantity = () => {
     setQuantity((current) => {
@@ -75,32 +81,24 @@ export default function ProductInfo({ product }) {
 
     const cartProduct = {
       ...product,
-
       id: productId,
       _id: productId,
-
       quantity,
-
       image: productImage,
-
       images:
         Array.isArray(product?.images) &&
         product.images.length > 0
           ? product.images
           : [productImage],
-
       price,
       oldPrice,
       originalPrice: oldPrice,
       discount,
-
       sellerName:
         product?.sellerName ||
         product?.seller ||
         "ComputerHub Official",
-
-      freeDelivery:
-        product?.freeDelivery !== false,
+      freeDelivery: product?.freeDelivery !== false,
     };
 
     addToCart(cartProduct, quantity);
@@ -121,8 +119,7 @@ export default function ProductInfo({ product }) {
     product?.seller ||
     "ComputerHub Official";
 
-  const freeDelivery =
-    product?.freeDelivery !== false;
+  const freeDelivery = product?.freeDelivery !== false;
 
   return (
     <div className="space-y-6">
@@ -148,9 +145,7 @@ export default function ProductInfo({ product }) {
       {/* RATING */}
       <div className="flex flex-wrap items-center gap-3">
         <div className="flex items-center gap-1">
-          <span className="text-lg text-yellow-500">
-            ★
-          </span>
+          <span className="text-lg text-yellow-500">★</span>
 
           <span className="font-semibold text-slate-900">
             {Number(product?.rating || 0).toFixed(1)}
@@ -178,12 +173,12 @@ export default function ProductInfo({ product }) {
       <div className="border-y border-slate-200 py-5">
         <div className="flex flex-wrap items-end gap-3">
           <span className="text-3xl font-bold text-slate-900">
-            Rs. {oldPrice.toLocaleString()}
+            ${formatMoney(price)}
           </span>
 
           {oldPrice > price && (
             <span className="pb-1 text-lg text-slate-400 line-through">
-              ${oldPrice.toLocaleString()}
+              ${formatMoney(oldPrice)}
             </span>
           )}
 
@@ -196,7 +191,7 @@ export default function ProductInfo({ product }) {
 
         {oldPrice > price && (
           <p className="mt-2 text-sm font-medium text-green-600">
-           You save Rs. {(oldPrice - price).toLocaleString()}
+            You save ${formatMoney(oldPrice - price)}
           </p>
         )}
 
@@ -210,7 +205,6 @@ export default function ProductInfo({ product }) {
         {stock > 0 ? (
           <div className="flex items-center gap-2 text-sm font-medium text-green-600">
             <span className="h-2.5 w-2.5 rounded-full bg-green-500" />
-
             In Stock
 
             <span className="font-normal text-slate-500">
@@ -220,7 +214,6 @@ export default function ProductInfo({ product }) {
         ) : (
           <div className="flex items-center gap-2 text-sm font-semibold text-red-600">
             <span className="h-2.5 w-2.5 rounded-full bg-red-500" />
-
             Out of Stock
           </div>
         )}
@@ -285,6 +278,7 @@ export default function ProductInfo({ product }) {
         {productId && (
           <Link
             href={`/checkout?product=${productId}&quantity=${quantity}`}
+            aria-disabled={stock <= 0}
             className={`flex flex-1 items-center justify-center gap-2 rounded-xl border border-blue-600 px-6 py-3.5 font-semibold text-blue-600 transition hover:bg-blue-50 ${
               stock <= 0
                 ? "pointer-events-none border-slate-300 text-slate-400"
@@ -309,18 +303,14 @@ export default function ProductInfo({ product }) {
       {added && (
         <div className="rounded-lg border border-green-200 bg-green-50 px-4 py-3 text-sm font-medium text-green-700">
           ✓ {quantity}{" "}
-          {quantity === 1 ? "item" : "items"} added to your
-          cart successfully.
+          {quantity === 1 ? "item" : "items"} added to your cart successfully.
         </div>
       )}
 
       {/* DELIVERY / FEATURES */}
       <div className="grid gap-3 border-t border-slate-200 pt-5 sm:grid-cols-2">
         <div className="flex items-start gap-3">
-          <Truck
-            className="mt-0.5 text-blue-600"
-            size={21}
-          />
+          <Truck className="mt-0.5 text-blue-600" size={21} />
 
           <div>
             <p className="text-sm font-semibold text-slate-900">
@@ -336,10 +326,7 @@ export default function ProductInfo({ product }) {
         </div>
 
         <div className="flex items-start gap-3">
-          <ShieldCheck
-            className="mt-0.5 text-blue-600"
-            size={21}
-          />
+          <ShieldCheck className="mt-0.5 text-blue-600" size={21} />
 
           <div>
             <p className="text-sm font-semibold text-slate-900">

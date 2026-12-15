@@ -1,3 +1,4 @@
+
 export function slugify(value = "") {
   return String(value)
     .toLowerCase()
@@ -12,12 +13,12 @@ export function slugify(value = "") {
 
 export function formatCurrency(
   value = 0,
-  currency = "PKR"
+  currency = "USD"
 ) {
   const amount = Number(value) || 0;
 
   return new Intl.NumberFormat(
-    "en-PK",
+    "en-US",
     {
       style: "currency",
       currency,
@@ -30,7 +31,7 @@ export function formatNumber(
   value = 0
 ) {
   return Number(value || 0).toLocaleString(
-    "en-PK"
+    "en-US"
   );
 }
 

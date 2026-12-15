@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useState } from "react";
@@ -441,7 +442,7 @@ export default function OrdersPage() {
                         </p>
 
                         <p className="mt-1 text-2xl font-black text-blue-600">
-                          PKR{" "}
+                          ${" "}
                           {formatMoney(
                             order.total
                           )}

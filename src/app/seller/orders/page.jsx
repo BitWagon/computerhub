@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
@@ -271,7 +272,7 @@ export default function SellerOrdersPage() {
                   </p>
 
                   <p className="mt-2 text-2xl font-black text-slate-900">
-                    Rs.{" "}
+                    ${" "}
                     {sales.toLocaleString("en-PK")}
                   </p>
                 </div>

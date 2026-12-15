@@ -1,3 +1,4 @@
+
 import mongoose from "mongoose";
 
 const AdminSettingSchema =
@@ -32,7 +33,7 @@ const AdminSettingSchema =
 
       currency: {
         type: String,
-        default: "PKR",
+        default: "USD",
         trim: true,
         uppercase: true,
       },

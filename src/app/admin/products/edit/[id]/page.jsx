@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
@@ -17,13 +18,11 @@ import { toast } from "sonner";
 export default function AdminEditProductPage() {
   const router = useRouter();
   const params = useParams();
-
   const productId = params?.id;
 
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [categoriesLoading, setCategoriesLoading] = useState(true);
-
   const [categories, setCategories] = useState([]);
 
   const [formData, setFormData] = useState({
@@ -49,14 +48,8 @@ export default function AdminEditProductPage() {
     isActive: true,
   });
 
-  // ============================================================
-  // LOAD PRODUCT
-  // ============================================================
-
   useEffect(() => {
-    if (!productId) {
-      return;
-    }
+    if (!productId) return;
 
     async function loadProduct() {
       try {
@@ -74,15 +67,10 @@ export default function AdminEditProductPage() {
         const data = await response.json();
 
         if (!response.ok) {
-          throw new Error(
-            data?.message || "Unable to load product."
-          );
+          throw new Error(data?.message || "Unable to load product.");
         }
 
-        const product =
-          data?.product ||
-          data?.data ||
-          data;
+        const product = data?.product || data?.data || data;
 
         const firstImage = Array.isArray(product?.images)
           ? product.images[0] || ""
@@ -105,22 +93,16 @@ export default function AdminEditProductPage() {
 
         setFormData({
           name: product?.name || "",
-
-          shortDescription:
-            product?.shortDescription || "",
-
-          description:
-            product?.description || "",
+          shortDescription: product?.shortDescription || "",
+          description: product?.description || "",
 
           price:
-            product?.price !== undefined &&
-            product?.price !== null
+            product?.price !== undefined && product?.price !== null
               ? String(product.price)
               : "",
 
           oldPrice:
-            product?.oldPrice !== undefined &&
-            product?.oldPrice !== null
+            product?.oldPrice !== undefined && product?.oldPrice !== null
               ? String(product.oldPrice)
               : product?.originalPrice !== undefined &&
                 product?.originalPrice !== null
@@ -128,7 +110,6 @@ export default function AdminEditProductPage() {
               : "",
 
           sku: product?.sku || "",
-
           brand: product?.brand || "",
 
           category:
@@ -139,51 +120,28 @@ export default function AdminEditProductPage() {
               : product?.category || "",
 
           categoryId: resolvedCategoryId,
-
-          subcategory:
-            product?.subcategory || "",
-
-          processor:
-            product?.processor || "",
-
-          ram:
-            product?.ram || "",
-
-          storage:
-            product?.storage || "",
-
-          graphics:
-            product?.graphics || "",
-
-          screenSize:
-            product?.screenSize || "",
+          subcategory: product?.subcategory || "",
+          processor: product?.processor || "",
+          ram: product?.ram || "",
+          storage: product?.storage || "",
+          graphics: product?.graphics || "",
+          screenSize: product?.screenSize || "",
 
           stock:
-            product?.stock !== undefined &&
-            product?.stock !== null
+            product?.stock !== undefined && product?.stock !== null
               ? String(product.stock)
               : "0",
 
           image: firstImage,
-
-          featured:
-            product?.featured === true,
-
-          freeDelivery:
-            product?.freeDelivery === true,
-
-          isActive:
-            product?.isActive !== false,
+          featured: product?.featured === true,
+          freeDelivery: product?.freeDelivery === true,
+          isActive: product?.isActive !== false,
         });
       } catch (error) {
-        console.error(
-          "Admin edit product loading error:",
-          error
-        );
+        console.error("Admin edit product loading error:", error);
 
         toast.error(
-          error?.message ||
-            "Unable to load product."
+          error?.message || "Unable to load product."
         );
 
         router.push("/admin/products");
@@ -195,57 +153,43 @@ export default function AdminEditProductPage() {
     loadProduct();
   }, [productId, router]);
 
-  // ============================================================
-  // LOAD CATEGORIES
-  // ============================================================
-
   useEffect(() => {
     async function loadCategories() {
       try {
         setCategoriesLoading(true);
 
-        const response = await fetch(
-          "/api/categories",
-          {
-            method: "GET",
-            credentials: "include",
-            cache: "no-store",
-          }
-        );
+        const response = await fetch("/api/categories", {
+          method: "GET",
+          credentials: "include",
+          cache: "no-store",
+        });
 
         const data = await response.json();
 
         if (!response.ok) {
           throw new Error(
-            data?.message ||
-              "Unable to load categories."
+            data?.message || "Unable to load categories."
           );
         }
 
-        const loadedCategories =
-          Array.isArray(data)
-            ? data
-            : Array.isArray(data?.categories)
-            ? data.categories
-            : Array.isArray(data?.data)
-            ? data.data
-            : [];
+        const loadedCategories = Array.isArray(data)
+          ? data
+          : Array.isArray(data?.categories)
+          ? data.categories
+          : Array.isArray(data?.data)
+          ? data.data
+          : [];
 
         setCategories(
           loadedCategories.filter(
-            (category) =>
-              category?.isActive !== false
+            (category) => category?.isActive !== false
           )
         );
       } catch (error) {
-        console.error(
-          "Category loading error:",
-          error
-        );
+        console.error("Category loading error:", error);
 
         toast.error(
-          error?.message ||
-            "Unable to load categories."
+          error?.message || "Unable to load categories."
         );
 
         setCategories([]);
@@ -257,57 +201,33 @@ export default function AdminEditProductPage() {
     loadCategories();
   }, []);
 
-  // ============================================================
-  // INPUT CHANGE
-  // ============================================================
-
   function handleChange(event) {
-    const {
-      name,
-      value,
-      type,
-      checked,
-    } = event.target;
+    const { name, value, type, checked } = event.target;
 
     setFormData((previous) => ({
       ...previous,
-      [name]:
-        type === "checkbox"
-          ? checked
-          : value,
+      [name]: type === "checkbox" ? checked : value,
     }));
   }
 
   function handleCategoryChange(event) {
-    const selectedCategoryId =
-      event.target.value;
+    const selectedCategoryId = event.target.value;
 
-    const selectedCategory =
-      categories.find(
-        (category) =>
-          String(
-            category?._id ||
-              category?.id ||
-              ""
-          ) === selectedCategoryId
-      );
+    const selectedCategory = categories.find(
+      (category) =>
+        String(category?._id || category?.id || "") ===
+        selectedCategoryId
+    );
 
     setFormData((previous) => ({
       ...previous,
-
-      categoryId:
-        selectedCategoryId,
-
+      categoryId: selectedCategoryId,
       category:
         selectedCategory?.name ||
         selectedCategory?.slug ||
         "",
     }));
   }
-
-  // ============================================================
-  // DISCOUNT
-  // ============================================================
 
   const calculatedDiscount = useMemo(() => {
     const price = Number(formData.price);
@@ -323,19 +243,8 @@ export default function AdminEditProductPage() {
       return 0;
     }
 
-    return Math.round(
-      ((oldPrice - price) /
-        oldPrice) *
-        100
-    );
-  }, [
-    formData.price,
-    formData.oldPrice,
-  ]);
-
-  // ============================================================
-  // SUBMIT
-  // ============================================================
+    return Math.round(((oldPrice - price) / oldPrice) * 100);
+  }, [formData.price, formData.oldPrice]);
 
   async function handleSubmit(event) {
     event.preventDefault();
@@ -390,10 +299,7 @@ export default function AdminEditProductPage() {
         ? price
         : Number(formData.oldPrice);
 
-    if (
-      !Number.isFinite(oldPrice) ||
-      oldPrice < 0
-    ) {
+    if (!Number.isFinite(oldPrice) || oldPrice < 0) {
       toast.error("Please enter a valid original price.");
       return;
     }
@@ -406,17 +312,10 @@ export default function AdminEditProductPage() {
     }
 
     const stock =
-      formData.stock === ""
-        ? 0
-        : Number(formData.stock);
+      formData.stock === "" ? 0 : Number(formData.stock);
 
-    if (
-      !Number.isFinite(stock) ||
-      stock < 0
-    ) {
-      toast.error(
-        "Please enter a valid stock quantity."
-      );
+    if (!Number.isFinite(stock) || stock < 0) {
+      toast.error("Please enter a valid stock quantity.");
       return;
     }
 
@@ -428,125 +327,74 @@ export default function AdminEditProductPage() {
     try {
       setSaving(true);
 
-      const response = await fetch(
-        "/api/products",
-        {
-          method: "PATCH",
+      const response = await fetch("/api/products", {
+        method: "PATCH",
 
-          headers: {
-            "Content-Type":
-              "application/json",
-          },
+        headers: {
+          "Content-Type": "application/json",
+        },
 
-          credentials: "include",
+        credentials: "include",
 
-          body: JSON.stringify({
-            productId,
+        body: JSON.stringify({
+          productId,
 
-            name:
-              formData.name.trim(),
+          name: formData.name.trim(),
+          shortDescription: formData.shortDescription.trim(),
+          description: formData.description.trim(),
 
-            shortDescription:
-              formData.shortDescription.trim(),
+          price,
+          oldPrice,
+          originalPrice: oldPrice,
 
-            description:
-              formData.description.trim(),
+          sku: formData.sku.trim(),
+          brand: formData.brand.trim(),
 
-            price,
+          categoryId: cleanCategoryId,
+          subcategory: formData.subcategory.trim(),
 
-            oldPrice,
+          processor: formData.processor.trim(),
+          ram: formData.ram.trim(),
+          storage: formData.storage.trim(),
+          graphics: formData.graphics.trim(),
+          screenSize: formData.screenSize.trim(),
 
-            originalPrice:
-              oldPrice,
+          stock,
 
-            sku:
-              formData.sku.trim(),
+          images: formData.image.trim()
+            ? [formData.image.trim()]
+            : [],
 
-            brand:
-              formData.brand.trim(),
+          image: formData.image.trim(),
 
-            categoryId:
-              cleanCategoryId,
+          featured: formData.featured,
+          freeDelivery: formData.freeDelivery,
+          isActive: formData.isActive,
+        }),
+      });
 
-            subcategory:
-              formData.subcategory.trim(),
+      const data = await response.json();
 
-            processor:
-              formData.processor.trim(),
-
-            ram:
-              formData.ram.trim(),
-
-            storage:
-              formData.storage.trim(),
-
-            graphics:
-              formData.graphics.trim(),
-
-            screenSize:
-              formData.screenSize.trim(),
-
-            stock,
-
-            images:
-              formData.image.trim()
-                ? [
-                    formData.image.trim(),
-                  ]
-                : [],
-
-            image:
-              formData.image.trim(),
-
-            featured:
-              formData.featured,
-
-            freeDelivery:
-              formData.freeDelivery,
-
-            isActive:
-              formData.isActive,
-          }),
-        }
-      );
-
-      const data =
-        await response.json();
-
-      if (
-        !response.ok ||
-        data?.success === false
-      ) {
+      if (!response.ok || data?.success === false) {
         throw new Error(
-          data?.message ||
-            "Unable to update product."
+          data?.message || "Unable to update product."
         );
       }
 
-      toast.success(
-        "Product updated successfully."
-      );
+      toast.success("Product updated successfully.");
 
       router.push("/admin/products");
       router.refresh();
     } catch (error) {
-      console.error(
-        "Admin edit product error:",
-        error
-      );
+      console.error("Admin edit product error:", error);
 
       toast.error(
-        error?.message ||
-          "Unable to update product."
+        error?.message || "Unable to update product."
       );
     } finally {
       setSaving(false);
     }
   }
-
-  // ============================================================
-  // LOADING
-  // ============================================================
 
   if (loading) {
     return (
@@ -564,22 +412,14 @@ export default function AdminEditProductPage() {
     );
   }
 
-  // ============================================================
-  // PAGE
-  // ============================================================
-
   return (
     <main className="min-h-screen bg-slate-50 px-4 py-8 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
 
-        {/* TOP NAVIGATION */}
-
         <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <button
             type="button"
-            onClick={() =>
-              router.push("/admin/products")
-            }
+            onClick={() => router.push("/admin/products")}
             className="inline-flex w-fit items-center gap-2 text-sm font-semibold text-slate-600 transition hover:text-blue-600"
           >
             <ArrowLeft size={17} />
@@ -591,8 +431,6 @@ export default function AdminEditProductPage() {
             Product Management
           </div>
         </div>
-
-        {/* HEADER */}
 
         <div className="mb-6 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
           <div className="relative overflow-hidden px-6 py-8 sm:px-8 lg:px-10">
@@ -621,16 +459,10 @@ export default function AdminEditProductPage() {
           </div>
         </div>
 
-        {/* FORM */}
-
         <form onSubmit={handleSubmit}>
           <div className="grid gap-6 lg:grid-cols-3">
 
-            {/* MAIN COLUMN */}
-
             <div className="space-y-6 lg:col-span-2">
-
-              {/* BASIC INFORMATION */}
 
               <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-7">
                 <div className="mb-6">
@@ -644,7 +476,6 @@ export default function AdminEditProductPage() {
                 </div>
 
                 <div className="space-y-5">
-
                   <div>
                     <label className="mb-2 block text-sm font-semibold text-slate-800">
                       Product Name
@@ -692,8 +523,6 @@ export default function AdminEditProductPage() {
                 </div>
               </section>
 
-              {/* PRICING */}
-
               <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-7">
                 <div className="mb-6 flex items-start gap-3">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-blue-600">
@@ -712,10 +541,9 @@ export default function AdminEditProductPage() {
                 </div>
 
                 <div className="grid gap-5 sm:grid-cols-3">
-
                   <div>
                     <label className="mb-2 block text-sm font-semibold text-slate-800">
-                      Selling Price
+                      Selling Price (USD)
                     </label>
 
                     <input
@@ -731,7 +559,7 @@ export default function AdminEditProductPage() {
 
                   <div>
                     <label className="mb-2 block text-sm font-semibold text-slate-800">
-                      Original Price
+                      Original Price (USD)
                     </label>
 
                     <input
@@ -770,14 +598,10 @@ export default function AdminEditProductPage() {
                       </p>
 
                       <p className="mt-1 text-xs text-emerald-700">
-                        Rs.{" "}
-                        {Number(
-                          formData.oldPrice
-                        ).toLocaleString("en-PK")}{" "}
-                        → Rs.{" "}
-                        {Number(
-                          formData.price
-                        ).toLocaleString("en-PK")}
+                        ${" "}
+                        {Number(formData.oldPrice).toLocaleString("en-US")}{" "}
+                        → ${" "}
+                        {Number(formData.price).toLocaleString("en-US")}
                       </p>
                     </div>
 
@@ -807,8 +631,6 @@ export default function AdminEditProductPage() {
                 </div>
               </section>
 
-              {/* CATALOG */}
-
               <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-7">
                 <div className="mb-6">
                   <h2 className="text-lg font-bold text-slate-900">
@@ -821,7 +643,6 @@ export default function AdminEditProductPage() {
                 </div>
 
                 <div className="grid gap-5 sm:grid-cols-2">
-
                   <div>
                     <label className="mb-2 block text-sm font-semibold text-slate-800">
                       Category
@@ -840,23 +661,18 @@ export default function AdminEditProductPage() {
                           : "Select category"}
                       </option>
 
-                      {categories.map(
-                        (category) => (
-                          <option
-                            key={
-                              category._id ||
-                              category.id ||
-                              category.slug
-                            }
-                            value={
-                              category._id ||
-                              category.id
-                            }
-                          >
-                            {category.name}
-                          </option>
-                        )
-                      )}
+                      {categories.map((category) => (
+                        <option
+                          key={
+                            category._id ||
+                            category.id ||
+                            category.slug
+                          }
+                          value={category._id || category.id}
+                        >
+                          {category.name}
+                        </option>
+                      ))}
                     </select>
                   </div>
 
@@ -892,8 +708,6 @@ export default function AdminEditProductPage() {
                 </div>
               </section>
 
-              {/* SPECIFICATIONS */}
-
               <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-7">
                 <div className="mb-6">
                   <h2 className="text-lg font-bold text-slate-900">
@@ -906,85 +720,30 @@ export default function AdminEditProductPage() {
                 </div>
 
                 <div className="grid gap-5 sm:grid-cols-2">
+                  {[
+                    ["processor", "Processor", "Example: Intel Core i7"],
+                    ["ram", "RAM", "Example: 16GB"],
+                    ["storage", "Storage", "Example: 512GB SSD"],
+                    ["graphics", "Graphics", "Example: RTX 4060"],
+                    ["screenSize", "Screen Size", "Example: 15.6 inch"],
+                  ].map(([name, label, placeholder]) => (
+                    <div key={name}>
+                      <label className="mb-2 block text-sm font-semibold text-slate-800">
+                        {label}
+                      </label>
 
-                  <div>
-                    <label className="mb-2 block text-sm font-semibold text-slate-800">
-                      Processor
-                    </label>
-
-                    <input
-                      type="text"
-                      name="processor"
-                      value={formData.processor}
-                      onChange={handleChange}
-                      placeholder="Example: Intel Core i7"
-                      className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none focus:border-blue-500 focus:ring-4 focus:ring-blue-100"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="mb-2 block text-sm font-semibold text-slate-800">
-                      RAM
-                    </label>
-
-                    <input
-                      type="text"
-                      name="ram"
-                      value={formData.ram}
-                      onChange={handleChange}
-                      placeholder="Example: 16GB"
-                      className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none focus:border-blue-500 focus:ring-4 focus:ring-blue-100"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="mb-2 block text-sm font-semibold text-slate-800">
-                      Storage
-                    </label>
-
-                    <input
-                      type="text"
-                      name="storage"
-                      value={formData.storage}
-                      onChange={handleChange}
-                      placeholder="Example: 512GB SSD"
-                      className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none focus:border-blue-500 focus:ring-4 focus:ring-blue-100"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="mb-2 block text-sm font-semibold text-slate-800">
-                      Graphics
-                    </label>
-
-                    <input
-                      type="text"
-                      name="graphics"
-                      value={formData.graphics}
-                      onChange={handleChange}
-                      placeholder="Example: RTX 4060"
-                      className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none focus:border-blue-500 focus:ring-4 focus:ring-blue-100"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="mb-2 block text-sm font-semibold text-slate-800">
-                      Screen Size
-                    </label>
-
-                    <input
-                      type="text"
-                      name="screenSize"
-                      value={formData.screenSize}
-                      onChange={handleChange}
-                      placeholder="Example: 15.6 inch"
-                      className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none focus:border-blue-500 focus:ring-4 focus:ring-blue-100"
-                    />
-                  </div>
+                      <input
+                        type="text"
+                        name={name}
+                        value={formData[name]}
+                        onChange={handleChange}
+                        placeholder={placeholder}
+                        className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none focus:border-blue-500 focus:ring-4 focus:ring-blue-100"
+                      />
+                    </div>
+                  ))}
                 </div>
               </section>
-
-              {/* IMAGE */}
 
               <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-7">
                 <div className="mb-6 flex items-start gap-3">
@@ -1024,8 +783,7 @@ export default function AdminEditProductPage() {
                         alt="Product preview"
                         className="max-h-64 w-full object-contain"
                         onError={(event) => {
-                          event.currentTarget.style.display =
-                            "none";
+                          event.currentTarget.style.display = "none";
                         }}
                       />
                     </div>
@@ -1034,12 +792,7 @@ export default function AdminEditProductPage() {
               </section>
             </div>
 
-            {/* SIDE COLUMN */}
-
             <aside className="space-y-6">
-
-              {/* STATUS */}
-
               <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
                 <div className="mb-5">
                   <h2 className="text-lg font-bold text-slate-900">
@@ -1052,70 +805,48 @@ export default function AdminEditProductPage() {
                 </div>
 
                 <div className="space-y-3">
+                  {[
+                    [
+                      "isActive",
+                      "Product Active",
+                      "Customers can view this product.",
+                    ],
+                    [
+                      "featured",
+                      "Featured Product",
+                      "Highlight this product on the store.",
+                    ],
+                    [
+                      "freeDelivery",
+                      "Free Delivery",
+                      "Show free delivery for this product.",
+                    ],
+                  ].map(([name, label, description]) => (
+                    <label
+                      key={name}
+                      className="flex cursor-pointer items-start gap-3 rounded-xl border border-slate-200 p-4 transition hover:border-blue-200 hover:bg-blue-50/40"
+                    >
+                      <input
+                        type="checkbox"
+                        name={name}
+                        checked={formData[name]}
+                        onChange={handleChange}
+                        className="mt-1 h-4 w-4"
+                      />
 
-                  <label className="flex cursor-pointer items-start gap-3 rounded-xl border border-slate-200 p-4 transition hover:border-blue-200 hover:bg-blue-50/40">
-                    <input
-                      type="checkbox"
-                      name="isActive"
-                      checked={formData.isActive}
-                      onChange={handleChange}
-                      className="mt-1 h-4 w-4"
-                    />
+                      <span>
+                        <span className="block text-sm font-semibold text-slate-900">
+                          {label}
+                        </span>
 
-                    <span>
-                      <span className="block text-sm font-semibold text-slate-900">
-                        Product Active
+                        <span className="mt-1 block text-xs leading-5 text-slate-500">
+                          {description}
+                        </span>
                       </span>
-
-                      <span className="mt-1 block text-xs leading-5 text-slate-500">
-                        Customers can view this product.
-                      </span>
-                    </span>
-                  </label>
-
-                  <label className="flex cursor-pointer items-start gap-3 rounded-xl border border-slate-200 p-4 transition hover:border-blue-200 hover:bg-blue-50/40">
-                    <input
-                      type="checkbox"
-                      name="featured"
-                      checked={formData.featured}
-                      onChange={handleChange}
-                      className="mt-1 h-4 w-4"
-                    />
-
-                    <span>
-                      <span className="block text-sm font-semibold text-slate-900">
-                        Featured Product
-                      </span>
-
-                      <span className="mt-1 block text-xs leading-5 text-slate-500">
-                        Highlight this product on the store.
-                      </span>
-                    </span>
-                  </label>
-
-                  <label className="flex cursor-pointer items-start gap-3 rounded-xl border border-slate-200 p-4 transition hover:border-blue-200 hover:bg-blue-50/40">
-                    <input
-                      type="checkbox"
-                      name="freeDelivery"
-                      checked={formData.freeDelivery}
-                      onChange={handleChange}
-                      className="mt-1 h-4 w-4"
-                    />
-
-                    <span>
-                      <span className="block text-sm font-semibold text-slate-900">
-                        Free Delivery
-                      </span>
-
-                      <span className="mt-1 block text-xs leading-5 text-slate-500">
-                        Show free delivery for this product.
-                      </span>
-                    </span>
-                  </label>
+                    </label>
+                  ))}
                 </div>
               </section>
-
-              {/* QUICK STATUS */}
 
               <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
                 <div className="mb-5 flex items-center gap-3">
@@ -1148,9 +879,7 @@ export default function AdminEditProductPage() {
                         : "text-slate-600"
                     }`}
                   >
-                    {formData.isActive
-                      ? "Active"
-                      : "Inactive"}
+                    {formData.isActive ? "Active" : "Inactive"}
                   </p>
 
                   <p className="mt-1 text-xs text-slate-500">
@@ -1160,8 +889,6 @@ export default function AdminEditProductPage() {
                   </p>
                 </div>
               </section>
-
-              {/* DELIVERY */}
 
               <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
                 <div className="flex items-start gap-3">
@@ -1185,8 +912,6 @@ export default function AdminEditProductPage() {
             </aside>
           </div>
 
-          {/* ACTION BAR */}
-
           <div className="mt-6 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
               <div>
@@ -1202,9 +927,7 @@ export default function AdminEditProductPage() {
               <div className="flex flex-col-reverse gap-3 sm:flex-row">
                 <button
                   type="button"
-                  onClick={() =>
-                    router.push("/admin/products")
-                  }
+                  onClick={() => router.push("/admin/products")}
                   disabled={saving}
                   className="rounded-xl border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50 disabled:opacity-50"
                 >
@@ -1213,10 +936,7 @@ export default function AdminEditProductPage() {
 
                 <button
                   type="submit"
-                  disabled={
-                    saving ||
-                    categoriesLoading
-                  }
+                  disabled={saving || categoriesLoading}
                   className="inline-flex items-center justify-center gap-2 rounded-xl bg-blue-600 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-60"
                 >
                   {saving ? (

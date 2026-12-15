@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useState } from "react";
@@ -20,7 +21,7 @@ export default function AdminSettingsPage() {
     storeName: "ComputerHub",
     storeEmail: "",
     storePhone: "",
-    currency: "PKR",
+    currency: "USD",
     timezone: "Asia/Karachi",
     maintenanceMode: false,
     allowCustomerRegistration: true,
@@ -41,16 +42,7 @@ export default function AdminSettingsPage() {
       setLoading(true);
       setError("");
 
-      /*
-       * The current project does not require changing
-       * the backend settings API for this frontend redesign.
-       *
-       * Keep the existing settings UI ready for the
-       * store configuration values.
-       */
-      await new Promise((resolve) =>
-        setTimeout(resolve, 300)
-      );
+      await new Promise((resolve) => setTimeout(resolve, 300));
     } catch (err) {
       console.error("Load settings error:", err);
 
@@ -84,25 +76,18 @@ export default function AdminSettingsPage() {
       setMessage("");
       setError("");
 
-      /*
-       * Frontend-only settings redesign.
-       *
-       * No backend or database settings are changed here.
-       * This prevents accidental changes to the working
-       * authentication/API system.
-       */
-      await new Promise((resolve) =>
-        setTimeout(resolve, 500)
-      );
+      await new Promise((resolve) => setTimeout(resolve, 500));
 
-      setMessage("Settings saved successfully.");
+      setMessage(
+        "Settings preview updated. No database changes were made."
+      );
     } catch (err) {
       console.error("Save settings error:", err);
 
       setError(
         err instanceof Error
           ? err.message
-          : "Unable to save settings."
+          : "Unable to update settings preview."
       );
     } finally {
       setSaving(false);
@@ -112,8 +97,6 @@ export default function AdminSettingsPage() {
   return (
     <main className="min-h-screen bg-slate-50 px-4 py-6 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
-
-        {/* Header */}
         <div className="mb-8">
           <Link
             href="/admin"
@@ -147,24 +130,17 @@ export default function AdminSettingsPage() {
             >
               <RefreshCw
                 size={17}
-                className={
-                  loading ? "animate-spin" : ""
-                }
+                className={loading ? "animate-spin" : ""}
               />
               Refresh
             </button>
           </div>
         </div>
 
-        {/* Alerts */}
         {message && (
           <div className="mb-6 rounded-2xl border border-emerald-200 bg-emerald-50 p-4">
             <div className="flex items-center gap-3">
-              <CheckCircle2
-                size={20}
-                className="text-emerald-600"
-              />
-
+              <CheckCircle2 size={20} className="text-emerald-600" />
               <p className="text-sm font-semibold text-emerald-800">
                 {message}
               </p>
@@ -183,7 +159,6 @@ export default function AdminSettingsPage() {
         {loading ? (
           <div className="rounded-2xl border border-slate-200 bg-white px-6 py-20 text-center shadow-sm">
             <div className="mx-auto h-10 w-10 animate-spin rounded-full border-4 border-slate-200 border-t-slate-900" />
-
             <p className="mt-4 text-sm font-medium text-slate-500">
               Loading settings...
             </p>
@@ -191,11 +166,7 @@ export default function AdminSettingsPage() {
         ) : (
           <form onSubmit={handleSave}>
             <div className="grid gap-6 lg:grid-cols-3">
-
-              {/* Main settings */}
               <div className="space-y-6 lg:col-span-2">
-
-                {/* Store information */}
                 <section className="rounded-2xl border border-slate-200 bg-white shadow-sm">
                   <div className="border-b border-slate-200 px-5 py-5 sm:px-6">
                     <div className="flex items-center gap-3">
@@ -207,7 +178,6 @@ export default function AdminSettingsPage() {
                         <h2 className="font-bold text-slate-950">
                           Store Information
                         </h2>
-
                         <p className="mt-0.5 text-sm text-slate-500">
                           Basic marketplace information.
                         </p>
@@ -216,7 +186,6 @@ export default function AdminSettingsPage() {
                   </div>
 
                   <div className="grid gap-5 p-5 sm:grid-cols-2 sm:p-6">
-
                     <div className="sm:col-span-2">
                       <label className="mb-2 block text-sm font-semibold text-slate-700">
                         Store Name
@@ -273,17 +242,11 @@ export default function AdminSettingsPage() {
 
                       <select
                         name="currency"
-                        value={settings.currency}
-                        onChange={handleChange}
-                        className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 outline-none transition focus:border-slate-400 focus:bg-white focus:ring-4 focus:ring-slate-100"
+                        value="USD"
+                        disabled
+                        className="w-full rounded-xl border border-slate-200 bg-slate-100 px-4 py-3 text-sm font-medium text-slate-900 outline-none"
                       >
-                        <option value="PKR">
-                          PKR — Pakistani Rupee
-                        </option>
-
-                        <option value="USD">
-                          USD — US Dollar
-                        </option>
+                        <option value="USD">USD — US Dollar ($)</option>
                       </select>
                     </div>
 
@@ -298,19 +261,13 @@ export default function AdminSettingsPage() {
                         onChange={handleChange}
                         className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 outline-none transition focus:border-slate-400 focus:bg-white focus:ring-4 focus:ring-slate-100"
                       >
-                        <option value="Asia/Karachi">
-                          Asia/Karachi
-                        </option>
-
-                        <option value="UTC">
-                          UTC
-                        </option>
+                        <option value="Asia/Karachi">Asia/Karachi</option>
+                        <option value="UTC">UTC</option>
                       </select>
                     </div>
                   </div>
                 </section>
 
-                {/* Platform settings */}
                 <section className="rounded-2xl border border-slate-200 bg-white shadow-sm">
                   <div className="border-b border-slate-200 px-5 py-5 sm:px-6">
                     <div className="flex items-center gap-3">
@@ -322,7 +279,6 @@ export default function AdminSettingsPage() {
                         <h2 className="font-bold text-slate-950">
                           Platform Preferences
                         </h2>
-
                         <p className="mt-0.5 text-sm text-slate-500">
                           Control marketplace availability.
                         </p>
@@ -331,13 +287,11 @@ export default function AdminSettingsPage() {
                   </div>
 
                   <div className="divide-y divide-slate-100">
-
                     <label className="flex cursor-pointer items-center justify-between gap-5 p-5 sm:p-6">
                       <div>
                         <p className="font-semibold text-slate-950">
                           Customer Registration
                         </p>
-
                         <p className="mt-1 text-sm leading-5 text-slate-500">
                           Allow new customers to create accounts.
                         </p>
@@ -346,9 +300,7 @@ export default function AdminSettingsPage() {
                       <input
                         type="checkbox"
                         name="allowCustomerRegistration"
-                        checked={
-                          settings.allowCustomerRegistration
-                        }
+                        checked={settings.allowCustomerRegistration}
                         onChange={handleChange}
                         className="h-5 w-5 shrink-0 rounded border-slate-300"
                       />
@@ -359,7 +311,6 @@ export default function AdminSettingsPage() {
                         <p className="font-semibold text-slate-950">
                           Seller Registration
                         </p>
-
                         <p className="mt-1 text-sm leading-5 text-slate-500">
                           Allow new sellers to register.
                         </p>
@@ -368,9 +319,7 @@ export default function AdminSettingsPage() {
                       <input
                         type="checkbox"
                         name="allowSellerRegistration"
-                        checked={
-                          settings.allowSellerRegistration
-                        }
+                        checked={settings.allowSellerRegistration}
                         onChange={handleChange}
                         className="h-5 w-5 shrink-0 rounded border-slate-300"
                       />
@@ -381,7 +330,6 @@ export default function AdminSettingsPage() {
                         <p className="font-semibold text-slate-950">
                           Maintenance Mode
                         </p>
-
                         <p className="mt-1 text-sm leading-5 text-slate-500">
                           Temporarily restrict normal store access.
                         </p>
@@ -399,9 +347,7 @@ export default function AdminSettingsPage() {
                 </section>
               </div>
 
-              {/* Security sidebar */}
               <div className="space-y-6">
-
                 <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
                   <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600">
                     <ShieldCheck size={21} />
@@ -412,18 +358,14 @@ export default function AdminSettingsPage() {
                   </h2>
 
                   <p className="mt-2 text-sm leading-6 text-slate-500">
-                    Your authentication and account security
-                    remain protected by the existing ComputerHub
-                    authentication system.
+                    Your authentication and account security remain
+                    protected by the existing ComputerHub authentication
+                    system.
                   </p>
 
                   <div className="mt-5 space-y-3">
                     <div className="flex items-center gap-3 rounded-xl bg-slate-50 p-3">
-                      <Lock
-                        size={17}
-                        className="text-slate-500"
-                      />
-
+                      <Lock size={17} className="text-slate-500" />
                       <span className="text-sm font-medium text-slate-700">
                         Secure authentication
                       </span>
@@ -434,7 +376,6 @@ export default function AdminSettingsPage() {
                         size={17}
                         className="text-emerald-600"
                       />
-
                       <span className="text-sm font-medium text-slate-700">
                         Admin access protected
                       </span>
@@ -443,22 +384,18 @@ export default function AdminSettingsPage() {
                 </section>
 
                 <section className="rounded-2xl bg-slate-950 p-5 text-white shadow-sm sm:p-6">
-                  <Settings
-                    size={24}
-                    className="text-slate-300"
-                  />
+                  <Settings size={24} className="text-slate-300" />
 
                   <h2 className="mt-5 text-lg font-bold">
                     ComputerHub Admin
                   </h2>
 
                   <p className="mt-2 text-sm leading-6 text-slate-300">
-                    Keep your marketplace configuration
-                    consistent before going live.
+                    Keep your marketplace configuration consistent
+                    before going live.
                   </p>
                 </section>
 
-                {/* Save */}
                 <button
                   type="submit"
                   disabled={saving}
@@ -466,10 +403,7 @@ export default function AdminSettingsPage() {
                 >
                   {saving ? (
                     <>
-                      <RefreshCw
-                        size={17}
-                        className="animate-spin"
-                      />
+                      <RefreshCw size={17} className="animate-spin" />
                       Saving...
                     </>
                   ) : (

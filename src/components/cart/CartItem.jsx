@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -16,70 +17,46 @@ import { useWishlist } from "@/context/WishlistContext";
 
 export default function CartItem({ item }) {
   const {
-  updateQuantity,
-  removeFromCart,
-} = useCart();
+    updateQuantity,
+    removeFromCart,
+  } = useCart();
 
   const {
     isInWishlist,
     toggleWishlist,
   } = useWishlist();
 
-  const productId =
-    item.id ||
-    item._id?.toString();
+  const productId = item.id || item._id?.toString();
 
   const image =
     item.image ||
     item.images?.[0] ||
-    "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=600&q=80";
+    "/images/product-placeholder.svg";
 
-  const price = Number(
-    item.price || 0
-  );
+  const price = Number(item.price || 0);
 
   const oldPrice = Number(
-    item.oldPrice ||
-      item.originalPrice ||
-      0
+    item.oldPrice || item.originalPrice || 0
   );
 
-  let discount = Number(
-    item.discount || 0
-  );
+  let discount = Number(item.discount || 0);
 
-  if (
-    !discount &&
-    oldPrice > price &&
-    oldPrice > 0
-  ) {
+  if (!discount && oldPrice > price && oldPrice > 0) {
     discount = Math.round(
-      ((oldPrice - price) /
-        oldPrice) *
-        100
+      ((oldPrice - price) / oldPrice) * 100
     );
   }
 
-  const quantity = Number(
-    item.quantity || 1
-  );
-
-  const stock = Number(
-    item.stock || 0
-  );
-
-  const itemTotal =
-    price * quantity;
+  const quantity = Number(item.quantity || 1);
+  const stock = Number(item.stock || 0);
+  const itemTotal = price * quantity;
 
   const totalOriginalPrice =
-    oldPrice > price
-      ? oldPrice * quantity
-      : 0;
+    oldPrice > price ? oldPrice * quantity : 0;
 
   const totalSavings =
     totalOriginalPrice > itemTotal
-      ? totalOriginalPrice -
-        itemTotal
+      ? totalOriginalPrice - itemTotal
       : 0;
 
   const seller =
@@ -87,32 +64,29 @@ export default function CartItem({ item }) {
     item.seller ||
     "ComputerHub Official";
 
-  const freeDelivery =
-    item.freeDelivery !== false;
+  const freeDelivery = item.freeDelivery !== false;
 
-  const isWishlisted =
-    productId
-      ? isInWishlist(productId)
-      : false;
+  const isWishlisted = productId
+    ? isInWishlist(productId)
+    : false;
 
-  const canIncrease =
-  stock > 0 &&
-  quantity < stock;
+  const canIncrease = stock > 0 && quantity < stock;
+
+  const formatMoney = (amount) =>
+    Number(amount || 0).toLocaleString("en-US", {
+      minimumFractionDigits: 0,
+      maximumFractionDigits: 2,
+    });
 
   function handleWishlist() {
-    if (!productId) {
-      return;
-    }
+    if (!productId) return;
 
     toggleWishlist({
       ...item,
       id: productId,
       _id: productId,
       image,
-      images:
-        item.images?.length
-          ? item.images
-          : [image],
+      images: item.images?.length ? item.images : [image],
       price,
       oldPrice,
       discount,
@@ -126,17 +100,13 @@ export default function CartItem({ item }) {
     <article className="border-b border-gray-200 p-5 last:border-b-0">
       <div className="flex flex-col gap-5 sm:flex-row">
         {/* PRODUCT IMAGE */}
-
         <Link
           href={`/products/${productId}`}
           className="flex h-32 w-full flex-shrink-0 items-center justify-center overflow-hidden rounded-lg border border-gray-200 bg-white sm:h-32 sm:w-32"
         >
           <Image
             src={image}
-            alt={
-              item.name ||
-              "Product"
-            }
+            alt={item.name || "Product"}
             width={300}
             height={300}
             className="h-full w-full object-contain p-2 transition duration-300 hover:scale-105"
@@ -144,17 +114,13 @@ export default function CartItem({ item }) {
         </Link>
 
         {/* PRODUCT DETAILS */}
-
         <div className="min-w-0 flex-1">
           <Link
             href={`/products/${productId}`}
             className="line-clamp-2 text-base font-semibold leading-6 text-gray-900 transition hover:text-blue-600"
           >
-            {item.name ||
-              "Product"}
+            {item.name || "Product"}
           </Link>
-
-          {/* BRAND */}
 
           {item.brand && (
             <p className="mt-1 text-sm text-gray-500">
@@ -166,11 +132,8 @@ export default function CartItem({ item }) {
           )}
 
           {/* SELLER */}
-
           <div className="mt-2 flex items-center gap-1.5 text-sm">
-            <span className="text-gray-500">
-              Sold by
-            </span>
+            <span className="text-gray-500">Sold by</span>
 
             <span className="font-semibold text-gray-900">
               {seller}
@@ -183,30 +146,22 @@ export default function CartItem({ item }) {
           </div>
 
           {/* FREE DELIVERY */}
-
           {freeDelivery && (
             <div className="mt-2 flex items-center gap-1.5 text-xs font-semibold text-green-600">
-              <Truck
-                size={16}
-                strokeWidth={2}
-              />
-
-              <span>
-                Free delivery
-              </span>
+              <Truck size={16} strokeWidth={2} />
+              <span>Free delivery</span>
             </div>
           )}
 
           {/* PRICE */}
-
           <div className="mt-4 flex flex-wrap items-center gap-2">
             <span className="text-lg font-bold text-gray-900">
-              Rs. {price.toLocaleString()}
+              ${formatMoney(price)}
             </span>
 
             {oldPrice > price && (
               <span className="text-sm text-gray-400 line-through">
-                Rs. {oldPrice.toLocaleString()}
+                ${formatMoney(oldPrice)}
               </span>
             )}
 
@@ -218,15 +173,13 @@ export default function CartItem({ item }) {
           </div>
 
           {/* SAVINGS */}
-
           {totalSavings > 0 && (
             <p className="mt-1 text-xs font-semibold text-green-600">
-              You save Rs. {totalSavings.toLocaleString()}
+              You save ${formatMoney(totalSavings)}
             </p>
           )}
 
           {/* STOCK */}
-
           {stock > 0 && (
             <p
               className={`mt-2 text-xs font-medium ${
@@ -249,10 +202,8 @@ export default function CartItem({ item }) {
         </div>
 
         {/* ACTIONS */}
-
         <div className="flex flex-row items-center justify-between gap-4 sm:w-40 sm:flex-col sm:items-end sm:justify-between">
           {/* REMOVE / WISHLIST */}
-
           <div className="flex items-center gap-3">
             <button
               type="button"
@@ -275,21 +226,13 @@ export default function CartItem({ item }) {
             >
               <Heart
                 size={19}
-                fill={
-                  isWishlisted
-                    ? "currentColor"
-                    : "none"
-                }
+                fill={isWishlisted ? "currentColor" : "none"}
               />
             </button>
 
             <button
               type="button"
-              onClick={() =>
-                removeFromCart(
-                  productId
-                )
-              }
+              onClick={() => removeFromCart(productId)}
               className="text-gray-400 transition hover:text-red-600"
               aria-label={`Remove ${item.name}`}
               title="Remove from cart"
@@ -299,19 +242,13 @@ export default function CartItem({ item }) {
           </div>
 
           {/* QUANTITY */}
-
           <div className="flex items-center overflow-hidden rounded-lg border border-gray-300">
             <button
               type="button"
               onClick={() =>
-                updateQuantity(
-                  productId,
-                  quantity - 1
-                )
+                updateQuantity(productId, quantity - 1)
               }
-              disabled={
-                quantity <= 1
-              }
+              disabled={quantity <= 1}
               className="flex h-9 w-9 items-center justify-center text-gray-600 transition hover:bg-gray-100 disabled:cursor-not-allowed disabled:opacity-40"
               aria-label="Decrease quantity"
             >
@@ -325,14 +262,9 @@ export default function CartItem({ item }) {
             <button
               type="button"
               onClick={() =>
-                updateQuantity(
-                  productId,
-                  quantity + 1
-                )
+                updateQuantity(productId, quantity + 1)
               }
-              disabled={
-                !canIncrease
-              }
+              disabled={!canIncrease}
               className="flex h-9 w-9 items-center justify-center text-gray-600 transition hover:bg-gray-100 disabled:cursor-not-allowed disabled:opacity-40"
               aria-label="Increase quantity"
             >
@@ -341,14 +273,13 @@ export default function CartItem({ item }) {
           </div>
 
           {/* ITEM TOTAL */}
-
           <div className="text-right">
             <p className="text-xs text-gray-500">
               Item total
             </p>
 
             <p className="font-bold text-gray-900">
-             Rs. {itemTotal.toLocaleString()}
+              ${formatMoney(itemTotal)}
             </p>
           </div>
         </div>

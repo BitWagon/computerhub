@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import {
   ArrowRight,
@@ -29,7 +30,7 @@ const sections = [
     number: "02",
     title: "Payments",
     text:
-      "All prices are displayed in Pakistani Rupees (PKR). Orders are confirmed after successful payment verification or Cash on Delivery confirmation.",
+      "All prices are displayed in US Dollars (USD). Orders are confirmed after successful payment verification or Cash on Delivery confirmation.",
   },
   {
     icon: Truck,
