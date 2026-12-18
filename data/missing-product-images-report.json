@@ -1,0 +1,748 @@
+{
+  "generatedAt": "2026-12-15T10:10:45.101Z",
+  "totalProducts": 87,
+  "productsMissingImages": 74,
+  "productsWithImages": 13,
+  "products": [
+    {
+      "id": "6b1a888cb4664c00e1c20673",
+      "name": "STARLINK Mini Kit AC Dual Band Wi-Fi System WHITE",
+      "brand": "Starlink",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "02535001-513",
+      "description": "STARLINK Mini Kit AC Dual Band Wi-Fi System WHITE",
+      "isActive": true
+    },
+    {
+      "id": "6b1a888db4664c00e1c20674",
+      "name": "MSI PRO MP242LE 23.8\" (1920x1080) 100Hz 1ms BLACK Monitor 3-year warranty",
+      "brand": "MSI",
+      "category": "Monitors",
+      "subcategory": "",
+      "sku": "PRO-MP242LE",
+      "description": "MSI PRO MP242LE 23.8\" (1920x1080) 100Hz 1ms BLACK Monitor 3-year warranty",
+      "isActive": true
+    },
+    {
+      "id": "6b1a888db4664c00e1c20675",
+      "name": "MSI CYBORG 15MAX GAMING Core™ Ultra 7 240H 512GB SSD 16GB 15.6\" (1920x1080) 144Hz WIN11 NVIDIA® RTX 5070 8192MB PLATINUM GRAY Backlit Keyboard",
+      "brand": "MSI",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "CYBORG 15 MAX C2WG-444US",
+      "description": "MSI CYBORG 15MAX GAMING Core™ Ultra 7 240H 512GB SSD 16GB 15.6\" (1920x1080) 144Hz WIN11 NVIDIA® RTX 5070 8192MB PLATINUM GRAY Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a888db4664c00e1c20676",
+      "name": "LG Gram Book Core™ Ultra 5 115U 512GB SSD 8GB 15\" (1920x1080) TOUCHSCREEN WIN11 TITAN BLACK",
+      "brand": "LG",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "15U50U-H.AR55U1",
+      "description": "LG Gram Book Core™ Ultra 5 115U 512GB SSD 8GB 15\" (1920x1080) TOUCHSCREEN WIN11 TITAN BLACK",
+      "isActive": true
+    },
+    {
+      "id": "6b1a888eb4664c00e1c20677",
+      "name": "Lenovo YOGA 7 16ILL10 2-IN-1 Core™ Ultra 7 256V 512GB SSD 16GB 16\" (1920x1200) TOUCHSCREEN WIN11 LUNA GREY Backlit Keyboard",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "83JT0047US",
+      "description": "Lenovo YOGA 7 16ILL10 2-IN-1 Core™ Ultra 7 256V 512GB SSD 16GB 16\" (1920x1200) TOUCHSCREEN WIN11 LUNA GREY Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a888eb4664c00e1c20678",
+      "name": "Lenovo YOGA 7 16ILL10 2-IN-1 Core™ Ultra 5 226V 512GB SSD 16GB 16\" (1920x1200) TOUCHSCREEN WIN11 LUNA GREY Backlit Keyboard FP Reader",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "83JT0000US",
+      "description": "Lenovo YOGA 7 16ILL10 2-IN-1 Core™ Ultra 5 226V 512GB SSD 16GB 16\" (1920x1200) TOUCHSCREEN WIN11 LUNA GREY Backlit Keyboard FP Reader",
+      "isActive": true
+    },
+    {
+      "id": "6b1a888eb4664c00e1c20679",
+      "name": "Lenovo USI Stylus Pen",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "GX81B10212",
+      "description": "Lenovo USI Stylus Pen",
+      "isActive": true
+    },
+    {
+      "id": "6b1a888eb4664c00e1c2067a",
+      "name": "Lenovo ThinkStation P3 TINY WORKSTATION Core™ Ultra 7 265 512GB SSD 16GB WIN11 Pro NVIDIA® A400 4096MB BLACK Keyboard Mouse",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "30K6000SUS",
+      "description": "Lenovo ThinkStation P3 TINY WORKSTATION Core™ Ultra 7 265 512GB SSD 16GB WIN11 Pro NVIDIA® A400 4096MB BLACK Keyboard Mouse",
+      "isActive": true
+    },
+    {
+      "id": "6b1a888fb4664c00e1c2067b",
+      "name": "Lenovo ThinkPad X1 CARBON Gen 14 AURA EDITION Core™ Ultra 7 365 vPro 1TB SSD 32GB 14\" (1920x1200) TOUCHSCREEN WIN11 Pro BLACK Backlit Keyboard FP Reader 1-year on-site warranty",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "21V7006GUS",
+      "description": "Lenovo ThinkPad X1 CARBON Gen 14 AURA EDITION Core™ Ultra 7 365 vPro 1TB SSD 32GB 14\" (1920x1200) TOUCHSCREEN WIN11 Pro BLACK Backlit Keyboard FP Reader 1-year on-site warranty",
+      "isActive": true
+    },
+    {
+      "id": "6b1a888fb4664c00e1c2067c",
+      "name": "Lenovo ThinkPad T14 Gen 7 Copilot+ Core™ Ultra 7 355 512GB SSD 32GB 14\" WUXGA (1920x1200) IPS WIN11 Pro IR Webcam BLACK Backlit Keyboard FP Reader",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "21WN00C7US",
+      "description": "Lenovo ThinkPad T14 Gen 7 Copilot+ Core™ Ultra 7 355 512GB SSD 32GB 14\" WUXGA (1920x1200) IPS WIN11 Pro IR Webcam BLACK Backlit Keyboard FP Reader",
+      "isActive": true
+    },
+    {
+      "id": "6b1a888fb4664c00e1c2067d",
+      "name": "Lenovo ThinkPad T14 Gen 7 AMD Ryzen™ AI 7 PRO 450 512GB SSD 16GB 14\" (1920x1200) TOUCHSCREEN WIN11 Pro BLACK Backlit Keyboard FP Reader 1 year on-site warranty",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "21WV0007US",
+      "description": "Lenovo ThinkPad T14 Gen 7 AMD Ryzen™ AI 7 PRO 450 512GB SSD 16GB 14\" (1920x1200) TOUCHSCREEN WIN11 Pro BLACK Backlit Keyboard FP Reader 1 year on-site warranty",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8890b4664c00e1c2067e",
+      "name": "Lenovo ThinkPad P16s Gen 4 MOBILE WORKSTATION Core™ Ultra 7 255H 2TB SSD 96GB 16\" (1920x1200) WIN11 Pro NVIDIA® RTX PRO 500 Blackwell 6144MB BLACK Backlit Keyboard FP Reader",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "21QV002HUS",
+      "description": "Lenovo ThinkPad P16s Gen 4 MOBILE WORKSTATION Core™ Ultra 7 255H 2TB SSD 96GB 16\" (1920x1200) WIN11 Pro NVIDIA® RTX PRO 500 Blackwell 6144MB BLACK Backlit Keyboard FP Reader",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8890b4664c00e1c2067f",
+      "name": "Lenovo ThinkPad P14s Gen 7 MOBILE WORKSTATION AMD Ryzen™ AI 7 PRO 450 512GB SSD 16GB 14\" (1920x1200) WIN11 Pro BLACK Backlit Keyboard FP Reader",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "21X0000AUS",
+      "description": "Lenovo ThinkPad P14s Gen 7 MOBILE WORKSTATION AMD Ryzen™ AI 7 PRO 450 512GB SSD 16GB 14\" (1920x1200) WIN11 Pro BLACK Backlit Keyboard FP Reader",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8890b4664c00e1c20680",
+      "name": "Lenovo ThinkPad P14s Gen 6 MOBILE WORKSTATION Core™ Ultra 7 265H 2TB SSD 96GB 14.5\" (3072x1920) 120Hz WIN11 Pro NVIDIA® RTX PRO 1000 Blackwell 8192MB BLACK Backlit Keyboard",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "21QT0024US",
+      "description": "Lenovo ThinkPad P14s Gen 6 MOBILE WORKSTATION Core™ Ultra 7 265H 2TB SSD 96GB 14.5\" (3072x1920) 120Hz WIN11 Pro NVIDIA® RTX PRO 1000 Blackwell 8192MB BLACK Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8890b4664c00e1c20681",
+      "name": "Lenovo ThinkPad P14s Gen 6 MOBILE WORKSTATION AMD Ryzen™ AI 7 PRO 350 1TB SSD 32GB 14\" (1920x1200) WIN11 Pro BLACK Backlit Keyboard FP Reader",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "21QL0013US",
+      "description": "Lenovo ThinkPad P14s Gen 6 MOBILE WORKSTATION AMD Ryzen™ AI 7 PRO 350 1TB SSD 32GB 14\" (1920x1200) WIN11 Pro BLACK Backlit Keyboard FP Reader",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8891b4664c00e1c20682",
+      "name": "Lenovo ThinkCentre X ALL-IN-ONE Aura Edition Core™ Ultra 5 325 512GB SSD 16GB 27.6\" (2560x2880) WIN11 Pro ECLIPSE BLACK Wireless Euterpe Keyboard & Mouse 1-year onsite warranty",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "13H40016US",
+      "description": "Lenovo ThinkCentre X ALL-IN-ONE Aura Edition Core™ Ultra 5 325 512GB SSD 16GB 27.6\" (2560x2880) WIN11 Pro ECLIPSE BLACK Wireless Euterpe Keyboard & Mouse 1-year onsite warranty",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8891b4664c00e1c20683",
+      "name": "Lenovo SLIM 3 15ITN9 Intel® N150 128GB UFS 8GB 15.6\" (1920x1080) WIN11 ABYSS BLUE",
+      "brand": "Lenovo",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "83L7002KUS",
+      "description": "Lenovo SLIM 3 15ITN9 Intel® N150 128GB UFS 8GB 15.6\" (1920x1080) WIN11 ABYSS BLUE",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8891b4664c00e1c20684",
+      "name": "Lenovo Legion M600 Wireless Gaming Mouse",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "GY50X79385",
+      "description": "Lenovo Legion M600 Wireless Gaming Mouse",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8891b4664c00e1c20685",
+      "name": "Lenovo SLIM 3 15ITN9 Intel® N150 128GB UFS 8GB 15.6\" (1920x1080) WIN11 ARTIC GREY",
+      "brand": "Lenovo",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "83L7002FUS",
+      "description": "Lenovo SLIM 3 15ITN9 Intel® N150 128GB UFS 8GB 15.6\" (1920x1080) WIN11 ARTIC GREY",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8892b4664c00e1c20686",
+      "name": "Lenovo SLIM 3 15ITN9 Intel® N150 128GB UFS 8GB 15.6\" (1920x1080) WIN11 FROST BLUE",
+      "brand": "Lenovo",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "83L7002MUS",
+      "description": "Lenovo SLIM 3 15ITN9 Intel® N150 128GB UFS 8GB 15.6\" (1920x1080) WIN11 FROST BLUE",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8892b4664c00e1c20687",
+      "name": "Lenovo 24ILL11 ALL-IN-ONE Core™ Ultra 5 226V 512GB 16GB 23.8\" (1920x1080) WIN11 LUNA GRAY Wireless Keyboard & Mouse",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "F0JX0008US",
+      "description": "Lenovo 24ILL11 ALL-IN-ONE Core™ Ultra 5 226V 512GB 16GB 23.8\" (1920x1080) WIN11 LUNA GRAY Wireless Keyboard & Mouse",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8892b4664c00e1c20688",
+      "name": "Lenovo 5 14Q8Y11 2-IN-1 Snapdragon® X2 Plus X2P-42-100 512GB SSD 16GB 14\" (1920x1200) TOUCHSCREEN WIN11 LUNA GREY Backlit Keyboard Lenovo® Pen Gen 2",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "83UK000YUS",
+      "description": "Lenovo 5 14Q8Y11 2-IN-1 Snapdragon® X2 Plus X2P-42-100 512GB SSD 16GB 14\" (1920x1200) TOUCHSCREEN WIN11 LUNA GREY Backlit Keyboard Lenovo® Pen Gen 2",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8893b4664c00e1c20689",
+      "name": "Lenovo 300 Wireless Compact Mouse w/Battery FROST BLUE",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "GY51L15679",
+      "description": "Lenovo 300 Wireless Compact Mouse w/Battery FROST BLUE",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8893b4664c00e1c2068a",
+      "name": "iBUYPOWER Chimera KM7 Full-Size Wired Membrane RGB Keyboard and Optical Mouse Bundle BLACK",
+      "brand": "iBUYPOWER",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "KM7",
+      "description": "iBUYPOWER Chimera KM7 Full-Size Wired Membrane RGB Keyboard and Optical Mouse Bundle BLACK",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8893b4664c00e1c2068b",
+      "name": "HP ProBook 4 G2iS Core™ 5 315 256GB SSD 8GB 14\" (2880x1800) OLED 120Hz WIN11 Pro MIST SILVER Backlit Keyboard",
+      "brand": "HP",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "E83HVAT#ABA",
+      "description": "HP ProBook 4 G2iS Core™ 5 315 256GB SSD 8GB 14\" (2880x1800) OLED 120Hz WIN11 Pro MIST SILVER Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8893b4664c00e1c2068c",
+      "name": "HP ProBook 4 G2i Core™ Ultra 7 355 512GB SSD 16GB 14\" (1920x1200) WIN11 Pro SILVER Backlit Keyboard FP Reader",
+      "brand": "HP",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "DG4U6UT#ABA",
+      "description": "HP ProBook 4 G2i Core™ Ultra 7 355 512GB SSD 16GB 14\" (1920x1200) WIN11 Pro SILVER Backlit Keyboard FP Reader",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8894b4664c00e1c2068d",
+      "name": "HP ProBook 4 G1q Snapdragon® X X1-26-100 512GB SSD 16GB 14\" (1920x1200) WIN11 Pro PIKE SILVER Backlit Keyboard FP Reader",
+      "brand": "HP",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "BG6J9UT#ABA",
+      "description": "HP ProBook 4 G1q Snapdragon® X X1-26-100 512GB SSD 16GB 14\" (1920x1200) WIN11 Pro PIKE SILVER Backlit Keyboard FP Reader",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8894b4664c00e1c2068e",
+      "name": "HP OmniStudio 27-CW0054 ALL-IN-ONE AMD Ryzen™ AI 7 445 1TB SSD 16GB 27\" (1920x1080) TOUCHSCREEN WIN11 JET BLACK Wireless Keyboard & Mouse",
+      "brand": "HP",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "CF3X6AA#ABA",
+      "description": "HP OmniStudio 27-CW0054 ALL-IN-ONE AMD Ryzen™ AI 7 445 1TB SSD 16GB 27\" (1920x1080) TOUCHSCREEN WIN11 JET BLACK Wireless Keyboard & Mouse",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8894b4664c00e1c2068f",
+      "name": "HP OmniBook X Flip 14-KB0023 2-IN-1 Core™ Ultra 7 355 1TB SSD 16GB 14\" (1920x1200) OLED TOUCHSCREEN WIN11 METEOR SILVER Backlit Keyboard",
+      "brand": "HP",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "D3KN6UA#ABA",
+      "description": "HP OmniBook X Flip 14-KB0023 2-IN-1 Core™ Ultra 7 355 1TB SSD 16GB 14\" (1920x1200) OLED TOUCHSCREEN WIN11 METEOR SILVER Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8895b4664c00e1c20690",
+      "name": "HP OmniBook 3 17-DP0105 AMD Ryzen™ 5 40 512GB SSD 8GB 17.3\" (1920x1080) WIN11 GLACIER SILVER",
+      "brand": "HP",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "D10F0UA#ABA",
+      "description": "HP OmniBook 3 17-DP0105 AMD Ryzen™ 5 40 512GB SSD 8GB 17.3\" (1920x1080) WIN11 GLACIER SILVER",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8895b4664c00e1c20691",
+      "name": "HP OmniBook 3 16-BY0015 AMD Ryzen™ 5 40 256GB SSD 8GB 16\" (1920x1200) TOUCHSCREEN WIN11 GLACIER SILVER",
+      "brand": "HP",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "D7NF2UA#ABA",
+      "description": "HP OmniBook 3 16-BY0015 AMD Ryzen™ 5 40 256GB SSD 8GB 16\" (1920x1200) TOUCHSCREEN WIN11 GLACIER SILVER",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8895b4664c00e1c20692",
+      "name": "HP EliteBook 8 G2i Core™ Ultra 7 355 512GB SSD 32GB 16\" (1920x1200) WIN11 Pro GLACIER SILVER Backlit Keyboard FP Reader",
+      "brand": "HP",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "D81P3UT#ABA",
+      "description": "HP EliteBook 8 G2i Core™ Ultra 7 355 512GB SSD 32GB 16\" (1920x1200) WIN11 Pro GLACIER SILVER Backlit Keyboard FP Reader",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8895b4664c00e1c20693",
+      "name": "HP 14-DQ6104 Intel® N150 128GB UFS 4GB 14\" (1366x768) WIN11 HONEY LAVENDER",
+      "brand": "HP",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "D0SN8UA#ABA",
+      "description": "HP 14-DQ6104 Intel® N150 128GB UFS 4GB 14\" (1366x768) WIN11 HONEY LAVENDER",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8896b4664c00e1c20694",
+      "name": "HP 14-DQ6103 Intel® N150 128GB UFS 4GB 14\" (1366x768) WIN11 WILLOW GREEN",
+      "brand": "HP",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "D0SN7UA#ABA",
+      "description": "HP 14-DQ6103 Intel® N150 128GB UFS 4GB 14\" (1366x768) WIN11 WILLOW GREEN",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8896b4664c00e1c20695",
+      "name": "Gigabyte ‎GAMING A16 AMD Ryzen™ 7 170 512GB SSD 16GB 16\" (1920x1200) 165Hz WIN11 NVIDIA® RTX 5050 8192MB BLACK STEEL Backlit Keyboard",
+      "brand": "Gigabyte",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "GAMING A16 5THP3US893SH",
+      "description": "Gigabyte ‎GAMING A16 AMD Ryzen™ 7 170 512GB SSD 16GB 16\" (1920x1200) 165Hz WIN11 NVIDIA® RTX 5050 8192MB BLACK STEEL Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8896b4664c00e1c20696",
+      "name": "Dell XPS 13260 Core™ 7 355 512GB SSD 16GB 13.4\" (2560x1600) TOUCHSCREEN 120Hz WIN11 STORM Backlit Keyboard 1-year on-site warranty",
+      "brand": "Dell",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "LDX13260-7386STR-PUS",
+      "description": "Dell XPS 13260 Core™ 7 355 512GB SSD 16GB 13.4\" (2560x1600) TOUCHSCREEN 120Hz WIN11 STORM Backlit Keyboard 1-year on-site warranty",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8897b4664c00e1c20697",
+      "name": "Dell XPS 13260 Core™ 5 320 512GB SSD 8GB 13.4\" (2560x1600) TOUCHSCREEN 120Hz WIN11 SKY Backlit Keyboard 1-year on-site warranty",
+      "brand": "Dell",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "LDX13260-5953SKY-PUS",
+      "description": "Dell XPS 13260 Core™ 5 320 512GB SSD 8GB 13.4\" (2560x1600) TOUCHSCREEN 120Hz WIN11 SKY Backlit Keyboard 1-year on-site warranty",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8897b4664c00e1c20698",
+      "name": "Dell 15 DC15250 Core™ i5-1334U 512GB SSD 8GB 15.6\" (1920x1080) TOUCHSCREEN WIN11 CARBON BLACK",
+      "brand": "Dell",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "LDC15250-5434BLK-PUS",
+      "description": "Dell 15 DC15250 Core™ i5-1334U 512GB SSD 8GB 15.6\" (1920x1080) TOUCHSCREEN WIN11 CARBON BLACK",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8897b4664c00e1c20699",
+      "name": "Dell Alienware A15265 GAMING AMD Ryzen™ 7 260 1TB SSD 16GB 15.3\" (1920x1200) 165Hz WIN11 NVIDIA® RTX 5060 8192MB BLACK Backlit Keyboard",
+      "brand": "Dell",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "LDA15265-7348BLK-PUS",
+      "description": "Dell Alienware A15265 GAMING AMD Ryzen™ 7 260 1TB SSD 16GB 15.3\" (1920x1200) 165Hz WIN11 NVIDIA® RTX 5060 8192MB BLACK Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8897b4664c00e1c2069a",
+      "name": "Dell 15 DC15250 Core™ i5-1334U 512GB SSD 8GB 15.6\" (1920x1080) TOUCHSCREEN 120Hz WIN11 CARBON BLACK 1-year on-site warranty",
+      "brand": "Dell",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "LDC15250-5315BLK-PUS",
+      "description": "Dell 15 DC15250 Core™ i5-1334U 512GB SSD 8GB 15.6\" (1920x1080) TOUCHSCREEN 120Hz WIN11 CARBON BLACK 1-year on-site warranty",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8898b4664c00e1c2069b",
+      "name": "Asus ZenBook DUO UX8407AA-PSX9T Core™ Ultra X9 388H 1TB SSD 32GB DUAL 14.5\" (2880x1800) OLED TOUCHSCREEN 144Hz WIN11 MOHER GRAY Detachable Backlit Keyboard Sleeve and Stylus Included",
+      "brand": "ASUS",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "UX8407AA-PSX9T",
+      "description": "Asus ZenBook DUO UX8407AA-PSX9T Core™ Ultra X9 388H 1TB SSD 32GB DUAL 14.5\" (2880x1800) OLED TOUCHSCREEN 144Hz WIN11 MOHER GRAY Detachable Backlit Keyboard Sleeve and Stylus Included",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8898b4664c00e1c2069c",
+      "name": "Asus VivoBook F1404VAP Core™ 5 120U 512GB SSD 8GB 14\" (1920x1080) WIN11 AURORA WHITE w/ Backpack & Mouse",
+      "brand": "ASUS",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "F1404VAP-QB52-WH",
+      "description": "Asus VivoBook F1404VAP Core™ 5 120U 512GB SSD 8GB 14\" (1920x1080) WIN11 AURORA WHITE w/ Backpack & Mouse",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8898b4664c00e1c2069d",
+      "name": "Asus TUF A16 FA608PM GAMING AMD Ryzen™ 7 8745HX 512GB SSD 16GB 16\" (1920x1200) 165Hz WIN11 NVIDIA® RTX 5060 8192MB JAEGAR GRAY Backlit Keyboard",
+      "brand": "ASUS",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "FA608PM-WB73",
+      "description": "Asus TUF A16 FA608PM GAMING AMD Ryzen™ 7 8745HX 512GB SSD 16GB 16\" (1920x1200) 165Hz WIN11 NVIDIA® RTX 5060 8192MB JAEGAR GRAY Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8899b4664c00e1c2069e",
+      "name": "Asus ROG STRIX G16 G615JMR-AS74 GAMING Core™ i7-14650HX 1TB SSD 16GB 16\" (1920x1200) 3ms 165Hz WIN11 NVIDIA® RTX 5060 8192MB ECLIPSE GRAY Backlit Keyboard",
+      "brand": "ASUS",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "G615JMR-AS74",
+      "description": "Asus ROG STRIX G16 G615JMR-AS74 GAMING Core™ i7-14650HX 1TB SSD 16GB 16\" (1920x1200) 3ms 165Hz WIN11 NVIDIA® RTX 5060 8192MB ECLIPSE GRAY Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8899b4664c00e1c2069f",
+      "name": "Apple 2026 MacBook Air M5 10-core CPU 10-core GPU 512GB SSD 16GB 15.3\" (2880x1864) Liquid Retina MacOS STARLIGHT Backlit Keyboard",
+      "brand": "Apple",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "MDVD4LL/A",
+      "description": "Apple 2026 MacBook Air M5 10-core CPU 10-core GPU 512GB SSD 16GB 15.3\" (2880x1864) Liquid Retina MacOS STARLIGHT Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8899b4664c00e1c206a0",
+      "name": "Apple 2026 MacBook Air M5 10-core CPU 10-core GPU 512GB SSD 16GB 15.3\" (2880x1864) Liquid Retina MacOS SKY BLUE Backlit Keyboard",
+      "brand": "Apple",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "MDVQ4LL/A",
+      "description": "Apple 2026 MacBook Air M5 10-core CPU 10-core GPU 512GB SSD 16GB 15.3\" (2880x1864) Liquid Retina MacOS SKY BLUE Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a8899b4664c00e1c206a1",
+      "name": "Apple Mac Mini 2026 Desktop M6 12-Core CPU with 12-Core GPU 512GB 24GB MAC OS SILVER",
+      "brand": "Apple",
+      "category": "Desktops",
+      "subcategory": "",
+      "sku": "MHQM4LL/A",
+      "description": "Apple Mac Mini 2026 Desktop M6 12-Core CPU with 12-Core GPU 512GB 24GB MAC OS SILVER",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889ab4664c00e1c206a2",
+      "name": "Apple Mac Mini 2026 Desktop M6 12-Core CPU with 12-Core GPU 512GB 16GB MAC OS SILVER",
+      "brand": "Apple",
+      "category": "Desktops",
+      "subcategory": "",
+      "sku": "MHQL4LL/A",
+      "description": "Apple Mac Mini 2026 Desktop M6 12-Core CPU with 12-Core GPU 512GB 16GB MAC OS SILVER",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889ab4664c00e1c206a3",
+      "name": "Apple Mac Mini 2026 Desktop M6 12-Core CPU with 12-Core GPU 256GB 16GB MAC OS SILVER",
+      "brand": "Apple",
+      "category": "Desktops",
+      "subcategory": "",
+      "sku": "MHQK4LL/A",
+      "description": "Apple Mac Mini 2026 Desktop M6 12-Core CPU with 12-Core GPU 256GB 16GB MAC OS SILVER",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889ab4664c00e1c206a4",
+      "name": "Apple 2026 MacBook Air M5 10-core CPU 8-core GPU 512GB SSD 16GB 13\" (2560x1664) Mac OS MIDNIGHT Backlit Keyboard FP Reader",
+      "brand": "Apple",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "MDHE4LL/A",
+      "description": "Apple 2026 MacBook Air M5 10-core CPU 8-core GPU 512GB SSD 16GB 13\" (2560x1664) Mac OS MIDNIGHT Backlit Keyboard FP Reader",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889bb4664c00e1c206a5",
+      "name": "AOC 16T20 15.6\" (1920x1080) IPS Portable Monitor BLACK with Smart Cover and Speakers",
+      "brand": "AOC",
+      "category": "Monitors",
+      "subcategory": "",
+      "sku": "16T20",
+      "description": "AOC 16T20 15.6\" (1920x1080) IPS Portable Monitor BLACK with Smart Cover and Speakers",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889bb4664c00e1c206a6",
+      "name": "Acer NITRO V 16 ANV16-I31-70WA GAMING Core™ 7 240H 512GB SSD 16GB 16\" (1920x1200) 165Hz WIN11 NVIDIA® RTX 5060 8192MB BLACK Backlit Keyboard",
+      "brand": "Acer",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "NH.U5EAA.005",
+      "description": "Acer NITRO V 16 ANV16-I31-70WA GAMING Core™ 7 240H 512GB SSD 16GB 16\" (1920x1200) 165Hz WIN11 NVIDIA® RTX 5060 8192MB BLACK Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889bb4664c00e1c206a7",
+      "name": "Acer ChromeBook CB315-7H-C7F8 Intel® N50 128GB eMMC 4GB 15.6\" (1920x1080) ChromeOS ELEMENTAL BLUE w/ Sleeve",
+      "brand": "Acer",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "NX.JWQAA.001",
+      "description": "Acer ChromeBook CB315-7H-C7F8 Intel® N50 128GB eMMC 4GB 15.6\" (1920x1080) ChromeOS ELEMENTAL BLUE w/ Sleeve",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889bb4664c00e1c206a8",
+      "name": "Acer ChromeBook CB315-7H-C0ZH Intel® N50 128GB eMMC 4GB 15.6\" (1920x1080) ChromeOS SILVER w/ Sleeve",
+      "brand": "Acer",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "NX.JW0AA.001",
+      "description": "Acer ChromeBook CB315-7H-C0ZH Intel® N50 128GB eMMC 4GB 15.6\" (1920x1080) ChromeOS SILVER w/ Sleeve",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889cb4664c00e1c206a9",
+      "name": "Acer ChromeBook CB315-7HT-C7GN Intel® N50 128GB 8GB 15.6\" (1920x1080) TOUCHSCREEN Chrome OS SPARKLING SILVER w/ Sleeve",
+      "brand": "Acer",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "NX.W1YAA.001",
+      "description": "Acer ChromeBook CB315-7HT-C7GN Intel® N50 128GB 8GB 15.6\" (1920x1080) TOUCHSCREEN Chrome OS SPARKLING SILVER w/ Sleeve",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889cb4664c00e1c206aa",
+      "name": "Acer Aspire Lite AL15-410P-R5NR AMD Ryzen™ 5 3500U 512GB SSD 8GB 15.6\" (1920x1080) WIN11 IRON 3-month Microsoft® 365 Personal",
+      "brand": "Acer",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "NX.X0RAA.001",
+      "description": "Acer Aspire Lite AL15-410P-R5NR AMD Ryzen™ 5 3500U 512GB SSD 8GB 15.6\" (1920x1080) WIN11 IRON 3-month Microsoft® 365 Personal",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889cb4664c00e1c206ab",
+      "name": "Lenovo ThinkPad P14s Gen 7 MOBILE WORKSTATION Core™ Ultra 9 386H 2TB SSD 96GB 14.5\" (3072x1920) 120Hz WIN11 Pro NVIDIA RTX PRO™ 1000 Blackwell 8192MB BLACK Backlit Keyboard FP Reader",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "21XJX004R1-R",
+      "description": "Lenovo ThinkPad P14s Gen 7 MOBILE WORKSTATION Core™ Ultra 9 386H 2TB SSD 96GB 14.5\" (3072x1920) 120Hz WIN11 Pro NVIDIA RTX PRO™ 1000 Blackwell 8192MB BLACK Backlit Keyboard FP Reader",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889db4664c00e1c206ac",
+      "name": "Lenovo ThinkPad P14s Gen 7 MOBILE WORKSTATION Core™ Ultra 7 366H 2TB SSD 64GB 14.5\" (3072x1920) 120Hz WIN11 Pro NVIDIA RTX PRO™ 1000 Blackwell 8192MB BLACK Backlit Keyboard FP Reader",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "21XJX003R1-R",
+      "description": "Lenovo ThinkPad P14s Gen 7 MOBILE WORKSTATION Core™ Ultra 7 366H 2TB SSD 64GB 14.5\" (3072x1920) 120Hz WIN11 Pro NVIDIA RTX PRO™ 1000 Blackwell 8192MB BLACK Backlit Keyboard FP Reader",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889db4664c00e1c206ad",
+      "name": "Lenovo ThinkPad P14s Gen 7 MOBILE WORKSTATION Core™ Ultra 7 356H 1TB SSD 32GB 14.5\" (1920x1200) WIN11 Pro NVIDIA RTX PRO™ 500 Blackwell 6144MB BLACK Backlit Keyboard FP Reader",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "21XJX002R1-R",
+      "description": "Lenovo ThinkPad P14s Gen 7 MOBILE WORKSTATION Core™ Ultra 7 356H 1TB SSD 32GB 14.5\" (1920x1200) WIN11 Pro NVIDIA RTX PRO™ 500 Blackwell 6144MB BLACK Backlit Keyboard FP Reader",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889db4664c00e1c206ae",
+      "name": "Lenovo ThinkPad E14 Gen 7 AMD Ryzen™ 5 220 256GB SSD 8GB 14\" (1920x1200) TOUCHSCREEN WIN11 Pro ECLIPSE BLACK Backlit Keyboard",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "21T1X000R2-R",
+      "description": "Lenovo ThinkPad E14 Gen 7 AMD Ryzen™ 5 220 256GB SSD 8GB 14\" (1920x1200) TOUCHSCREEN WIN11 Pro ECLIPSE BLACK Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889db4664c00e1c206af",
+      "name": "Lenovo SLIM 5 16IPH11 Core™ Ultra 7 355 1TB SSD 16GB 16\" (1920x1200) TOUCHSCREEN 120HZ WIN11 COSMIC BLUE Backlit Keyboard",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "83S6X006R1-R",
+      "description": "Lenovo SLIM 5 16IPH11 Core™ Ultra 7 355 1TB SSD 16GB 16\" (1920x1200) TOUCHSCREEN 120HZ WIN11 COSMIC BLUE Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889eb4664c00e1c206b0",
+      "name": "Lenovo Pro 5 16IPH11 Core™ Ultra 9 386H 1TB SSD 32GB 16\" (2880x1800) OLED TOUCHSCREEN 120Hz WIN11 NVIDIA® RTX 5050 8192MB LUNA GRAY Backlit Keyboard",
+      "brand": "Lenovo",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "83SKX000R1-R",
+      "description": "Lenovo Pro 5 16IPH11 Core™ Ultra 9 386H 1TB SSD 32GB 16\" (2880x1800) OLED TOUCHSCREEN 120Hz WIN11 NVIDIA® RTX 5050 8192MB LUNA GRAY Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889eb4664c00e1c206b1",
+      "name": "HP OmniStudio 27-CY0127C ALL-IN-ONE Core™ Ultra 5 325 1TB SSD 16GB 27\" (1920x1080) TOUCHSCREEN WIN11 COTTON WHITE Wireless Keyboard & Mouse US Sales Only",
+      "brand": "HP",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "D2QL7AAR#ABA",
+      "description": "HP OmniStudio 27-CY0127C ALL-IN-ONE Core™ Ultra 5 325 1TB SSD 16GB 27\" (1920x1080) TOUCHSCREEN WIN11 COTTON WHITE Wireless Keyboard & Mouse US Sales Only",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889eb4664c00e1c206b2",
+      "name": "HP OmniBook 5 16-FB0200 Snapdragon® X1-26-100 1TB SSD 16GB 16\" (1920x1200) OLED TOUCHSCREEN WIN11 GLACIER SILVER US Sales Only",
+      "brand": "HP",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "C5AS0UAR#ABA",
+      "description": "HP OmniBook 5 16-FB0200 Snapdragon® X1-26-100 1TB SSD 16GB 16\" (1920x1200) OLED TOUCHSCREEN WIN11 GLACIER SILVER US Sales Only",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889fb4664c00e1c206b3",
+      "name": "iBUYPOWER ELEMENT SE GAMING AMD Ryzen™ 7 8700F 1TB 32GB WIN11 AMD Radeon RX 7700XT 12288MB BLACK",
+      "brand": "iBUYPOWER",
+      "category": "Desktops",
+      "subcategory": "",
+      "sku": "ESA7R77XT01-R",
+      "description": "iBUYPOWER ELEMENT SE GAMING AMD Ryzen™ 7 8700F 1TB 32GB WIN11 AMD Radeon RX 7700XT 12288MB BLACK",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889fb4664c00e1c206b4",
+      "name": "HP OmniDesk Slim S03-0933WB Core™ i3-14100 512GB SSD 8GB WIN11 METEOR SILVER w/ HP 527sf 27\" Monitor",
+      "brand": "HP",
+      "category": "Monitors",
+      "subcategory": "",
+      "sku": "S03-0933WB-R",
+      "description": "HP OmniDesk Slim S03-0933WB Core™ i3-14100 512GB SSD 8GB WIN11 METEOR SILVER w/ HP 527sf 27\" Monitor",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889fb4664c00e1c206b5",
+      "name": "HP OmniDesk Slim S03-0933WB Core™ i3-14100 512GB SSD 8GB WIN11 METEOR SILVER Desktop Only",
+      "brand": "HP",
+      "category": "Desktops",
+      "subcategory": "",
+      "sku": "S03-0933WB-NM-R",
+      "description": "HP OmniDesk Slim S03-0933WB Core™ i3-14100 512GB SSD 8GB WIN11 METEOR SILVER Desktop Only",
+      "isActive": true
+    },
+    {
+      "id": "6b1a889fb4664c00e1c206b6",
+      "name": "HP OmniDesk Slim S03-0903W Core™ i3-14100 512GB SSD 8GB WIN11 METEOR SILVER",
+      "brand": "HP",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "S03-0903W-R",
+      "description": "HP OmniDesk Slim S03-0903W Core™ i3-14100 512GB SSD 8GB WIN11 METEOR SILVER",
+      "isActive": true
+    },
+    {
+      "id": "6b1a88a0b4664c00e1c206b7",
+      "name": "HP OmniDesk Slim S03-0013 Core™ i5-14400 512GB SSD 16GB WIN11 METEOR SILVER",
+      "brand": "HP",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "S03-0013W-R",
+      "description": "HP OmniDesk Slim S03-0013 Core™ i5-14400 512GB SSD 16GB WIN11 METEOR SILVER",
+      "isActive": true
+    },
+    {
+      "id": "6b1a88a0b4664c00e1c206b8",
+      "name": "HP 22-DG0023W ALL-IN-ONE Intel® N200 128GB SSD 8GB 21.45\" (1920x1080) WIN11 WHITE",
+      "brand": "HP",
+      "category": "Desktops",
+      "subcategory": "",
+      "sku": "22-DG0023W-R",
+      "description": "HP 22-DG0023W ALL-IN-ONE Intel® N200 128GB SSD 8GB 21.45\" (1920x1080) WIN11 WHITE",
+      "isActive": true
+    },
+    {
+      "id": "6b1a88a0b4664c00e1c206b9",
+      "name": "Dell EC27250 ALL-IN-ONE Core™ i5-1334U 512GB SSD 16GB 27\" (1920x1080) WIN11 WHITE Wireless Keyboard & Mouse",
+      "brand": "Dell",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "EC27250-100-R",
+      "description": "Dell EC27250 ALL-IN-ONE Core™ i5-1334U 512GB SSD 16GB 27\" (1920x1080) WIN11 WHITE Wireless Keyboard & Mouse",
+      "isActive": true
+    },
+    {
+      "id": "6b1a88a0b4664c00e1c206ba",
+      "name": "Dell EC24250 ALL-IN-ONE Core™ i5-1334U 512GB SSD 16GB 23.8\" (1920x1080) WIN11 WHITE",
+      "brand": "Dell",
+      "category": "Desktops",
+      "subcategory": "",
+      "sku": "EC24250-R",
+      "description": "Dell EC24250 ALL-IN-ONE Core™ i5-1334U 512GB SSD 16GB 23.8\" (1920x1080) WIN11 WHITE",
+      "isActive": true
+    },
+    {
+      "id": "6b1a88a1b4664c00e1c206bb",
+      "name": "Dell Alienware Aurora 16250 GAMING Core™ 7 240H 512GB SSD 16GB 16\" (2560x1600) 120Hz WIN11 NVIDIA® RTX 5050 8192MB INTERSTELLAR INDIGO Backlit Keyboard",
+      "brand": "Dell",
+      "category": "Accessories",
+      "subcategory": "",
+      "sku": "LAC16250-75116V-R",
+      "description": "Dell Alienware Aurora 16250 GAMING Core™ 7 240H 512GB SSD 16GB 16\" (2560x1600) 120Hz WIN11 NVIDIA® RTX 5050 8192MB INTERSTELLAR INDIGO Backlit Keyboard",
+      "isActive": true
+    },
+    {
+      "id": "6b1a88a1b4664c00e1c206bc",
+      "name": "Dell 15 DC15250 Core™ 3 100U 512GB SSD 8GB 15.6\" (1920x1080) 120Hz WIN11 CARBON BLACK",
+      "brand": "Dell",
+      "category": "Laptops",
+      "subcategory": "",
+      "sku": "LDC15250-3876BLK-PUS-R",
+      "description": "Dell 15 DC15250 Core™ 3 100U 512GB SSD 8GB 15.6\" (1920x1080) 120Hz WIN11 CARBON BLACK",
+      "isActive": true
+    }
+  ]
+}

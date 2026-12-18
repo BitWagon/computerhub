@@ -1,0 +1,20 @@
+
+{
+  "products": [
+    {
+      "id": "6b1a888cb4664c00e1c20673",
+      "sku": "02535001-513",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/189/18910/18910935.jpg"
+    },
+    {
+      "id": "6b1a888db4664c00e1c20674",
+      "sku": "PRO-MP242LE",
+      "image": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Monitor/2026/MP242L/MP242L-1-400x400.png"
+    },
+    {
+      "id": "6b1a888eb4664c00e1c20677",
+      "sku": "83JT0047US",
+      "image": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Yoga/Yoga_7_2_in_1_16ILL10/Compressedimage/Yoga_7_2_in_1_16ILL10_CT1_22.png"
+    }
+  ]
+}
