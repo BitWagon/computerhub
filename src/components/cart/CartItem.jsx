@@ -105,12 +105,13 @@ export default function CartItem({ item }) {
           className="flex h-32 w-full flex-shrink-0 items-center justify-center overflow-hidden rounded-lg border border-gray-200 bg-white sm:h-32 sm:w-32"
         >
           <Image
-            src={image}
-            alt={item.name || "Product"}
-            width={300}
-            height={300}
-            className="h-full w-full object-contain p-2 transition duration-300 hover:scale-105"
-          />
+              src={image}
+              unoptimized
+              alt={item.name || "Product"}
+              width={300}
+              height={300}
+              className="h-full w-full object-contain p-2 transition duration-300 hover:scale-105"
+            />
         </Link>
 
         {/* PRODUCT DETAILS */}

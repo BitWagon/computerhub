@@ -105,12 +105,13 @@ export default function SellerProductTable({
                       <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-xl border border-gray-200 bg-gray-50">
                         {image ? (
                           <Image
-                            src={image}
-                            alt={product.name || "Product"}
-                            fill
-                            sizes="56px"
-                            className="object-cover"
-                          />
+                              src={image}
+                              unoptimized
+                              alt={product.name || "Product"}
+                              fill
+                              sizes="56px"
+                              className="object-cover"
+                            />
                         ) : (
                           <div className="flex h-full w-full items-center justify-center">
                             <Package

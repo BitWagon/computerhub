@@ -1,0 +1,2669 @@
+{
+  "generatedAt": "2026-12-20T18:05:00.941Z",
+  "auditType": "READ ONLY - NO DATABASE CHANGES",
+  "totalProducts": 87,
+  "productsWithImages": 87,
+  "productsMissingImages": 0,
+  "totalImageUrls": 96,
+  "imageUrlsOK": 90,
+  "brokenImageUrls": 1,
+  "blockedImageUrls": 1,
+  "reviewImageUrls": 4,
+  "duplicateDatabaseSkus": [
+    {
+      "sku": "(NO SKU)",
+      "count": 2
+    }
+  ],
+  "duplicateMappingSkus": [],
+  "mappingMismatches": [
+    {
+      "name": "STARLINK Mini Kit AC Dual Band Wi-Fi System WHITE",
+      "sku": "02535001-513",
+      "databaseRecordId": "6b1a888cb4664c00e1c20673",
+      "imageCount": 1,
+      "images": [
+        "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/189/18910/18910935.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://nztoner.com/cdn/shop/files/StarLink-Mini-Internet-Kit_1024x.png?v=1750684486"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/189/18910/18910935.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "MSI CYBORG 15MAX GAMING Core™ Ultra 7 240H 512GB SSD 16GB 15.6\" (1920x1080) 144Hz WIN11 NVIDIA® RTX 5070 8192MB PLATINUM GRAY Backlit Keyboard",
+      "sku": "CYBORG 15 MAX C2WG-444US",
+      "databaseRecordId": "6b1a888db4664c00e1c20675",
+      "imageCount": 1,
+      "images": [
+        "https://i5.walmartimages.com/seo/MSI-Cyborg-Max-15-6-144Hz-Gaming-Laptop-Intel-Core-7-240H-NVIDIA-GeForce-RTX-5070-16GB-RAM-512GB-SSD-2026_f7d59568-75fa-4f83-ad77-bc3eb9a3b2eb.b60b9b07a9c141812201a421ece52c6e.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://storage-asset.msi.com/global/picture/image/feature/nb/2026-intel/cyborg-15-max-c2w/design/design-nb-back.png"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://i5.walmartimages.com/seo/MSI-Cyborg-Max-15-6-144Hz-Gaming-Laptop-Intel-Core-7-240H-NVIDIA-GeForce-RTX-5070-16GB-RAM-512GB-SSD-2026_f7d59568-75fa-4f83-ad77-bc3eb9a3b2eb.b60b9b07a9c141812201a421ece52c6e.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo YOGA 7 16ILL10 2-IN-1 Core™ Ultra 7 256V 512GB SSD 16GB 16\" (1920x1200) TOUCHSCREEN WIN11 LUNA GREY Backlit Keyboard",
+      "sku": "83JT0047US",
+      "databaseRecordId": "6b1a888eb4664c00e1c20677",
+      "imageCount": 1,
+      "images": [
+        "https://psrefstuff.lenovo.com/syspool/Sys/Image/Yoga/Yoga_7_2_in_1_16ILL10/Compressedimage/Yoga_7_2_in_1_16ILL10_CT1_22.png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://p1-ofp.static.pub/fes/cms/2026/05/28/km36fq96a10tvlni5qoj98ax5adjvi723403.png"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Yoga/Yoga_7_2_in_1_16ILL10/Compressedimage/Yoga_7_2_in_1_16ILL10_CT1_22.png",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo YOGA 7 16ILL10 2-IN-1 Core™ Ultra 5 226V 512GB SSD 16GB 16\" (1920x1200) TOUCHSCREEN WIN11 LUNA GREY Backlit Keyboard FP Reader",
+      "sku": "83JT0000US",
+      "databaseRecordId": "6b1a888eb4664c00e1c20678",
+      "imageCount": 1,
+      "images": [
+        "https://psrefstuff.lenovo.com/syspool/Sys/Image/Yoga/Yoga_7_2_in_1_16ILL10/Compressedimage/Yoga_7_2_in_1_16ILL10_CT1_22.png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://p1-ofp.static.pub/fes/cms/2026/05/28/km36fq96a10tvlni5qoj98ax5adjvi723403.png"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Yoga/Yoga_7_2_in_1_16ILL10/Compressedimage/Yoga_7_2_in_1_16ILL10_CT1_22.png",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo USI Stylus Pen",
+      "sku": "GX81B10212",
+      "databaseRecordId": "6b1a888eb4664c00e1c20679",
+      "imageCount": 1,
+      "images": [
+        "https://p1-ofp.static.pub/medias/bWFzdGVyfHJvb3R8MjM4NDV8aW1hZ2UvcG5nfGgyYS9oMTQvMTQ3MzAwNjA2Mjc5OTgucG5nfGUzMjk2MGNjZGU3Y2Y2YmU4ZGRiZTAyOTc3NWY0MzhlZWQzMzA2ZGFlZjE0ZjI4N2VlYjJlZDExZGMzMzI4NDI/GX81B10212_500_1.png?height=584&width=584"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://cdn11.bigcommerce.com/s-sp9oc95xrw/images/stencil/1280x1280/products/10125/50934/21paDPjgvuL._AC___72795.1665679427.1280.1280__06883.1673008006.jpg?c=2%3Fimbypass%3Don"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://p1-ofp.static.pub/medias/bWFzdGVyfHJvb3R8MjM4NDV8aW1hZ2UvcG5nfGgyYS9oMTQvMTQ3MzAwNjA2Mjc5OTgucG5nfGUzMjk2MGNjZGU3Y2Y2YmU4ZGRiZTAyOTc3NWY0MzhlZWQzMzA2ZGFlZjE0ZjI4N2VlYjJlZDExZGMzMzI4NDI/GX81B10212_500_1.png?height=584&width=584",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkStation P3 TINY WORKSTATION Core™ Ultra 7 265 512GB SSD 16GB WIN11 Pro NVIDIA® A400 4096MB BLACK Keyboard Mouse",
+      "sku": "30K6000SUS",
+      "databaseRecordId": "6b1a888eb4664c00e1c2067a",
+      "imageCount": 1,
+      "images": [
+        "https://p3-ofp.static.pub/fes/cms/2025/05/09/i4livwii0fdxk7zeh3zhwatxbi57z9232541.png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://product-media.cdn.t1.com/product-channel/18414/2026/7/1/2fd69bc4b3f6cf1b41615fdb983054bd.png"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://p3-ofp.static.pub/fes/cms/2025/05/09/i4livwii0fdxk7zeh3zhwatxbi57z9232541.png",
+          "status": "ERROR",
+          "httpStatus": null,
+          "contentType": null,
+          "detail": "Request timed out"
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad X1 CARBON Gen 14 AURA EDITION Core™ Ultra 7 365 vPro 1TB SSD 32GB 14\" (1920x1200) TOUCHSCREEN WIN11 Pro BLACK Backlit Keyboard FP Reader 1-year on-site warranty",
+      "sku": "21V7006GUS",
+      "databaseRecordId": "6b1a888fb4664c00e1c2067b",
+      "imageCount": 1,
+      "images": [
+        "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-x1-series/len101t0159/thinkpadx1-gen-14-inch-intel-series-tn.png?height=584&width=584"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://cdn.helloedge.fr/assets/images/products/custom/1200x1200/image-1790092994177-190586917.jpg"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-x1-series/len101t0159/thinkpadx1-gen-14-inch-intel-series-tn.png?height=584&width=584",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad T14 Gen 7 AMD Ryzen™ AI 7 PRO 450 512GB SSD 16GB 14\" (1920x1200) TOUCHSCREEN WIN11 Pro BLACK Backlit Keyboard FP Reader 1 year on-site warranty",
+      "sku": "21WV0007US",
+      "databaseRecordId": "6b1a888fb4664c00e1c2067d",
+      "imageCount": 1,
+      "images": [
+        "https://p4-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-t-series/LEN101T0156/lenovo-thinkpad-t14-gen-7-14-amd-series-tn.abeaca4e36a2e152.png?height=584&width=584"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://p4-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-t-series/LEN101T0156/lenovo-thinkpad-t14-gen-7-14-amd-pdp-hero.fab1e79cad9f02fe.png?height=584&width=584"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://p4-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-t-series/LEN101T0156/lenovo-thinkpad-t14-gen-7-14-amd-series-tn.abeaca4e36a2e152.png?height=584&width=584",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad P16s Gen 4 MOBILE WORKSTATION Core™ Ultra 7 255H 2TB SSD 96GB 16\" (1920x1200) WIN11 Pro NVIDIA® RTX PRO 500 Blackwell 6144MB BLACK Backlit Keyboard FP Reader",
+      "sku": "21QV002HUS",
+      "databaseRecordId": "6b1a8890b4664c00e1c2067e",
+      "imageCount": 1,
+      "images": [
+        "https://p3-ofp.static.pub/fes/cms/2025/08/11/334kognbuhypu60vo5lz4le4gakfos059682.png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://p1-ofp.static.pub/fes/cms/2025/08/11/urzxopamnfopyuk27rm04xdcv4jkda622518.png?height=584&width=584"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://p3-ofp.static.pub/fes/cms/2025/08/11/334kognbuhypu60vo5lz4le4gakfos059682.png",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    }
+  ],
+  "productsWithoutMapping": [
+    {
+      "name": "Dell Inspiron 15 Laptop",
+      "sku": "CH-DELL-INS15-001",
+      "databaseRecordId": "6aad88c1f573be3b965e6339",
+      "imageCount": 1,
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP Pavilion 15 Laptop",
+      "sku": "CH-HP-PAV15-002",
+      "databaseRecordId": "6aad88c1f573be3b965e633a",
+      "imageCount": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad E14",
+      "sku": "CH-LEN-E14-003",
+      "databaseRecordId": "6aad88c2f573be3b965e633b",
+      "imageCount": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Apple MacBook Air M3",
+      "sku": "CH-APPLE-MBA3-004",
+      "databaseRecordId": "6aad88c3f573be3b965e633c",
+      "imageCount": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "ASUS ROG Gaming Desktop",
+      "sku": "CH-ASUS-ROGPC-005",
+      "databaseRecordId": "6aad88c3f573be3b965e633d",
+      "imageCount": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "MSI Gaming Desktop",
+      "sku": "CH-MSI-GPC-006",
+      "databaseRecordId": "6aad88c4f573be3b965e633e",
+      "imageCount": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Samsung 27-inch 4K Monitor",
+      "sku": "CH-SAM-27-4K-007",
+      "databaseRecordId": "6aad88c4f573be3b965e633f",
+      "imageCount": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1585792180666-f7347c490ee2?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1585792180666-f7347c490ee2?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "ASUS",
+      "sku": "FA507NV-LP023W",
+      "databaseRecordId": "6aad97d50271c89d37379104",
+      "imageCount": 1,
+      "images": [
+        "https://images.unsplash.com/photo-1636211990414-8edec17ba047?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YXN1cyUyMGxhcHRvcHxlbnwwfHwwfHx8MA%3D%3D"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1636211990414-8edec17ba047?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YXN1cyUyMGxhcHRvcHxlbnwwfHwwfHx8MA%3D%3D",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Logitech Wireless Gaming Mouse",
+      "sku": "CH-LOG-MOUSE-008",
+      "databaseRecordId": "6ab57bb5d1cdbd7774cc0577",
+      "imageCount": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Ipad",
+      "sku": "CH-1790290400589-3074",
+      "databaseRecordId": "6ab5a9e11038990ebd54e7bd",
+      "imageCount": 1,
+      "images": [
+        "https://images.unsplash.com/photo-1648806030599-c963fd14a22f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8aXBhZCUyMG1pbmklMjA3fGVufDB8fDB8fHww"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1648806030599-c963fd14a22f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8aXBhZCUyMG1pbmklMjA3fGVufDB8fDB8fHww",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Dell UltraSharp U2723QE Monitor",
+      "sku": null,
+      "databaseRecordId": "6abacda9b223d8c44a2f7265",
+      "imageCount": 3,
+      "images": [
+        "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/u-series/u2723qe/media-gallery/monitor-u2723qe-gallery-3.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=872&qlt=100",
+        "1&resMode=sharp2&size=872",
+        "804&chrss=full"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/u-series/u2723qe/media-gallery/monitor-u2723qe-gallery-3.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=872&qlt=100",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        },
+        {
+          "url": "1&resMode=sharp2&size=872",
+          "status": "ERROR",
+          "httpStatus": null,
+          "contentType": null,
+          "detail": "Invalid URL"
+        },
+        {
+          "url": "804&chrss=full",
+          "status": "ERROR",
+          "httpStatus": null,
+          "contentType": null,
+          "detail": "Invalid URL"
+        }
+      ]
+    },
+    {
+      "name": "Kingston NV2 1TB NVMe PCIe 4.0 SSD",
+      "sku": null,
+      "databaseRecordId": "6abacf4cb223d8c44a2f7266",
+      "imageCount": 1,
+      "images": [
+        "https://images.openai.com/static-rsc-4/BDrq4AlG_-ByhY6vqFyt0aghskLRdMUPJrwxwXSE0JrEwJouzAJSqpNEqgEhySEJYZLY2TsEr_aC5Hywqb60knN6UtxpI6Bv3Z2OyxRltxfQfJveKuHRmiCRLD3UByI1daHqgGPeCvaDevqhLN_bu-Kv-Va3t0iemxt0yHr6UstvDySFJi851lHJJ1HS9hEJ?purpose=fullsize"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.openai.com/static-rsc-4/BDrq4AlG_-ByhY6vqFyt0aghskLRdMUPJrwxwXSE0JrEwJouzAJSqpNEqgEhySEJYZLY2TsEr_aC5Hywqb60knN6UtxpI6Bv3Z2OyxRltxfQfJveKuHRmiCRLD3UByI1daHqgGPeCvaDevqhLN_bu-Kv-Va3t0iemxt0yHr6UstvDySFJi851lHJJ1HS9hEJ?purpose=fullsize",
+          "status": "OK",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Acer Laptop",
+      "sku": "UN.33BSI.002",
+      "databaseRecordId": "6abb6640a86929aacad04350",
+      "imageCount": 1,
+      "images": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwqP2N6Uygw9K_5WLrjPHHuHf_vK5R1DmAPpkFhV2_VVFP86ztShruCXc&s=10"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwqP2N6Uygw9K_5WLrjPHHuHf_vK5R1DmAPpkFhV2_VVFP86ztShruCXc&s=10",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    }
+  ],
+  "missingImages": [],
+  "brokenImages": [
+    {
+      "productIndex": 76,
+      "url": "https://distritech.com/cdn/shop/files/C5AS0UARABA-4_b895df1d-f0be-4e5f-b957-fd17f0e7a289_%7Bwidth%7Dx.jpg?v=1797698014",
+      "status": "BROKEN",
+      "httpStatus": 404,
+      "detail": "Image not found"
+    }
+  ],
+  "blockedImages": [
+    {
+      "productIndex": 33,
+      "url": "https://www.ronis.hr/Documents/Products/2680661/318223_A0D8d1k3v030F1n778S1u9V4W243W6o1.jpg",
+      "status": "BLOCKED",
+      "httpStatus": 403,
+      "detail": "Website blocked the checker"
+    }
+  ],
+  "reviewImages": [
+    {
+      "productIndex": 10,
+      "url": "1&resMode=sharp2&size=872",
+      "status": "ERROR",
+      "detail": "Invalid URL"
+    },
+    {
+      "productIndex": 10,
+      "url": "804&chrss=full",
+      "status": "ERROR",
+      "detail": "Invalid URL"
+    },
+    {
+      "productIndex": 20,
+      "url": "https://p3-ofp.static.pub/fes/cms/2025/05/09/i4livwii0fdxk7zeh3zhwatxbi57z9232541.png",
+      "status": "ERROR",
+      "detail": "Request timed out"
+    },
+    {
+      "productIndex": 50,
+      "url": "https://gs-com.bz/cdn/shop/files/LDC15250-5315BLK_1.png?v=1771878030",
+      "status": "ERROR",
+      "detail": "fetch failed"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dell Inspiron 15 Laptop",
+      "sku": "CH-DELL-INS15-001",
+      "databaseRecordId": "6aad88c1f573be3b965e6339",
+      "imageCount": 1,
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP Pavilion 15 Laptop",
+      "sku": "CH-HP-PAV15-002",
+      "databaseRecordId": "6aad88c1f573be3b965e633a",
+      "imageCount": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad E14",
+      "sku": "CH-LEN-E14-003",
+      "databaseRecordId": "6aad88c2f573be3b965e633b",
+      "imageCount": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Apple MacBook Air M3",
+      "sku": "CH-APPLE-MBA3-004",
+      "databaseRecordId": "6aad88c3f573be3b965e633c",
+      "imageCount": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "ASUS ROG Gaming Desktop",
+      "sku": "CH-ASUS-ROGPC-005",
+      "databaseRecordId": "6aad88c3f573be3b965e633d",
+      "imageCount": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "MSI Gaming Desktop",
+      "sku": "CH-MSI-GPC-006",
+      "databaseRecordId": "6aad88c4f573be3b965e633e",
+      "imageCount": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Samsung 27-inch 4K Monitor",
+      "sku": "CH-SAM-27-4K-007",
+      "databaseRecordId": "6aad88c4f573be3b965e633f",
+      "imageCount": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1585792180666-f7347c490ee2?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1585792180666-f7347c490ee2?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "ASUS",
+      "sku": "FA507NV-LP023W",
+      "databaseRecordId": "6aad97d50271c89d37379104",
+      "imageCount": 1,
+      "images": [
+        "https://images.unsplash.com/photo-1636211990414-8edec17ba047?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YXN1cyUyMGxhcHRvcHxlbnwwfHwwfHx8MA%3D%3D"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1636211990414-8edec17ba047?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YXN1cyUyMGxhcHRvcHxlbnwwfHwwfHx8MA%3D%3D",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Logitech Wireless Gaming Mouse",
+      "sku": "CH-LOG-MOUSE-008",
+      "databaseRecordId": "6ab57bb5d1cdbd7774cc0577",
+      "imageCount": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=1200&q=80",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Ipad",
+      "sku": "CH-1790290400589-3074",
+      "databaseRecordId": "6ab5a9e11038990ebd54e7bd",
+      "imageCount": 1,
+      "images": [
+        "https://images.unsplash.com/photo-1648806030599-c963fd14a22f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8aXBhZCUyMG1pbmklMjA3fGVufDB8fDB8fHww"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.unsplash.com/photo-1648806030599-c963fd14a22f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8aXBhZCUyMG1pbmklMjA3fGVufDB8fDB8fHww",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Dell UltraSharp U2723QE Monitor",
+      "sku": null,
+      "databaseRecordId": "6abacda9b223d8c44a2f7265",
+      "imageCount": 3,
+      "images": [
+        "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/u-series/u2723qe/media-gallery/monitor-u2723qe-gallery-3.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=872&qlt=100",
+        "1&resMode=sharp2&size=872",
+        "804&chrss=full"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/u-series/u2723qe/media-gallery/monitor-u2723qe-gallery-3.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=872&qlt=100",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        },
+        {
+          "url": "1&resMode=sharp2&size=872",
+          "status": "ERROR",
+          "httpStatus": null,
+          "contentType": null,
+          "detail": "Invalid URL"
+        },
+        {
+          "url": "804&chrss=full",
+          "status": "ERROR",
+          "httpStatus": null,
+          "contentType": null,
+          "detail": "Invalid URL"
+        }
+      ]
+    },
+    {
+      "name": "Kingston NV2 1TB NVMe PCIe 4.0 SSD",
+      "sku": null,
+      "databaseRecordId": "6abacf4cb223d8c44a2f7266",
+      "imageCount": 1,
+      "images": [
+        "https://images.openai.com/static-rsc-4/BDrq4AlG_-ByhY6vqFyt0aghskLRdMUPJrwxwXSE0JrEwJouzAJSqpNEqgEhySEJYZLY2TsEr_aC5Hywqb60knN6UtxpI6Bv3Z2OyxRltxfQfJveKuHRmiCRLD3UByI1daHqgGPeCvaDevqhLN_bu-Kv-Va3t0iemxt0yHr6UstvDySFJi851lHJJ1HS9hEJ?purpose=fullsize"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://images.openai.com/static-rsc-4/BDrq4AlG_-ByhY6vqFyt0aghskLRdMUPJrwxwXSE0JrEwJouzAJSqpNEqgEhySEJYZLY2TsEr_aC5Hywqb60knN6UtxpI6Bv3Z2OyxRltxfQfJveKuHRmiCRLD3UByI1daHqgGPeCvaDevqhLN_bu-Kv-Va3t0iemxt0yHr6UstvDySFJi851lHJJ1HS9hEJ?purpose=fullsize",
+          "status": "OK",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Acer Laptop",
+      "sku": "UN.33BSI.002",
+      "databaseRecordId": "6abb6640a86929aacad04350",
+      "imageCount": 1,
+      "images": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwqP2N6Uygw9K_5WLrjPHHuHf_vK5R1DmAPpkFhV2_VVFP86ztShruCXc&s=10"
+      ],
+      "mappingEntryCount": 0,
+      "mappingImages": [],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwqP2N6Uygw9K_5WLrjPHHuHf_vK5R1DmAPpkFhV2_VVFP86ztShruCXc&s=10",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "STARLINK Mini Kit AC Dual Band Wi-Fi System WHITE",
+      "sku": "02535001-513",
+      "databaseRecordId": "6b1a888cb4664c00e1c20673",
+      "imageCount": 1,
+      "images": [
+        "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/189/18910/18910935.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://nztoner.com/cdn/shop/files/StarLink-Mini-Internet-Kit_1024x.png?v=1750684486"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/189/18910/18910935.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "MSI PRO MP242LE 23.8\" (1920x1080) 100Hz 1ms BLACK Monitor 3-year warranty",
+      "sku": "PRO-MP242LE",
+      "databaseRecordId": "6b1a888db4664c00e1c20674",
+      "imageCount": 1,
+      "images": [
+        "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Monitor/2026/MP242L/MP242L-1-400x400.png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Monitor/2026/MP242L/MP242L-1-400x400.png"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Monitor/2026/MP242L/MP242L-1-400x400.png",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "MSI CYBORG 15MAX GAMING Core™ Ultra 7 240H 512GB SSD 16GB 15.6\" (1920x1080) 144Hz WIN11 NVIDIA® RTX 5070 8192MB PLATINUM GRAY Backlit Keyboard",
+      "sku": "CYBORG 15 MAX C2WG-444US",
+      "databaseRecordId": "6b1a888db4664c00e1c20675",
+      "imageCount": 1,
+      "images": [
+        "https://i5.walmartimages.com/seo/MSI-Cyborg-Max-15-6-144Hz-Gaming-Laptop-Intel-Core-7-240H-NVIDIA-GeForce-RTX-5070-16GB-RAM-512GB-SSD-2026_f7d59568-75fa-4f83-ad77-bc3eb9a3b2eb.b60b9b07a9c141812201a421ece52c6e.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://storage-asset.msi.com/global/picture/image/feature/nb/2026-intel/cyborg-15-max-c2w/design/design-nb-back.png"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://i5.walmartimages.com/seo/MSI-Cyborg-Max-15-6-144Hz-Gaming-Laptop-Intel-Core-7-240H-NVIDIA-GeForce-RTX-5070-16GB-RAM-512GB-SSD-2026_f7d59568-75fa-4f83-ad77-bc3eb9a3b2eb.b60b9b07a9c141812201a421ece52c6e.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "LG Gram Book Core™ Ultra 5 115U 512GB SSD 8GB 15\" (1920x1080) TOUCHSCREEN WIN11 TITAN BLACK",
+      "sku": "15U50U-H.AR55U1",
+      "databaseRecordId": "6b1a888db4664c00e1c20676",
+      "imageCount": 1,
+      "images": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/282176d6-4190-445a-9408-6ab7eda93e76.jpg%3BmaxHeight%3D384%3BmaxWidth%3D180?format=webp"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/282176d6-4190-445a-9408-6ab7eda93e76.jpg%3BmaxHeight%3D384%3BmaxWidth%3D180?format=webp"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/282176d6-4190-445a-9408-6ab7eda93e76.jpg%3BmaxHeight%3D384%3BmaxWidth%3D180?format=webp",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/webp",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo YOGA 7 16ILL10 2-IN-1 Core™ Ultra 7 256V 512GB SSD 16GB 16\" (1920x1200) TOUCHSCREEN WIN11 LUNA GREY Backlit Keyboard",
+      "sku": "83JT0047US",
+      "databaseRecordId": "6b1a888eb4664c00e1c20677",
+      "imageCount": 1,
+      "images": [
+        "https://psrefstuff.lenovo.com/syspool/Sys/Image/Yoga/Yoga_7_2_in_1_16ILL10/Compressedimage/Yoga_7_2_in_1_16ILL10_CT1_22.png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://p1-ofp.static.pub/fes/cms/2026/05/28/km36fq96a10tvlni5qoj98ax5adjvi723403.png"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Yoga/Yoga_7_2_in_1_16ILL10/Compressedimage/Yoga_7_2_in_1_16ILL10_CT1_22.png",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo YOGA 7 16ILL10 2-IN-1 Core™ Ultra 5 226V 512GB SSD 16GB 16\" (1920x1200) TOUCHSCREEN WIN11 LUNA GREY Backlit Keyboard FP Reader",
+      "sku": "83JT0000US",
+      "databaseRecordId": "6b1a888eb4664c00e1c20678",
+      "imageCount": 1,
+      "images": [
+        "https://psrefstuff.lenovo.com/syspool/Sys/Image/Yoga/Yoga_7_2_in_1_16ILL10/Compressedimage/Yoga_7_2_in_1_16ILL10_CT1_22.png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://p1-ofp.static.pub/fes/cms/2026/05/28/km36fq96a10tvlni5qoj98ax5adjvi723403.png"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Yoga/Yoga_7_2_in_1_16ILL10/Compressedimage/Yoga_7_2_in_1_16ILL10_CT1_22.png",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo USI Stylus Pen",
+      "sku": "GX81B10212",
+      "databaseRecordId": "6b1a888eb4664c00e1c20679",
+      "imageCount": 1,
+      "images": [
+        "https://p1-ofp.static.pub/medias/bWFzdGVyfHJvb3R8MjM4NDV8aW1hZ2UvcG5nfGgyYS9oMTQvMTQ3MzAwNjA2Mjc5OTgucG5nfGUzMjk2MGNjZGU3Y2Y2YmU4ZGRiZTAyOTc3NWY0MzhlZWQzMzA2ZGFlZjE0ZjI4N2VlYjJlZDExZGMzMzI4NDI/GX81B10212_500_1.png?height=584&width=584"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://cdn11.bigcommerce.com/s-sp9oc95xrw/images/stencil/1280x1280/products/10125/50934/21paDPjgvuL._AC___72795.1665679427.1280.1280__06883.1673008006.jpg?c=2%3Fimbypass%3Don"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://p1-ofp.static.pub/medias/bWFzdGVyfHJvb3R8MjM4NDV8aW1hZ2UvcG5nfGgyYS9oMTQvMTQ3MzAwNjA2Mjc5OTgucG5nfGUzMjk2MGNjZGU3Y2Y2YmU4ZGRiZTAyOTc3NWY0MzhlZWQzMzA2ZGFlZjE0ZjI4N2VlYjJlZDExZGMzMzI4NDI/GX81B10212_500_1.png?height=584&width=584",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkStation P3 TINY WORKSTATION Core™ Ultra 7 265 512GB SSD 16GB WIN11 Pro NVIDIA® A400 4096MB BLACK Keyboard Mouse",
+      "sku": "30K6000SUS",
+      "databaseRecordId": "6b1a888eb4664c00e1c2067a",
+      "imageCount": 1,
+      "images": [
+        "https://p3-ofp.static.pub/fes/cms/2025/05/09/i4livwii0fdxk7zeh3zhwatxbi57z9232541.png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://product-media.cdn.t1.com/product-channel/18414/2026/7/1/2fd69bc4b3f6cf1b41615fdb983054bd.png"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://p3-ofp.static.pub/fes/cms/2025/05/09/i4livwii0fdxk7zeh3zhwatxbi57z9232541.png",
+          "status": "ERROR",
+          "httpStatus": null,
+          "contentType": null,
+          "detail": "Request timed out"
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad X1 CARBON Gen 14 AURA EDITION Core™ Ultra 7 365 vPro 1TB SSD 32GB 14\" (1920x1200) TOUCHSCREEN WIN11 Pro BLACK Backlit Keyboard FP Reader 1-year on-site warranty",
+      "sku": "21V7006GUS",
+      "databaseRecordId": "6b1a888fb4664c00e1c2067b",
+      "imageCount": 1,
+      "images": [
+        "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-x1-series/len101t0159/thinkpadx1-gen-14-inch-intel-series-tn.png?height=584&width=584"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://cdn.helloedge.fr/assets/images/products/custom/1200x1200/image-1790092994177-190586917.jpg"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-x1-series/len101t0159/thinkpadx1-gen-14-inch-intel-series-tn.png?height=584&width=584",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad T14 Gen 7 Copilot+ Core™ Ultra 7 355 512GB SSD 32GB 14\" WUXGA (1920x1200) IPS WIN11 Pro IR Webcam BLACK Backlit Keyboard FP Reader",
+      "sku": "21WN00C7US",
+      "databaseRecordId": "6b1a888fb4664c00e1c2067c",
+      "imageCount": 1,
+      "images": [
+        "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-t-series/len101t0154/lenovo-thinkpad-t14-gen-7-14-intel-pdp-hero.a2c24f620ac87c33.png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-t-series/len101t0154/lenovo-thinkpad-t14-gen-7-14-intel-pdp-hero.a2c24f620ac87c33.png"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-t-series/len101t0154/lenovo-thinkpad-t14-gen-7-14-intel-pdp-hero.a2c24f620ac87c33.png",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad T14 Gen 7 AMD Ryzen™ AI 7 PRO 450 512GB SSD 16GB 14\" (1920x1200) TOUCHSCREEN WIN11 Pro BLACK Backlit Keyboard FP Reader 1 year on-site warranty",
+      "sku": "21WV0007US",
+      "databaseRecordId": "6b1a888fb4664c00e1c2067d",
+      "imageCount": 1,
+      "images": [
+        "https://p4-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-t-series/LEN101T0156/lenovo-thinkpad-t14-gen-7-14-amd-series-tn.abeaca4e36a2e152.png?height=584&width=584"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://p4-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-t-series/LEN101T0156/lenovo-thinkpad-t14-gen-7-14-amd-pdp-hero.fab1e79cad9f02fe.png?height=584&width=584"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://p4-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-t-series/LEN101T0156/lenovo-thinkpad-t14-gen-7-14-amd-series-tn.abeaca4e36a2e152.png?height=584&width=584",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad P16s Gen 4 MOBILE WORKSTATION Core™ Ultra 7 255H 2TB SSD 96GB 16\" (1920x1200) WIN11 Pro NVIDIA® RTX PRO 500 Blackwell 6144MB BLACK Backlit Keyboard FP Reader",
+      "sku": "21QV002HUS",
+      "databaseRecordId": "6b1a8890b4664c00e1c2067e",
+      "imageCount": 1,
+      "images": [
+        "https://p3-ofp.static.pub/fes/cms/2025/08/11/334kognbuhypu60vo5lz4le4gakfos059682.png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://p1-ofp.static.pub/fes/cms/2025/08/11/urzxopamnfopyuk27rm04xdcv4jkda622518.png?height=584&width=584"
+      ],
+      "mappingMismatch": true,
+      "urlResults": [
+        {
+          "url": "https://p3-ofp.static.pub/fes/cms/2025/08/11/334kognbuhypu60vo5lz4le4gakfos059682.png",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad P14s Gen 7 MOBILE WORKSTATION AMD Ryzen™ AI 7 PRO 450 512GB SSD 16GB 14\" (1920x1200) WIN11 Pro BLACK Backlit Keyboard FP Reader",
+      "sku": "21X0000AUS",
+      "databaseRecordId": "6b1a8890b4664c00e1c2067f",
+      "imageCount": 1,
+      "images": [
+        "https://p1-ofp.static.pub/medias/28225351430_P14sGen7_202602280136321781246535500.png?height=584&width=584"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://p1-ofp.static.pub/medias/28225351430_P14sGen7_202602280136321781246535500.png?height=584&width=584"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://p1-ofp.static.pub/medias/28225351430_P14sGen7_202602280136321781246535500.png?height=584&width=584",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad P14s Gen 6 MOBILE WORKSTATION Core™ Ultra 7 265H 2TB SSD 96GB 14.5\" (3072x1920) 120Hz WIN11 Pro NVIDIA® RTX PRO 1000 Blackwell 8192MB BLACK Backlit Keyboard",
+      "sku": "21QT0024US",
+      "databaseRecordId": "6b1a8890b4664c00e1c20680",
+      "imageCount": 1,
+      "images": [
+        "https://www.topmarket.co.il/images/detailed/285/a336e25e2c220da81827d0e68b18a2cfb5e05fc3.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://www.topmarket.co.il/images/detailed/285/a336e25e2c220da81827d0e68b18a2cfb5e05fc3.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://www.topmarket.co.il/images/detailed/285/a336e25e2c220da81827d0e68b18a2cfb5e05fc3.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad P14s Gen 6 MOBILE WORKSTATION AMD Ryzen™ AI 7 PRO 350 1TB SSD 32GB 14\" (1920x1200) WIN11 Pro BLACK Backlit Keyboard FP Reader",
+      "sku": "21QL0013US",
+      "databaseRecordId": "6b1a8890b4664c00e1c20681",
+      "imageCount": 1,
+      "images": [
+        "https://www.buykingston.co.uk/assets/public/product_images/lenovo-thinkpad-p14s-gen-6-amd_500x500_ga1_761ae7ed5891b79b46a7a2dbf8e7f54cd13a6741.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://www.buykingston.co.uk/assets/public/product_images/lenovo-thinkpad-p14s-gen-6-amd_500x500_ga1_761ae7ed5891b79b46a7a2dbf8e7f54cd13a6741.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://www.buykingston.co.uk/assets/public/product_images/lenovo-thinkpad-p14s-gen-6-amd_500x500_ga1_761ae7ed5891b79b46a7a2dbf8e7f54cd13a6741.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkCentre X ALL-IN-ONE Aura Edition Core™ Ultra 5 325 512GB SSD 16GB 27.6\" (2560x2880) WIN11 Pro ECLIPSE BLACK Wireless Euterpe Keyboard & Mouse 1-year onsite warranty",
+      "sku": "13H40016US",
+      "databaseRecordId": "6b1a8891b4664c00e1c20682",
+      "imageCount": 1,
+      "images": [
+        "https://psrefstuff.lenovo.com/syspool/Sys/Image/ThinkCentre/ThinkCentre_X_AIO/Compressedimage/ThinkCentre_X_AIO_CT1_02.png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://psrefstuff.lenovo.com/syspool/Sys/Image/ThinkCentre/ThinkCentre_X_AIO/Compressedimage/ThinkCentre_X_AIO_CT1_02.png"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/ThinkCentre/ThinkCentre_X_AIO/Compressedimage/ThinkCentre_X_AIO_CT1_02.png",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo SLIM 3 15ITN9 Intel® N150 128GB UFS 8GB 15.6\" (1920x1080) WIN11 ABYSS BLUE",
+      "sku": "83L7002KUS",
+      "databaseRecordId": "6b1a8891b4664c00e1c20683",
+      "imageCount": 1,
+      "images": [
+        "https://resource.megaeletronicos.com/uploads/Product/new/1/6/2/6/3/9/162639/6a0f4f2ef20c0.webp"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://resource.megaeletronicos.com/uploads/Product/new/1/6/2/6/3/9/162639/6a0f4f2ef20c0.webp"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://resource.megaeletronicos.com/uploads/Product/new/1/6/2/6/3/9/162639/6a0f4f2ef20c0.webp",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/webp",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo Legion M600 Wireless Gaming Mouse",
+      "sku": "GY50X79385",
+      "databaseRecordId": "6b1a8891b4664c00e1c20684",
+      "imageCount": 1,
+      "images": [
+        "https://p3-ofp.static.pub/ShareResource/560x450/SSNP/GY50X79385/GY50X79385-560x450-01.16e249224a18a86a.png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://p3-ofp.static.pub/ShareResource/560x450/SSNP/GY50X79385/GY50X79385-560x450-01.16e249224a18a86a.png"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://p3-ofp.static.pub/ShareResource/560x450/SSNP/GY50X79385/GY50X79385-560x450-01.16e249224a18a86a.png",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo SLIM 3 15ITN9 Intel® N150 128GB UFS 8GB 15.6\" (1920x1080) WIN11 ARTIC GREY",
+      "sku": "83L7002FUS",
+      "databaseRecordId": "6b1a8891b4664c00e1c20685",
+      "imageCount": 1,
+      "images": [
+        "https://cdn.visaovip.com/img/prod/notebook-lenovo-ideapad-slim-3-15itn9-intel-n150-tela-full-hd-156-8gb-de-ram-128gb-ufs-win11home-artic-cinza-83l7002fus-ingles/58827/737554.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://cdn.visaovip.com/img/prod/notebook-lenovo-ideapad-slim-3-15itn9-intel-n150-tela-full-hd-156-8gb-de-ram-128gb-ufs-win11home-artic-cinza-83l7002fus-ingles/58827/737554.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://cdn.visaovip.com/img/prod/notebook-lenovo-ideapad-slim-3-15itn9-intel-n150-tela-full-hd-156-8gb-de-ram-128gb-ufs-win11home-artic-cinza-83l7002fus-ingles/58827/737554.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo SLIM 3 15ITN9 Intel® N150 128GB UFS 8GB 15.6\" (1920x1080) WIN11 FROST BLUE",
+      "sku": "83L7002MUS",
+      "databaseRecordId": "6b1a8892b4664c00e1c20686",
+      "imageCount": 1,
+      "images": [
+        "https://i5.walmartimages.com/asr/cc2c4103-7b30-489e-8bea-a23d24c6c3ef.1e168367a89fe520e9504dd680f02afb.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://i5.walmartimages.com/asr/cc2c4103-7b30-489e-8bea-a23d24c6c3ef.1e168367a89fe520e9504dd680f02afb.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://i5.walmartimages.com/asr/cc2c4103-7b30-489e-8bea-a23d24c6c3ef.1e168367a89fe520e9504dd680f02afb.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo 24ILL11 ALL-IN-ONE Core™ Ultra 5 226V 512GB 16GB 23.8\" (1920x1080) WIN11 LUNA GRAY Wireless Keyboard & Mouse",
+      "sku": "F0JX0008US",
+      "databaseRecordId": "6b1a8892b4664c00e1c20687",
+      "imageCount": 1,
+      "images": [
+        "https://www.ronis.hr/Documents/Products/2680661/318223_A0D8d1k3v030F1n778S1u9V4W243W6o1.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://www.ronis.hr/Documents/Products/2680661/318223_A0D8d1k3v030F1n778S1u9V4W243W6o1.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://www.ronis.hr/Documents/Products/2680661/318223_A0D8d1k3v030F1n778S1u9V4W243W6o1.jpg",
+          "status": "BLOCKED",
+          "httpStatus": 403,
+          "contentType": null,
+          "detail": "Website blocked the checker"
+        }
+      ]
+    },
+    {
+      "name": "Lenovo 5 14Q8Y11 2-IN-1 Snapdragon® X2 Plus X2P-42-100 512GB SSD 16GB 14\" (1920x1200) TOUCHSCREEN WIN11 LUNA GREY Backlit Keyboard Lenovo® Pen Gen 2",
+      "sku": "83UK000YUS",
+      "databaseRecordId": "6b1a8892b4664c00e1c20688",
+      "imageCount": 1,
+      "images": [
+        "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3Af54c808c-4ce9-4553-a1a1-32be58cc169c/as/4201063216-847__1.avif?fit=contain&height=727&width=727"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3Af54c808c-4ce9-4553-a1a1-32be58cc169c/as/4201063216-847__1.avif?fit=contain&height=727&width=727"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3Af54c808c-4ce9-4553-a1a1-32be58cc169c/as/4201063216-847__1.avif?fit=contain&height=727&width=727",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo 300 Wireless Compact Mouse w/Battery FROST BLUE",
+      "sku": "GY51L15679",
+      "databaseRecordId": "6b1a8893b4664c00e1c20689",
+      "imageCount": 1,
+      "images": [
+        "https://p1-ofp.static.pub/fes/cms/2023/02/21/1ayo0jmsh3bhkh6l7azjt9q2w16zs3007117.png?height=584&width=584"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://p1-ofp.static.pub/fes/cms/2023/02/21/1ayo0jmsh3bhkh6l7azjt9q2w16zs3007117.png?height=584&width=584"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://p1-ofp.static.pub/fes/cms/2023/02/21/1ayo0jmsh3bhkh6l7azjt9q2w16zs3007117.png?height=584&width=584",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "iBUYPOWER Chimera KM7 Full-Size Wired Membrane RGB Keyboard and Optical Mouse Bundle BLACK",
+      "sku": "KM7",
+      "databaseRecordId": "6b1a8893b4664c00e1c2068a",
+      "imageCount": 1,
+      "images": [
+        "https://content.ibuypower.com/cdn-cgi/image/width%3D3840%2Cformat%3Dauto%2Cquality%3D85/https%3A/content.ibuypower.com/Images/Components/31378/iBP-CHIMERA-M7-04-2400.png?v=c73722291ae0f4168d99cf3181bb6746dc8e72fe"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://content.ibuypower.com/cdn-cgi/image/width%3D3840%2Cformat%3Dauto%2Cquality%3D85/https%3A/content.ibuypower.com/Images/Components/31378/iBP-CHIMERA-M7-04-2400.png?v=c73722291ae0f4168d99cf3181bb6746dc8e72fe"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://content.ibuypower.com/cdn-cgi/image/width%3D3840%2Cformat%3Dauto%2Cquality%3D85/https%3A/content.ibuypower.com/Images/Components/31378/iBP-CHIMERA-M7-04-2400.png?v=c73722291ae0f4168d99cf3181bb6746dc8e72fe",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP ProBook 4 G2iS Core™ 5 315 256GB SSD 8GB 14\" (2880x1800) OLED 120Hz WIN11 Pro MIST SILVER Backlit Keyboard",
+      "sku": "E83HVAT#ABA",
+      "databaseRecordId": "6b1a8893b4664c00e1c2068b",
+      "imageCount": 1,
+      "images": [
+        "https://www.hp.com/ca-en/shop/media/catalog/product/e/8/e83hvat_aba-en_cus.jpg?auto=avif&fit=bounds&format=pjpg&image-type=image&quality=100&store=ca-en&type=image-product&width=960"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://www.hp.com/ca-en/shop/media/catalog/product/e/8/e83hvat_aba-en_cus.jpg?auto=avif&fit=bounds&format=pjpg&image-type=image&quality=100&store=ca-en&type=image-product&width=960"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://www.hp.com/ca-en/shop/media/catalog/product/e/8/e83hvat_aba-en_cus.jpg?auto=avif&fit=bounds&format=pjpg&image-type=image&quality=100&store=ca-en&type=image-product&width=960",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP ProBook 4 G2i Core™ Ultra 7 355 512GB SSD 16GB 14\" (1920x1200) WIN11 Pro SILVER Backlit Keyboard FP Reader",
+      "sku": "DG4U6UT#ABA",
+      "databaseRecordId": "6b1a8893b4664c00e1c2068c",
+      "imageCount": 1,
+      "images": [
+        "https://www.hp.com/ca-en/shop/media/catalog/product/r/i/ricotta14_hp_probook_4_g2i_14_ngai_naturalsilver_wlan_fpr_catalog_front_6478709_cus.jpg?auto=avif&fit=bounds&format=pjpg&image-type=image&quality=100&store=ca-en&type=image-product&width=960"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://www.hp.com/ca-en/shop/media/catalog/product/r/i/ricotta14_hp_probook_4_g2i_14_ngai_naturalsilver_wlan_fpr_catalog_front_6478709_cus.jpg?auto=avif&fit=bounds&format=pjpg&image-type=image&quality=100&store=ca-en&type=image-product&width=960"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://www.hp.com/ca-en/shop/media/catalog/product/r/i/ricotta14_hp_probook_4_g2i_14_ngai_naturalsilver_wlan_fpr_catalog_front_6478709_cus.jpg?auto=avif&fit=bounds&format=pjpg&image-type=image&quality=100&store=ca-en&type=image-product&width=960",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP ProBook 4 G1q Snapdragon® X X1-26-100 512GB SSD 16GB 14\" (1920x1200) WIN11 Pro PIKE SILVER Backlit Keyboard FP Reader",
+      "sku": "BG6J9UT#ABA",
+      "databaseRecordId": "6b1a8894b4664c00e1c2068d",
+      "imageCount": 1,
+      "images": [
+        "https://www.hp.com/ca-en/shop/media/catalog/product/8/9/89905612-a549-4c5d-8ec5-44d5c5a54b29.png?auto=avif&bg-color=ffffff&fit=bounds&format=jpg&image-type=image&quality=100&store=ca-en&type=image-product&width=960"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://www.hp.com/ca-en/shop/media/catalog/product/8/9/89905612-a549-4c5d-8ec5-44d5c5a54b29.png?auto=avif&bg-color=ffffff&fit=bounds&format=jpg&image-type=image&quality=100&store=ca-en&type=image-product&width=960"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://www.hp.com/ca-en/shop/media/catalog/product/8/9/89905612-a549-4c5d-8ec5-44d5c5a54b29.png?auto=avif&bg-color=ffffff&fit=bounds&format=jpg&image-type=image&quality=100&store=ca-en&type=image-product&width=960",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP OmniStudio 27-CW0054 ALL-IN-ONE AMD Ryzen™ AI 7 445 1TB SSD 16GB 27\" (1920x1080) TOUCHSCREEN WIN11 JET BLACK Wireless Keyboard & Mouse",
+      "sku": "CF3X6AA#ABA",
+      "databaseRecordId": "6b1a8894b4664c00e1c2068e",
+      "imageCount": 1,
+      "images": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/7a706910-c7c4-4042-8de7-28af2311696c.jpg%3BmaxHeight%3D1920%3BmaxWidth%3D900?format=webp"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/7a706910-c7c4-4042-8de7-28af2311696c.jpg%3BmaxHeight%3D1920%3BmaxWidth%3D900?format=webp"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/7a706910-c7c4-4042-8de7-28af2311696c.jpg%3BmaxHeight%3D1920%3BmaxWidth%3D900?format=webp",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/webp",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP OmniBook X Flip 14-KB0023 2-IN-1 Core™ Ultra 7 355 1TB SSD 16GB 14\" (1920x1200) OLED TOUCHSCREEN WIN11 METEOR SILVER Backlit Keyboard",
+      "sku": "D3KN6UA#ABA",
+      "databaseRecordId": "6b1a8894b4664c00e1c2068f",
+      "imageCount": 1,
+      "images": [
+        "https://www.idcmayoristas.com/wp-content/uploads/idc-webp/400/2026/06/hp-omnibook-x-flip-14-kb0023-copilot-2-in-1-core-d3kn6uaaba-ny-hb-4-1024x1024.webp"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://www.idcmayoristas.com/wp-content/uploads/idc-webp/400/2026/06/hp-omnibook-x-flip-14-kb0023-copilot-2-in-1-core-d3kn6uaaba-ny-hb-4-1024x1024.webp"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://www.idcmayoristas.com/wp-content/uploads/idc-webp/400/2026/06/hp-omnibook-x-flip-14-kb0023-copilot-2-in-1-core-d3kn6uaaba-ny-hb-4-1024x1024.webp",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/webp",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP OmniBook 3 17-DP0105 AMD Ryzen™ 5 40 512GB SSD 8GB 17.3\" (1920x1080) WIN11 GLACIER SILVER",
+      "sku": "D10F0UA#ABA",
+      "databaseRecordId": "6b1a8895b4664c00e1c20690",
+      "imageCount": 1,
+      "images": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/e502aa35-ba08-4a06-9f5a-4ee1a1290a86.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/e502aa35-ba08-4a06-9f5a-4ee1a1290a86.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/e502aa35-ba08-4a06-9f5a-4ee1a1290a86.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP OmniBook 3 16-BY0015 AMD Ryzen™ 5 40 256GB SSD 8GB 16\" (1920x1200) TOUCHSCREEN WIN11 GLACIER SILVER",
+      "sku": "D7NF2UA#ABA",
+      "databaseRecordId": "6b1a8895b4664c00e1c20691",
+      "imageCount": 1,
+      "images": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/959a187d-5651-48d3-8934-019360e15e1b.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/959a187d-5651-48d3-8934-019360e15e1b.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/959a187d-5651-48d3-8934-019360e15e1b.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP EliteBook 8 G2i Core™ Ultra 7 355 512GB SSD 32GB 16\" (1920x1200) WIN11 Pro GLACIER SILVER Backlit Keyboard FP Reader",
+      "sku": "D81P3UT#ABA",
+      "databaseRecordId": "6b1a8895b4664c00e1c20692",
+      "imageCount": 1,
+      "images": [
+        "https://service.pcconnection.com/images/inhouse/BD57B2D1-145B-469E-A9BB-DE93A7D1CE95.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://service.pcconnection.com/images/inhouse/BD57B2D1-145B-469E-A9BB-DE93A7D1CE95.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://service.pcconnection.com/images/inhouse/BD57B2D1-145B-469E-A9BB-DE93A7D1CE95.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP 14-DQ6104 Intel® N150 128GB UFS 4GB 14\" (1366x768) WIN11 HONEY LAVENDER",
+      "sku": "D0SN8UA#ABA",
+      "databaseRecordId": "6b1a8895b4664c00e1c20693",
+      "imageCount": 1,
+      "images": [
+        "https://c1.neweggimages.com/productimage/nb640/AA0SD26070818OXFO45.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://c1.neweggimages.com/productimage/nb640/AA0SD26070818OXFO45.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://c1.neweggimages.com/productimage/nb640/AA0SD26070818OXFO45.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/webp",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP 14-DQ6103 Intel® N150 128GB UFS 4GB 14\" (1366x768) WIN11 WILLOW GREEN",
+      "sku": "D0SN7UA#ABA",
+      "databaseRecordId": "6b1a8896b4664c00e1c20694",
+      "imageCount": 1,
+      "images": [
+        "https://www.staples-3p.com/s7/is/image/Staples/sp319324729_sc7?hei=800&wid=800"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://www.staples-3p.com/s7/is/image/Staples/sp319324729_sc7?hei=800&wid=800"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://www.staples-3p.com/s7/is/image/Staples/sp319324729_sc7?hei=800&wid=800",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Gigabyte ‎GAMING A16 AMD Ryzen™ 7 170 512GB SSD 16GB 16\" (1920x1200) 165Hz WIN11 NVIDIA® RTX 5050 8192MB BLACK STEEL Backlit Keyboard",
+      "sku": "GAMING A16 5THP3US893SH",
+      "databaseRecordId": "6b1a8896b4664c00e1c20695",
+      "imageCount": 1,
+      "images": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/e5bcfc6d-7565-47ec-9ae2-f8f310679944.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/e5bcfc6d-7565-47ec-9ae2-f8f310679944.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/e5bcfc6d-7565-47ec-9ae2-f8f310679944.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Dell XPS 13260 Core™ 7 355 512GB SSD 16GB 13.4\" (2560x1600) TOUCHSCREEN 120Hz WIN11 STORM Backlit Keyboard 1-year on-site warranty",
+      "sku": "LDX13260-7386STR-PUS",
+      "databaseRecordId": "6b1a8896b4664c00e1c20696",
+      "imageCount": 1,
+      "images": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/0c06826b-7664-43db-8937-ac8fd9fb8fae.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/0c06826b-7664-43db-8937-ac8fd9fb8fae.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/0c06826b-7664-43db-8937-ac8fd9fb8fae.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Dell XPS 13260 Core™ 5 320 512GB SSD 8GB 13.4\" (2560x1600) TOUCHSCREEN 120Hz WIN11 SKY Backlit Keyboard 1-year on-site warranty",
+      "sku": "LDX13260-5953SKY-PUS",
+      "databaseRecordId": "6b1a8897b4664c00e1c20697",
+      "imageCount": 1,
+      "images": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/b5aef607-81e2-424e-af5a-9da1ab4db929.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/b5aef607-81e2-424e-af5a-9da1ab4db929.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/b5aef607-81e2-424e-af5a-9da1ab4db929.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Dell 15 DC15250 Core™ i5-1334U 512GB SSD 8GB 15.6\" (1920x1080) TOUCHSCREEN WIN11 CARBON BLACK",
+      "sku": "LDC15250-5434BLK-PUS",
+      "databaseRecordId": "6b1a8897b4664c00e1c20698",
+      "imageCount": 1,
+      "images": [
+        "https://gs-com.bz/cdn/shop/files/LDC15250-5315BLK_1.png?v=1771878030"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://gs-com.bz/cdn/shop/files/LDC15250-5315BLK_1.png?v=1771878030"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://gs-com.bz/cdn/shop/files/LDC15250-5315BLK_1.png?v=1771878030",
+          "status": "ERROR",
+          "httpStatus": null,
+          "contentType": null,
+          "detail": "fetch failed"
+        }
+      ]
+    },
+    {
+      "name": "Dell Alienware A15265 GAMING AMD Ryzen™ 7 260 1TB SSD 16GB 15.3\" (1920x1200) 165Hz WIN11 NVIDIA® RTX 5060 8192MB BLACK Backlit Keyboard",
+      "sku": "LDA15265-7348BLK-PUS",
+      "databaseRecordId": "6b1a8897b4664c00e1c20699",
+      "imageCount": 1,
+      "images": [
+        "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3Af778ca7c-b329-409e-b72b-e98c21290a82/as/4201015412-847__1.avif?fit=contain&height=1024&width=1024"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3Af778ca7c-b329-409e-b72b-e98c21290a82/as/4201015412-847__1.avif?fit=contain&height=1024&width=1024"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3Af778ca7c-b329-409e-b72b-e98c21290a82/as/4201015412-847__1.avif?fit=contain&height=1024&width=1024",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Dell 15 DC15250 Core™ i5-1334U 512GB SSD 8GB 15.6\" (1920x1080) TOUCHSCREEN 120Hz WIN11 CARBON BLACK 1-year on-site warranty",
+      "sku": "LDC15250-5315BLK-PUS",
+      "databaseRecordId": "6b1a8897b4664c00e1c2069a",
+      "imageCount": 1,
+      "images": [
+        "https://gs-com.bz/cdn/shop/files/LDC15250-5315BLK_1.png?v=1771878030"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://gs-com.bz/cdn/shop/files/LDC15250-5315BLK_1.png?v=1771878030"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://gs-com.bz/cdn/shop/files/LDC15250-5315BLK_1.png?v=1771878030",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Asus ZenBook DUO UX8407AA-PSX9T Core™ Ultra X9 388H 1TB SSD 32GB DUAL 14.5\" (2880x1800) OLED TOUCHSCREEN 144Hz WIN11 MOHER GRAY Detachable Backlit Keyboard Sleeve and Stylus Included",
+      "sku": "UX8407AA-PSX9T",
+      "databaseRecordId": "6b1a8898b4664c00e1c2069b",
+      "imageCount": 1,
+      "images": [
+        "https://cdn.ultra.md/images/webp/products/38e357a0-6259-49e1-bf6d-8cb97668d1df/images/2478152.webp"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://cdn.ultra.md/images/webp/products/38e357a0-6259-49e1-bf6d-8cb97668d1df/images/2478152.webp"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://cdn.ultra.md/images/webp/products/38e357a0-6259-49e1-bf6d-8cb97668d1df/images/2478152.webp",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/webp",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Asus VivoBook F1404VAP Core™ 5 120U 512GB SSD 8GB 14\" (1920x1080) WIN11 AURORA WHITE w/ Backpack & Mouse",
+      "sku": "F1404VAP-QB52-WH",
+      "databaseRecordId": "6b1a8898b4664c00e1c2069c",
+      "imageCount": 1,
+      "images": [
+        "https://horizonplay.fbitsstatic.net/img/p/notebook-asus-vivobook-14-intel-core-5-120u-8gb-512gb-ssd-14-windows-11-f1404vap-qb52wh-branco-244477/441340-3.jpg?h=670&v=202609291310&w=670"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://horizonplay.fbitsstatic.net/img/p/notebook-asus-vivobook-14-intel-core-5-120u-8gb-512gb-ssd-14-windows-11-f1404vap-qb52wh-branco-244477/441340-3.jpg?h=670&v=202609291310&w=670"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://horizonplay.fbitsstatic.net/img/p/notebook-asus-vivobook-14-intel-core-5-120u-8gb-512gb-ssd-14-windows-11-f1404vap-qb52wh-branco-244477/441340-3.jpg?h=670&v=202609291310&w=670",
+          "status": "OK",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Asus TUF A16 FA608PM GAMING AMD Ryzen™ 7 8745HX 512GB SSD 16GB 16\" (1920x1200) 165Hz WIN11 NVIDIA® RTX 5060 8192MB JAEGAR GRAY Backlit Keyboard",
+      "sku": "FA608PM-WB73",
+      "databaseRecordId": "6b1a8898b4664c00e1c2069d",
+      "imageCount": 1,
+      "images": [
+        "https://cdn1.technopark.ru/technopark/photos_resized/product/1000_1000/820123/2_820123.jpg?timestamp=2026-02-10_13-34-07"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://cdn1.technopark.ru/technopark/photos_resized/product/1000_1000/820123/2_820123.jpg?timestamp=2026-02-10_13-34-07"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://cdn1.technopark.ru/technopark/photos_resized/product/1000_1000/820123/2_820123.jpg?timestamp=2026-02-10_13-34-07",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Asus ROG STRIX G16 G615JMR-AS74 GAMING Core™ i7-14650HX 1TB SSD 16GB 16\" (1920x1200) 3ms 165Hz WIN11 NVIDIA® RTX 5060 8192MB ECLIPSE GRAY Backlit Keyboard",
+      "sku": "G615JMR-AS74",
+      "databaseRecordId": "6b1a8899b4664c00e1c2069e",
+      "imageCount": 1,
+      "images": [
+        "https://bigmag.ua/image/cache/catalog/new/Wind/ASUS%20ROG%20Strix%20G16%20G615JMR%20%28G615JMR-AS74%29/5-2000x2000.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://bigmag.ua/image/cache/catalog/new/Wind/ASUS%20ROG%20Strix%20G16%20G615JMR%20%28G615JMR-AS74%29/5-2000x2000.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://bigmag.ua/image/cache/catalog/new/Wind/ASUS%20ROG%20Strix%20G16%20G615JMR%20%28G615JMR-AS74%29/5-2000x2000.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Apple 2026 MacBook Air M5 10-core CPU 10-core GPU 512GB SSD 16GB 15.3\" (2880x1864) Liquid Retina MacOS STARLIGHT Backlit Keyboard",
+      "sku": "MDVD4LL/A",
+      "databaseRecordId": "6b1a8899b4664c00e1c2069f",
+      "imageCount": 1,
+      "images": [
+        "https://ishop-center.ru/upload/iblock/4f1/725hvud9sjs1lly3d6liiq9q6sdii0g1/ollptimize.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://ishop-center.ru/upload/iblock/4f1/725hvud9sjs1lly3d6liiq9q6sdii0g1/ollptimize.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://ishop-center.ru/upload/iblock/4f1/725hvud9sjs1lly3d6liiq9q6sdii0g1/ollptimize.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Apple 2026 MacBook Air M5 10-core CPU 10-core GPU 512GB SSD 16GB 15.3\" (2880x1864) Liquid Retina MacOS SKY BLUE Backlit Keyboard",
+      "sku": "MDVQ4LL/A",
+      "databaseRecordId": "6b1a8899b4664c00e1c206a0",
+      "imageCount": 1,
+      "images": [
+        "https://static.onlineshop.cz/data/eshop_online/product/d/273/1361696/apple-macbook-air-15-m5-15-3-2880x1864-16gb-512gb-m5-tahoe-sky-blue-1r-mdvq4sl-a.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://static.onlineshop.cz/data/eshop_online/product/d/273/1361696/apple-macbook-air-15-m5-15-3-2880x1864-16gb-512gb-m5-tahoe-sky-blue-1r-mdvq4sl-a.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://static.onlineshop.cz/data/eshop_online/product/d/273/1361696/apple-macbook-air-15-m5-15-3-2880x1864-16gb-512gb-m5-tahoe-sky-blue-1r-mdvq4sl-a.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Apple Mac Mini 2026 Desktop M6 12-Core CPU with 12-Core GPU 512GB 24GB MAC OS SILVER",
+      "sku": "MHQM4LL/A",
+      "databaseRecordId": "6b1a8899b4664c00e1c206a1",
+      "imageCount": 1,
+      "images": [
+        "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_182644915/fee_786_587_png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_182644915/fee_786_587_png"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_182644915/fee_786_587_png",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Apple Mac Mini 2026 Desktop M6 12-Core CPU with 12-Core GPU 512GB 16GB MAC OS SILVER",
+      "sku": "MHQL4LL/A",
+      "databaseRecordId": "6b1a889ab4664c00e1c206a2",
+      "imageCount": 1,
+      "images": [
+        "https://istyle.ro/cdn/shop/files/IMG-15362338_d229a60e-5b59-4bce-b116-67a4fc552d6f.jpg?v=1742559050&width=713"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://istyle.ro/cdn/shop/files/IMG-15362338_d229a60e-5b59-4bce-b116-67a4fc552d6f.jpg?v=1742559050&width=713"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://istyle.ro/cdn/shop/files/IMG-15362338_d229a60e-5b59-4bce-b116-67a4fc552d6f.jpg?v=1742559050&width=713",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Apple Mac Mini 2026 Desktop M6 12-Core CPU with 12-Core GPU 256GB 16GB MAC OS SILVER",
+      "sku": "MHQK4LL/A",
+      "databaseRecordId": "6b1a889ab4664c00e1c206a3",
+      "imageCount": 1,
+      "images": [
+        "https://istyle.ro/cdn/shop/files/IMG-15362338_d229a60e-5b59-4bce-b116-67a4fc552d6f.jpg?v=1742559050&width=713"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://istyle.ro/cdn/shop/files/IMG-15362338_d229a60e-5b59-4bce-b116-67a4fc552d6f.jpg?v=1742559050&width=713"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://istyle.ro/cdn/shop/files/IMG-15362338_d229a60e-5b59-4bce-b116-67a4fc552d6f.jpg?v=1742559050&width=713",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Apple 2026 MacBook Air M5 10-core CPU 8-core GPU 512GB SSD 16GB 13\" (2560x1664) Mac OS MIDNIGHT Backlit Keyboard FP Reader",
+      "sku": "MDHE4LL/A",
+      "databaseRecordId": "6b1a889ab4664c00e1c206a4",
+      "imageCount": 1,
+      "images": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/776b4db3-e2f4-4412-b45c-99cbef911bd6.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/776b4db3-e2f4-4412-b45c-99cbef911bd6.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/776b4db3-e2f4-4412-b45c-99cbef911bd6.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "AOC 16T20 15.6\" (1920x1080) IPS Portable Monitor BLACK with Smart Cover and Speakers",
+      "sku": "16T20",
+      "databaseRecordId": "6b1a889bb4664c00e1c206a5",
+      "imageCount": 1,
+      "images": [
+        "https://cdn.mwave.com.au/images/400/aoc_16t20_156_fhd_ips_portable_monitor_ac87932_19337.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://cdn.mwave.com.au/images/400/aoc_16t20_156_fhd_ips_portable_monitor_ac87932_19337.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://cdn.mwave.com.au/images/400/aoc_16t20_156_fhd_ips_portable_monitor_ac87932_19337.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Acer NITRO V 16 ANV16-I31-70WA GAMING Core™ 7 240H 512GB SSD 16GB 16\" (1920x1200) 165Hz WIN11 NVIDIA® RTX 5060 8192MB BLACK Backlit Keyboard",
+      "sku": "NH.U5EAA.005",
+      "databaseRecordId": "6b1a889bb4664c00e1c206a6",
+      "imageCount": 1,
+      "images": [
+        "https://cdn.ya.ua/uploads/variations/noutbuk-16-acer-nitro-v-16-anv16-i31-70wa-nhu5eaa005-ipsintel-core-7-240h16gbf512nvidia-geforce-rtx-5060win11black1.webp"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://cdn.ya.ua/uploads/variations/noutbuk-16-acer-nitro-v-16-anv16-i31-70wa-nhu5eaa005-ipsintel-core-7-240h16gbf512nvidia-geforce-rtx-5060win11black1.webp"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://cdn.ya.ua/uploads/variations/noutbuk-16-acer-nitro-v-16-anv16-i31-70wa-nhu5eaa005-ipsintel-core-7-240h16gbf512nvidia-geforce-rtx-5060win11black1.webp",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/webp",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Acer ChromeBook CB315-7H-C7F8 Intel® N50 128GB eMMC 4GB 15.6\" (1920x1080) ChromeOS ELEMENTAL BLUE w/ Sleeve",
+      "sku": "NX.JWQAA.001",
+      "databaseRecordId": "6b1a889bb4664c00e1c206a7",
+      "imageCount": 1,
+      "images": [
+        "https://www.wirelessplace.com/cdn/shop/files/5_82f03cc4-f872-4852-b452-427a818d21ee_700x700.png?v=1778612730"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://www.wirelessplace.com/cdn/shop/files/5_82f03cc4-f872-4852-b452-427a818d21ee_700x700.png?v=1778612730"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://www.wirelessplace.com/cdn/shop/files/5_82f03cc4-f872-4852-b452-427a818d21ee_700x700.png?v=1778612730",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Acer ChromeBook CB315-7H-C0ZH Intel® N50 128GB eMMC 4GB 15.6\" (1920x1080) ChromeOS SILVER w/ Sleeve",
+      "sku": "NX.JW0AA.001",
+      "databaseRecordId": "6b1a889bb4664c00e1c206a8",
+      "imageCount": 1,
+      "images": [
+        "https://www.wirelessplace.com/cdn/shop/files/4_ae4c9431-6a2a-41a4-9029-bd4c0ed449ae_700x700.png?v=1782142188"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://www.wirelessplace.com/cdn/shop/files/4_ae4c9431-6a2a-41a4-9029-bd4c0ed449ae_700x700.png?v=1782142188"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://www.wirelessplace.com/cdn/shop/files/4_ae4c9431-6a2a-41a4-9029-bd4c0ed449ae_700x700.png?v=1782142188",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Acer ChromeBook CB315-7HT-C7GN Intel® N50 128GB 8GB 15.6\" (1920x1080) TOUCHSCREEN Chrome OS SPARKLING SILVER w/ Sleeve",
+      "sku": "NX.W1YAA.001",
+      "databaseRecordId": "6b1a889cb4664c00e1c206a9",
+      "imageCount": 1,
+      "images": [
+        "https://www.wirelessplace.com/cdn/shop/files/4_ae4c9431-6a2a-41a4-9029-bd4c0ed449ae_700x700.png?v=1782142188"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://www.wirelessplace.com/cdn/shop/files/4_ae4c9431-6a2a-41a4-9029-bd4c0ed449ae_700x700.png?v=1782142188"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://www.wirelessplace.com/cdn/shop/files/4_ae4c9431-6a2a-41a4-9029-bd4c0ed449ae_700x700.png?v=1782142188",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Acer Aspire Lite AL15-410P-R5NR AMD Ryzen™ 5 3500U 512GB SSD 8GB 15.6\" (1920x1080) WIN11 IRON 3-month Microsoft® 365 Personal",
+      "sku": "NX.X0RAA.001",
+      "databaseRecordId": "6b1a889cb4664c00e1c206aa",
+      "imageCount": 1,
+      "images": [
+        "https://innovacellcr.com/cdn/shop/files/acer-aspire-lite-15-al15-410p-r5nr-frontal.jpg?v=1797251590&width=120"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://innovacellcr.com/cdn/shop/files/acer-aspire-lite-15-al15-410p-r5nr-frontal.jpg?v=1797251590&width=120"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://innovacellcr.com/cdn/shop/files/acer-aspire-lite-15-al15-410p-r5nr-frontal.jpg?v=1797251590&width=120",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad P14s Gen 7 MOBILE WORKSTATION Core™ Ultra 9 386H 2TB SSD 96GB 14.5\" (3072x1920) 120Hz WIN11 Pro NVIDIA RTX PRO™ 1000 Blackwell 8192MB BLACK Backlit Keyboard FP Reader",
+      "sku": "21XJX004R1-R",
+      "databaseRecordId": "6b1a889cb4664c00e1c206ab",
+      "imageCount": 1,
+      "images": [
+        "https://www.pcit.co.il/wp-content/uploads/2026/10/3e68ec12d9cba55cc3d263d05e9b454f1ccd27ee-2-600x600.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://www.pcit.co.il/wp-content/uploads/2026/10/3e68ec12d9cba55cc3d263d05e9b454f1ccd27ee-2-600x600.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://www.pcit.co.il/wp-content/uploads/2026/10/3e68ec12d9cba55cc3d263d05e9b454f1ccd27ee-2-600x600.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad P14s Gen 7 MOBILE WORKSTATION Core™ Ultra 7 366H 2TB SSD 64GB 14.5\" (3072x1920) 120Hz WIN11 Pro NVIDIA RTX PRO™ 1000 Blackwell 8192MB BLACK Backlit Keyboard FP Reader",
+      "sku": "21XJX003R1-R",
+      "databaseRecordId": "6b1a889db4664c00e1c206ac",
+      "imageCount": 1,
+      "images": [
+        "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-p-series/len101t0169/lenovo-thinkpad-p14s-gen-7-14-intel-pdp-gallery-1.png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-p-series/len101t0169/lenovo-thinkpad-p14s-gen-7-14-intel-pdp-gallery-1.png"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-p-series/len101t0169/lenovo-thinkpad-p14s-gen-7-14-intel-pdp-gallery-1.png",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad P14s Gen 7 MOBILE WORKSTATION Core™ Ultra 7 356H 1TB SSD 32GB 14.5\" (1920x1200) WIN11 Pro NVIDIA RTX PRO™ 500 Blackwell 6144MB BLACK Backlit Keyboard FP Reader",
+      "sku": "21XJX002R1-R",
+      "databaseRecordId": "6b1a889db4664c00e1c206ad",
+      "imageCount": 1,
+      "images": [
+        "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-p-series/len101t0169/lenovo-thinkpad-p14s-gen-7-14-intel-pdp-gallery-1.png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-p-series/len101t0169/lenovo-thinkpad-p14s-gen-7-14-intel-pdp-gallery-1.png"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-p-series/len101t0169/lenovo-thinkpad-p14s-gen-7-14-intel-pdp-gallery-1.png",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo ThinkPad E14 Gen 7 AMD Ryzen™ 5 220 256GB SSD 8GB 14\" (1920x1200) TOUCHSCREEN WIN11 Pro ECLIPSE BLACK Backlit Keyboard",
+      "sku": "21T1X000R2-R",
+      "databaseRecordId": "6b1a889db4664c00e1c206ae",
+      "imageCount": 1,
+      "images": [
+        "https://p1-ofp.static.pub/ShareResource/na/subseries/gallery/lenovo-thinkpad-e14-gen7-intel-14inch.png?height=584&width=584"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://p1-ofp.static.pub/ShareResource/na/subseries/gallery/lenovo-thinkpad-e14-gen7-intel-14inch.png?height=584&width=584"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://p1-ofp.static.pub/ShareResource/na/subseries/gallery/lenovo-thinkpad-e14-gen7-intel-14inch.png?height=584&width=584",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo SLIM 5 16IPH11 Core™ Ultra 7 355 1TB SSD 16GB 16\" (1920x1200) TOUCHSCREEN 120HZ WIN11 COSMIC BLUE Backlit Keyboard",
+      "sku": "83S6X006R1-R",
+      "databaseRecordId": "6b1a889db4664c00e1c206af",
+      "imageCount": 1,
+      "images": [
+        "https://media-cdn.bnn.in.th/607204/lenovo-notebook-ideapad-slim-5-16iph11-83s6001hta-luna-grey-199274108267-07.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://media-cdn.bnn.in.th/607204/lenovo-notebook-ideapad-slim-5-16iph11-83s6001hta-luna-grey-199274108267-07.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://media-cdn.bnn.in.th/607204/lenovo-notebook-ideapad-slim-5-16iph11-83s6001hta-luna-grey-199274108267-07.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Lenovo Pro 5 16IPH11 Core™ Ultra 9 386H 1TB SSD 32GB 16\" (2880x1800) OLED TOUCHSCREEN 120Hz WIN11 NVIDIA® RTX 5050 8192MB LUNA GRAY Backlit Keyboard",
+      "sku": "83SKX000R1-R",
+      "databaseRecordId": "6b1a889eb4664c00e1c206b0",
+      "imageCount": 1,
+      "images": [
+        "https://www.laptopvip.vn/images/ab__webp/thumbnails/520/520/detailed/47/IdeaPad-Pro-5-16IPH11-CT1-05-ivl8-ct.jpeg.webp"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://www.laptopvip.vn/images/ab__webp/thumbnails/520/520/detailed/47/IdeaPad-Pro-5-16IPH11-CT1-05-ivl8-ct.jpeg.webp"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://www.laptopvip.vn/images/ab__webp/thumbnails/520/520/detailed/47/IdeaPad-Pro-5-16IPH11-CT1-05-ivl8-ct.jpeg.webp",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/webp",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP OmniStudio 27-CY0127C ALL-IN-ONE Core™ Ultra 5 325 1TB SSD 16GB 27\" (1920x1080) TOUCHSCREEN WIN11 COTTON WHITE Wireless Keyboard & Mouse US Sales Only",
+      "sku": "D2QL7AAR#ABA",
+      "databaseRecordId": "6b1a889eb4664c00e1c206b1",
+      "imageCount": 1,
+      "images": [
+        "https://www.hp.com/wcsstore/hpusstore/Treatment/rc2/FY25Q2_MDP_OminiStudio/images/parallax-from-left-image-desktop%402x.png"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://www.hp.com/wcsstore/hpusstore/Treatment/rc2/FY25Q2_MDP_OminiStudio/images/parallax-from-left-image-desktop%402x.png"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://www.hp.com/wcsstore/hpusstore/Treatment/rc2/FY25Q2_MDP_OminiStudio/images/parallax-from-left-image-desktop%402x.png",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP OmniBook 5 16-FB0200 Snapdragon® X1-26-100 1TB SSD 16GB 16\" (1920x1200) OLED TOUCHSCREEN WIN11 GLACIER SILVER US Sales Only",
+      "sku": "C5AS0UAR#ABA",
+      "databaseRecordId": "6b1a889eb4664c00e1c206b2",
+      "imageCount": 1,
+      "images": [
+        "https://distritech.com/cdn/shop/files/C5AS0UARABA-4_b895df1d-f0be-4e5f-b957-fd17f0e7a289_%7Bwidth%7Dx.jpg?v=1797698014"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://distritech.com/cdn/shop/files/C5AS0UARABA-4_b895df1d-f0be-4e5f-b957-fd17f0e7a289_%7Bwidth%7Dx.jpg?v=1797698014"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://distritech.com/cdn/shop/files/C5AS0UARABA-4_b895df1d-f0be-4e5f-b957-fd17f0e7a289_%7Bwidth%7Dx.jpg?v=1797698014",
+          "status": "BROKEN",
+          "httpStatus": 404,
+          "contentType": null,
+          "detail": "Image not found"
+        }
+      ]
+    },
+    {
+      "name": "iBUYPOWER ELEMENT SE GAMING AMD Ryzen™ 7 8700F 1TB 32GB WIN11 AMD Radeon RX 7700XT 12288MB BLACK",
+      "sku": "ESA7R77XT01-R",
+      "databaseRecordId": "6b1a889fb4664c00e1c206b3",
+      "imageCount": 1,
+      "images": [
+        "https://content.ibuypower.com/cdn-cgi/image/width%3D3840%2Cformat%3Dauto%2Cquality%3D85/https%3A/content.ibuypower.com/Images/Components/29847/01-ESA7R77XT02-400.jpg?v=7c286bc96393147a592536493c81e712fcc2d767"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://content.ibuypower.com/cdn-cgi/image/width%3D3840%2Cformat%3Dauto%2Cquality%3D85/https%3A/content.ibuypower.com/Images/Components/29847/01-ESA7R77XT02-400.jpg?v=7c286bc96393147a592536493c81e712fcc2d767"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://content.ibuypower.com/cdn-cgi/image/width%3D3840%2Cformat%3Dauto%2Cquality%3D85/https%3A/content.ibuypower.com/Images/Components/29847/01-ESA7R77XT02-400.jpg?v=7c286bc96393147a592536493c81e712fcc2d767",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP OmniDesk Slim S03-0933WB Core™ i3-14100 512GB SSD 8GB WIN11 METEOR SILVER w/ HP 527sf 27\" Monitor",
+      "sku": "S03-0933WB-R",
+      "databaseRecordId": "6b1a889fb4664c00e1c206b4",
+      "imageCount": 1,
+      "images": [
+        "https://c1.neweggimages.com/productimage/nb640/ACBWD25092610O93H8C.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://c1.neweggimages.com/productimage/nb640/ACBWD25092610O93H8C.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://c1.neweggimages.com/productimage/nb640/ACBWD25092610O93H8C.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/webp",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP OmniDesk Slim S03-0933WB Core™ i3-14100 512GB SSD 8GB WIN11 METEOR SILVER Desktop Only",
+      "sku": "S03-0933WB-NM-R",
+      "databaseRecordId": "6b1a889fb4664c00e1c206b5",
+      "imageCount": 1,
+      "images": [
+        "https://img.pccomponentes.com/articles/1086/10869696/3857-hp-omnidesk-slim-desktop-s03-0002ns-intel-core-i3-13100-8gb-512gb-ssd-opiniones.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://img.pccomponentes.com/articles/1086/10869696/3857-hp-omnidesk-slim-desktop-s03-0002ns-intel-core-i3-13100-8gb-512gb-ssd-opiniones.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://img.pccomponentes.com/articles/1086/10869696/3857-hp-omnidesk-slim-desktop-s03-0002ns-intel-core-i3-13100-8gb-512gb-ssd-opiniones.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP OmniDesk Slim S03-0903W Core™ i3-14100 512GB SSD 8GB WIN11 METEOR SILVER",
+      "sku": "S03-0903W-R",
+      "databaseRecordId": "6b1a889fb4664c00e1c206b6",
+      "imageCount": 1,
+      "images": [
+        "https://img.pccomponentes.com/articles/1086/10869696/3857-hp-omnidesk-slim-desktop-s03-0002ns-intel-core-i3-13100-8gb-512gb-ssd-opiniones.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://img.pccomponentes.com/articles/1086/10869696/3857-hp-omnidesk-slim-desktop-s03-0002ns-intel-core-i3-13100-8gb-512gb-ssd-opiniones.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://img.pccomponentes.com/articles/1086/10869696/3857-hp-omnidesk-slim-desktop-s03-0002ns-intel-core-i3-13100-8gb-512gb-ssd-opiniones.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP OmniDesk Slim S03-0013 Core™ i5-14400 512GB SSD 16GB WIN11 METEOR SILVER",
+      "sku": "S03-0013W-R",
+      "databaseRecordId": "6b1a88a0b4664c00e1c206b7",
+      "imageCount": 1,
+      "images": [
+        "https://img.pccomponentes.com/articles/1086/10869696/3857-hp-omnidesk-slim-desktop-s03-0002ns-intel-core-i3-13100-8gb-512gb-ssd-opiniones.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://img.pccomponentes.com/articles/1086/10869696/3857-hp-omnidesk-slim-desktop-s03-0002ns-intel-core-i3-13100-8gb-512gb-ssd-opiniones.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://img.pccomponentes.com/articles/1086/10869696/3857-hp-omnidesk-slim-desktop-s03-0002ns-intel-core-i3-13100-8gb-512gb-ssd-opiniones.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "HP 22-DG0023W ALL-IN-ONE Intel® N200 128GB SSD 8GB 21.45\" (1920x1080) WIN11 WHITE",
+      "sku": "22-DG0023W-R",
+      "databaseRecordId": "6b1a88a0b4664c00e1c206b8",
+      "imageCount": 1,
+      "images": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/16241a18-6fc7-4671-beb6-1de07612a6d4.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/16241a18-6fc7-4671-beb6-1de07612a6d4.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/16241a18-6fc7-4671-beb6-1de07612a6d4.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Dell EC27250 ALL-IN-ONE Core™ i5-1334U 512GB SSD 16GB 27\" (1920x1080) WIN11 WHITE Wireless Keyboard & Mouse",
+      "sku": "EC27250-100-R",
+      "databaseRecordId": "6b1a88a0b4664c00e1c206b9",
+      "imageCount": 1,
+      "images": [
+        "https://www.dateks.lv/images/pic/2400/2400/724/2078.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://www.dateks.lv/images/pic/2400/2400/724/2078.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://www.dateks.lv/images/pic/2400/2400/724/2078.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Dell EC24250 ALL-IN-ONE Core™ i5-1334U 512GB SSD 16GB 23.8\" (1920x1080) WIN11 WHITE",
+      "sku": "EC24250-R",
+      "databaseRecordId": "6b1a88a0b4664c00e1c206ba",
+      "imageCount": 1,
+      "images": [
+        "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell/ec24250/media-gallery/black/touch/aio-desktop-ec24250-touch-black-gallery-1.psd?fmt=png-alpha&hei=500&op_usm=1.75%2C0.3%2C2%2C0&pscan=auto&qlt=90%2C0&resMode=sharp"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell/ec24250/media-gallery/black/touch/aio-desktop-ec24250-touch-black-gallery-1.psd?fmt=png-alpha&hei=500&op_usm=1.75%2C0.3%2C2%2C0&pscan=auto&qlt=90%2C0&resMode=sharp"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell/ec24250/media-gallery/black/touch/aio-desktop-ec24250-touch-black-gallery-1.psd?fmt=png-alpha&hei=500&op_usm=1.75%2C0.3%2C2%2C0&pscan=auto&qlt=90%2C0&resMode=sharp",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Dell Alienware Aurora 16250 GAMING Core™ 7 240H 512GB SSD 16GB 16\" (2560x1600) 120Hz WIN11 NVIDIA® RTX 5050 8192MB INTERSTELLAR INDIGO Backlit Keyboard",
+      "sku": "LAC16250-75116V-R",
+      "databaseRecordId": "6b1a88a1b4664c00e1c206bb",
+      "imageCount": 1,
+      "images": [
+        "https://bbpcdn.pstatic.gr/bpimg45/2mlNXD/1UY8DI_SX774Y774/1757940542/dell-alienware-16-aurora-ac16250.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://bbpcdn.pstatic.gr/bpimg45/2mlNXD/1UY8DI_SX774Y774/1757940542/dell-alienware-16-aurora-ac16250.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://bbpcdn.pstatic.gr/bpimg45/2mlNXD/1UY8DI_SX774Y774/1757940542/dell-alienware-16-aurora-ac16250.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "name": "Dell 15 DC15250 Core™ 3 100U 512GB SSD 8GB 15.6\" (1920x1080) 120Hz WIN11 CARBON BLACK",
+      "sku": "LDC15250-3876BLK-PUS-R",
+      "databaseRecordId": "6b1a88a1b4664c00e1c206bc",
+      "imageCount": 1,
+      "images": [
+        "https://longbinh.com.vn/images/detailed/123/Laptop_DELL_15_DC15250_-_Core_3_100U_-_longbinh.com.vn9.jpg"
+      ],
+      "mappingEntryCount": 1,
+      "mappingImages": [
+        "https://longbinh.com.vn/images/detailed/123/Laptop_DELL_15_DC15250_-_Core_3_100U_-_longbinh.com.vn9.jpg"
+      ],
+      "mappingMismatch": false,
+      "urlResults": [
+        {
+          "url": "https://longbinh.com.vn/images/detailed/123/Laptop_DELL_15_DC15250_-_Core_3_100U_-_longbinh.com.vn9.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
+        }
+      ]
+    }
+  ]
+}

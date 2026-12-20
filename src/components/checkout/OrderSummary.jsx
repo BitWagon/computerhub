@@ -64,6 +64,7 @@ export default function OrderSummary({
               >
                 <Image
                   src={image}
+                  unoptimized
                   alt={item.name || "Product"}
                   fill
                   sizes="80px"

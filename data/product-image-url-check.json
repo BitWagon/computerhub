@@ -1,0 +1,18 @@
+{
+  "checked": 74,
+  "failed": 2,
+  "problems": [
+    {
+      "sku": "F0JX0008US",
+      "url": "https://www.ronis.hr/Documents/Products/2680661/318223_A0D8d1k3v030F1n778S1u9V4W243W6o1.jpg",
+      "status": 403,
+      "isImage": false
+    },
+    {
+      "sku": "C5AS0UAR#ABA",
+      "url": "https://distritech.com/cdn/shop/files/C5AS0UARABA-4_b895df1d-f0be-4e5f-b957-fd17f0e7a289_%7Bwidth%7Dx.jpg?v=1797698014",
+      "status": 404,
+      "isImage": false
+    }
+  ]
+}

@@ -90,7 +90,7 @@ function SearchPageContent() {
       const image =
         product.image ||
         images[0] ||
-        "/placeholder-product.png";
+        "/images/product-placeholder.svg";
 
       const price = Number(product.price || 0);
 
