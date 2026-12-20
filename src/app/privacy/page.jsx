@@ -197,7 +197,7 @@ export default function PrivacyPage() {
               </Link>
 
               <a
-                href="mailto:support@computerhub.com?subject=ComputerHub%20Privacy%20Question"
+                href="mailto:Elopenboxsas@gmail.com?subject=ComputerHub%20Privacy%20Question"
                 className="inline-flex items-center gap-2 rounded-xl border border-white/25 px-5 py-3.5 text-sm font-bold text-white hover:bg-white/10"
               >
                 <Mail size={16} />

@@ -152,7 +152,7 @@ export default function ContactPage() {
                 <ContactItem
                   icon={Mail}
                   title="Email"
-                  value="support@computerhub.com"
+                  value="Elopenboxsas@gmail.com"
                 />
 
                 <ContactItem
