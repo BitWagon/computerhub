@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T18:05:00.941Z",
+  "generatedAt": "2026-12-20T18:21:57.111Z",
   "auditType": "READ ONLY - NO DATABASE CHANGES",
   "totalProducts": 87,
   "productsWithImages": 87,
   "productsMissingImages": 0,
   "totalImageUrls": 96,
-  "imageUrlsOK": 90,
-  "brokenImageUrls": 1,
+  "imageUrlsOK": 91,
+  "brokenImageUrls": 0,
   "blockedImageUrls": 1,
   "reviewImageUrls": 4,
   "duplicateDatabaseSkus": [
@@ -148,10 +148,10 @@
       "urlResults": [
         {
           "url": "https://p3-ofp.static.pub/fes/cms/2025/05/09/i4livwii0fdxk7zeh3zhwatxbi57z9232541.png",
-          "status": "ERROR",
-          "httpStatus": null,
-          "contentType": null,
-          "detail": "Request timed out"
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
         }
       ]
     },
@@ -573,15 +573,7 @@
     }
   ],
   "missingImages": [],
-  "brokenImages": [
-    {
-      "productIndex": 76,
-      "url": "https://distritech.com/cdn/shop/files/C5AS0UARABA-4_b895df1d-f0be-4e5f-b957-fd17f0e7a289_%7Bwidth%7Dx.jpg?v=1797698014",
-      "status": "BROKEN",
-      "httpStatus": 404,
-      "detail": "Image not found"
-    }
-  ],
+  "brokenImages": [],
   "blockedImages": [
     {
       "productIndex": 33,
@@ -605,14 +597,14 @@
       "detail": "Invalid URL"
     },
     {
-      "productIndex": 20,
-      "url": "https://p3-ofp.static.pub/fes/cms/2025/05/09/i4livwii0fdxk7zeh3zhwatxbi57z9232541.png",
+      "productIndex": 53,
+      "url": "https://cdn.ultra.md/images/webp/products/38e357a0-6259-49e1-bf6d-8cb97668d1df/images/2478152.webp",
       "status": "ERROR",
       "detail": "Request timed out"
     },
     {
-      "productIndex": 50,
-      "url": "https://gs-com.bz/cdn/shop/files/LDC15250-5315BLK_1.png?v=1771878030",
+      "productIndex": 76,
+      "url": "https://hp.widen.net/content/0ctxdo48uz/webp/0ctxdo48uz.png?color=ffffff00&dpi=72&w=573",
       "status": "ERROR",
       "detail": "fetch failed"
     }
@@ -1140,10 +1132,10 @@
       "urlResults": [
         {
           "url": "https://p3-ofp.static.pub/fes/cms/2025/05/09/i4livwii0fdxk7zeh3zhwatxbi57z9232541.png",
-          "status": "ERROR",
-          "httpStatus": null,
-          "contentType": null,
-          "detail": "Request timed out"
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/png",
+          "detail": null
         }
       ]
     },
@@ -1820,20 +1812,20 @@
       "databaseRecordId": "6b1a8897b4664c00e1c20698",
       "imageCount": 1,
       "images": [
-        "https://gs-com.bz/cdn/shop/files/LDC15250-5315BLK_1.png?v=1771878030"
+        "https://laptopg7.com.vn/upload/product/777327713228.jpg"
       ],
       "mappingEntryCount": 1,
       "mappingImages": [
-        "https://gs-com.bz/cdn/shop/files/LDC15250-5315BLK_1.png?v=1771878030"
+        "https://laptopg7.com.vn/upload/product/777327713228.jpg"
       ],
       "mappingMismatch": false,
       "urlResults": [
         {
-          "url": "https://gs-com.bz/cdn/shop/files/LDC15250-5315BLK_1.png?v=1771878030",
-          "status": "ERROR",
-          "httpStatus": null,
-          "contentType": null,
-          "detail": "fetch failed"
+          "url": "https://laptopg7.com.vn/upload/product/777327713228.jpg",
+          "status": "OK",
+          "httpStatus": 206,
+          "contentType": "image/jpeg",
+          "detail": null
         }
       ]
     },
@@ -1899,10 +1891,10 @@
       "urlResults": [
         {
           "url": "https://cdn.ultra.md/images/webp/products/38e357a0-6259-49e1-bf6d-8cb97668d1df/images/2478152.webp",
-          "status": "OK",
-          "httpStatus": 206,
-          "contentType": "image/webp",
-          "detail": null
+          "status": "ERROR",
+          "httpStatus": null,
+          "contentType": null,
+          "detail": "Request timed out"
         }
       ]
     },
@@ -2418,20 +2410,20 @@
       "databaseRecordId": "6b1a889eb4664c00e1c206b2",
       "imageCount": 1,
       "images": [
-        "https://distritech.com/cdn/shop/files/C5AS0UARABA-4_b895df1d-f0be-4e5f-b957-fd17f0e7a289_%7Bwidth%7Dx.jpg?v=1797698014"
+        "https://hp.widen.net/content/0ctxdo48uz/webp/0ctxdo48uz.png?color=ffffff00&dpi=72&w=573"
       ],
       "mappingEntryCount": 1,
       "mappingImages": [
-        "https://distritech.com/cdn/shop/files/C5AS0UARABA-4_b895df1d-f0be-4e5f-b957-fd17f0e7a289_%7Bwidth%7Dx.jpg?v=1797698014"
+        "https://hp.widen.net/content/0ctxdo48uz/webp/0ctxdo48uz.png?color=ffffff00&dpi=72&w=573"
       ],
       "mappingMismatch": false,
       "urlResults": [
         {
-          "url": "https://distritech.com/cdn/shop/files/C5AS0UARABA-4_b895df1d-f0be-4e5f-b957-fd17f0e7a289_%7Bwidth%7Dx.jpg?v=1797698014",
-          "status": "BROKEN",
-          "httpStatus": 404,
+          "url": "https://hp.widen.net/content/0ctxdo48uz/webp/0ctxdo48uz.png?color=ffffff00&dpi=72&w=573",
+          "status": "ERROR",
+          "httpStatus": null,
           "contentType": null,
-          "detail": "Image not found"
+          "detail": "fetch failed"
         }
       ]
     },
