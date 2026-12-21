@@ -179,12 +179,11 @@ export default function Navbar() {
               setMobileOpen(false)
             }
           >
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-white shadow-lg shadow-blue-600/20 transition group-hover:bg-blue-700">
-              <Laptop
-                size={23}
-                strokeWidth={2.3}
+            <img
+                src="/logo.webp"
+                alt="ComputerHub Logo"
+                className="h-12 w-12 object-contain"
               />
-            </div>
 
             <div className="leading-none">
               <div className="text-xl font-black tracking-tight text-slate-950 sm:text-2xl">

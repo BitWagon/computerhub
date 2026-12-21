@@ -52,9 +52,11 @@ export default function Footer() {
               href="/"
               className="inline-flex items-center gap-3"
             >
-              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-white shadow-lg shadow-blue-600/20">
-                <Laptop size={22} />
-              </span>
+              <img
+                src="/logo.webp"
+                alt="ComputerHub Logo"
+                className="h-14 w-14 object-contain bg-transparent"
+              />
 
               <span className="text-xl font-bold tracking-tight text-white">
                 Computer<span className="text-blue-500">Hub</span>

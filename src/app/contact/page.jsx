@@ -158,7 +158,7 @@ export default function ContactPage() {
                 <ContactItem
                   icon={Phone}
                   title="Phone"
-                  value="+1 000 000 0000"
+                  value="+57 315 6721379"
                 />
 
                 <ContactItem
